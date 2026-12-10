@@ -1,0 +1,648 @@
+[
+  {
+    "osm_id": "node/2992683773",
+    "name": "Women's Hospital",
+    "latitude": 27.1972562,
+    "longitude": 77.9957917,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Women's Hospital, Raja Balwant Singh Road, Civil Lines, Agra, Uttar Pradesh, 282003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3762133832",
+    "name": "Agarwal Hospital",
+    "latitude": 27.2078998,
+    "longitude": 78.0260552,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Agarwal Hospital, NH19, Balkeshwar, Agra, Uttar Pradesh, 282005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3103763720",
+    "name": "Pluse Hospital",
+    "latitude": 27.1891244,
+    "longitude": 77.9849032,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Pluse Hospital, Gali number 3, Shahganj, Agra, Uttar Pradesh, 282010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120121",
+    "name": "Shekhar Hospital",
+    "latitude": 27.1427645,
+    "longitude": 77.9687198,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shekhar Hospital, SH39, Shahganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3079639823",
+    "name": "Vaibhav Hospital",
+    "latitude": 27.181373,
+    "longitude": 78.0015211,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Vaibhav Hospital, Mahatma Gandhi Road, Shahganj, Agra, Uttar Pradesh, 282002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120039",
+    "name": "60 Para Field Hospital",
+    "latitude": 27.1616367,
+    "longitude": 78.0072502,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "60 Para Field Hospital, NH44, Agra Cantonment, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120068",
+    "name": "Rahat Hospital",
+    "latitude": 27.1454872,
+    "longitude": 77.973214,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Rahat Hospital, SH39, Shahganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7030759327",
+    "name": "Dr. Sarkar Multispeciality Hospital and UMA IVF center",
+    "latitude": 27.1962858,
+    "longitude": 77.999367,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dr. Sarkar Multispeciality Hospital and UMA IVF center, Delhi Gate, Agra, Civil Lines, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120059",
+    "name": "Kailash Hospital",
+    "latitude": 27.1248694,
+    "longitude": 78.0200322,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kailash Hospital, Deori Road, Agra Cantonment, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120018",
+    "name": "Hare Krishna Hospital",
+    "latitude": 27.1249635,
+    "longitude": 78.0047934,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Hare Krishna Hospital, NH21, Agra Cantonment, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7511120087",
+    "name": "Ganesh Nursing Hospital",
+    "latitude": 27.1438222,
+    "longitude": 78.0140645,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ganesh Nursing Hospital, Deori Road, Agra Cantonment, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/2992683774",
+    "name": "Ravi Hospital, Agra",
+    "latitude": 27.1967911,
+    "longitude": 77.9961215,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ravi Hospital, Agra, Raja Balwant Singh Road, Civil Lines, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14185918090",
+    "name": "Joining Road",
+    "latitude": 27.1962142,
+    "longitude": 77.9453858,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Joining Road, Sikandra, Agra, Uttar Pradesh, 282007, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1371019467",
+    "name": "MDR77W",
+    "latitude": 27.0868725,
+    "longitude": 78.5729219,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "MDR77W, Shikohabad, Firozabad, Uttar Pradesh, 283135, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3079648910",
+    "name": "Hotel Solitare",
+    "latitude": 27.196102,
+    "longitude": 78.0019481,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Solitare, Mahatma Gandhi Road, Civil Lines, Agra, Uttar Pradesh, 282003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12596236047",
+    "name": "rajasthani hotel bhilwara",
+    "latitude": 27.1241559,
+    "longitude": 78.0046412,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "rajasthani hotel bhilwara, NH21, Agra Cantonment, Agra, Uttar Pradesh, 280001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5750418121",
+    "name": "Hotel Surya",
+    "latitude": 27.1668235,
+    "longitude": 78.0067997,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Surya, SH39, Agra Cantonment, Agra, Uttar Pradesh, 280001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3512397623",
+    "name": "Hotel Taj Plaza",
+    "latitude": 27.1684817,
+    "longitude": 78.0502138,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Taj Plaza, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3104171133",
+    "name": "Moti Palace Hotel",
+    "latitude": 27.1792782,
+    "longitude": 78.0054915,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Moti Palace Hotel, Mahatma Gandhi Road, Shahganj, Agra, Uttar Pradesh, 282002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3079683133",
+    "name": "Splender Hotel",
+    "latitude": 27.1740869,
+    "longitude": 78.0092453,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Splender Hotel, Mahatma Gandhi Road, Agra Cantonment, Agra, Uttar Pradesh, 280001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3104178213",
+    "name": "Sai President Hotel",
+    "latitude": 27.1749197,
+    "longitude": 78.0084326,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sai President Hotel, Mahatma Gandhi Road, Agra Cantonment, Agra, Uttar Pradesh, 280001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3104185675",
+    "name": "Pentas Hotel",
+    "latitude": 27.1721075,
+    "longitude": 78.0090452,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Pentas Hotel, Mahatma Gandhi Road, Agra Cantonment, Agra, Uttar Pradesh, 280001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3113274503",
+    "name": "Hotel Sheela Inn",
+    "latitude": 27.1675087,
+    "longitude": 78.051029,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Sheela Inn, gali no 1, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3079634679",
+    "name": "Mathur Vaishay Hostel (Boys Hostel)",
+    "latitude": 27.1812902,
+    "longitude": 77.9972672,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Mathur Vaishay Hostel (Boys Hostel), Sabji Mandi, Shahganj, Agra, Uttar Pradesh, 282002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3077775833",
+    "name": "B N Hostel (Agra College)",
+    "latitude": 27.1863397,
+    "longitude": 78.000753,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "B N Hostel (Agra College), Mahatma Gandhi Road, Civil Lines, Agra, Uttar Pradesh, 282002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3792324422",
+    "name": "Tourist Bunglow",
+    "latitude": 27.1954991,
+    "longitude": 77.9973996,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Tourist Bunglow, Delhi Gate, Agra, Civil Lines, Agra, Uttar Pradesh, 282003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12308206502",
+    "name": "G Vibes Guest House",
+    "latitude": 27.163753,
+    "longitude": 78.0539794,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "G Vibes Guest House, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5433165721",
+    "name": "Lucky Guest House",
+    "latitude": 27.1689759,
+    "longitude": 78.0407721,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Lucky Guest House, Cicuit House Road, Taj Ganj, Agra, Uttar Pradesh, 282004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3806213931",
+    "name": "Janta Guest House",
+    "latitude": 27.1897657,
+    "longitude": 78.0128442,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Janta Guest House, Mukhni Gali, Civil Lines, Agra, Uttar Pradesh, 282002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6411800780",
+    "name": "The Coral House Homestay by the Taj",
+    "latitude": 27.166644,
+    "longitude": 78.0512523,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "The Coral House Homestay by the Taj, 5, Amar Lok Colony, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3090251918",
+    "name": "Foujdar House",
+    "latitude": 27.204465,
+    "longitude": 78.0490139,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Foujdar House, NH19, Etmadpur, Agra, Uttar Pradesh, 282006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1258174128",
+    "name": "Yatri Sadan",
+    "latitude": 27.2193816,
+    "longitude": 78.0125933,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Yatri Sadan, Heera Bagh Road, Balkeshwar, Agra, Uttar Pradesh, 282005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6083096486",
+    "name": "राइन",
+    "latitude": 27.1633872,
+    "longitude": 78.0538102,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "राइन, MIG 12, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4481035890",
+    "name": "shanti lodge",
+    "latitude": 27.168997,
+    "longitude": 78.0429333,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "shanti lodge, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9869974473",
+    "name": "Agra Hotel Marygold",
+    "latitude": 27.1619965,
+    "longitude": 78.0535816,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Agra Hotel Marygold, 37-38, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12307916701",
+    "name": "The Coral Court Homestay",
+    "latitude": 27.1661969,
+    "longitude": 78.051229,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "The Coral Court Homestay, 9, Amar Lok Colony, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6094909120",
+    "name": "Zigzag",
+    "latitude": 27.1639332,
+    "longitude": 78.0608891,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Zigzag, Taj East Gate Road, Taj Ganj, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12877252951",
+    "name": "Voyageurs Homestay",
+    "latitude": 27.1470211,
+    "longitude": 78.0608581,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Voyageurs Homestay, 71, Pushpanjali, Taj Ganj, Kheria, Agra, Uttar Pradesh, 282001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { BarChart3, Download, Trash2, Mountain, Flame, TrendingUp, Filter } from 'lucide-react';
 import { usePredictionHistory } from '../../hooks/usePredictionHistory';
+import { useChartTheme } from '../../context/ThemeContext';
 import PageHeader from '../common/PageHeader';
 import { RiskBadge } from '../common/RiskIndicator';
 import { EmptyState } from '../common/Feedback';
@@ -16,6 +17,7 @@ const RISK_COLORS = { 'Low': '#10b981', 'Moderate': '#f59e0b', 'High': '#f97316'
 
 export default function Analytics() {
   const { history, clear } = usePredictionHistory();
+  const chart = useChartTheme();
   const [filter, setFilter] = useState<FilterType>('all');
 
   const filtered = history.filter(h => filter === 'all' || h.type === filter);
@@ -136,13 +138,13 @@ export default function Analytics() {
               <h3 className="text-sm font-semibold text-slate-300 mb-4">Hazard Risk Distribution</h3>
               <ResponsiveContainer width="100%" height={220}>
                 <BarChart data={riskDist()}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="level" tick={{ fill: '#64748b', fontSize: 10 }} />
-                  <YAxis tick={{ fill: '#64748b', fontSize: 10 }} allowDecimals={false} />
-                  <Tooltip contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }} />
-                  <Legend wrapperStyle={{ fontSize: 11 }} />
+                  <CartesianGrid strokeDasharray="3 3" stroke={chart.gridStroke} />
+                  <XAxis dataKey="level" tick={{ fill: chart.axisStroke, fontSize: 10 }} />
+                  <YAxis tick={{ fill: chart.axisStroke, fontSize: 10 }} allowDecimals={false} />
+                  <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
+                  <Legend wrapperStyle={chart.legendStyle} />
                   <Bar dataKey="wildfire" name="Wildfire" fill="#f97316" radius={[4, 4, 0, 0]} />
-                  <Bar dataKey="landslide" name="Landslide" fill="#3b82f6" radius={[4, 4, 0, 0]} />
+                  <Bar dataKey="landslide" name="Landslide" fill={chart.barPrimary} radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -154,7 +156,7 @@ export default function Analytics() {
                   <Pie data={pieDist()} cx="50%" cy="50%" outerRadius={75} dataKey="value" label={({ name, percent }) => `${name} ${((percent ?? 0) * 100).toFixed(0)}%`} labelLine={false} fontSize={10}>
                     {pieDist().map(entry => <Cell key={entry.name} fill={RISK_COLORS[entry.name as keyof typeof RISK_COLORS] || '#6b7280'} />)}
                   </Pie>
-                  <Tooltip contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }} />
+                  <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
                 </PieChart>
               </ResponsiveContainer>
             </div>
@@ -163,10 +165,10 @@ export default function Analytics() {
               <h3 className="text-sm font-semibold text-slate-300 mb-4">Risk Probability vs Latitude</h3>
               <ResponsiveContainer width="100%" height={220}>
                 <ScatterChart>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="lat" name="Lat" unit="°" tick={{ fill: '#64748b', fontSize: 10 }} />
-                  <YAxis dataKey="prob" name="Prob" unit="%" tick={{ fill: '#64748b', fontSize: 10 }} />
-                  <Tooltip contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }}
+                  <CartesianGrid strokeDasharray="3 3" stroke={chart.gridStroke} />
+                  <XAxis dataKey="lat" name="Lat" unit="°" tick={{ fill: chart.axisStroke, fontSize: 10 }} />
+                  <YAxis dataKey="prob" name="Prob" unit="%" tick={{ fill: chart.axisStroke, fontSize: 10 }} />
+                  <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle}
                     formatter={(v: any, name: any) => [name === 'prob' ? `${v}%` : `${v}°`, name === 'prob' ? 'Probability' : 'Latitude']} />
                   <Scatter data={scatterData} fill="#3b82f6">
                     {scatterData.map((entry, i) => <Cell key={i} fill={RISK_COLORS[entry.level as keyof typeof RISK_COLORS] || '#6b7280'} />)}

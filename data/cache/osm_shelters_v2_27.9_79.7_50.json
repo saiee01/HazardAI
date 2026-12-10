@@ -1,0 +1,240 @@
+[
+  {
+    "osm_id": "node/7498021922",
+    "name": "G1 Hospital",
+    "latitude": 28.2959818,
+    "longitude": 79.4824538,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "G1 Hospital, Transport Nagar Road, Bareilly, Uttar Pradesh, 243123, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7030705824",
+    "name": "Anoop Hospital",
+    "latitude": 27.8911158,
+    "longitude": 79.9126665,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Anoop Hospital, SH29, Cantonment, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7027783638",
+    "name": "Sheela Hospital and Trauma Center",
+    "latitude": 27.8702964,
+    "longitude": 79.9069994,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sheela Hospital and Trauma Center, SH29, Cantonment, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7028817012",
+    "name": "Ayushman Hospital and Maternity Centre",
+    "latitude": 27.8745876,
+    "longitude": 79.9160944,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ayushman Hospital and Maternity Centre, NH731, Rosa, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7019563441",
+    "name": "Kamla Hospital and Maternity Center",
+    "latitude": 27.8676202,
+    "longitude": 79.9144361,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kamla Hospital and Maternity Center, NH731, Rosa, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7038123763",
+    "name": "Gurunanak Hospital, Shahjahanpur",
+    "latitude": 27.8701674,
+    "longitude": 79.9077594,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Gurunanak Hospital, Shahjahanpur, SH29, Cantonment, Shahjahanpur, Uttar Pradesh, 242301, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7020482628",
+    "name": "K L Memorial Hospital Pvt Ltd",
+    "latitude": 27.8787344,
+    "longitude": 79.9110693,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "K L Memorial Hospital Pvt Ltd, SH29, Cantonment, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7020925892",
+    "name": "Waseem Hospital",
+    "latitude": 27.873851,
+    "longitude": 79.9188849,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Waseem Hospital, NH731, Rosa, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7172783877",
+    "name": "District Male Hospital Shahjahanpur",
+    "latitude": 27.8595877,
+    "longitude": 79.8869495,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "District Male Hospital Shahjahanpur, NH30, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7187937303",
+    "name": "District Women Hospital Shahjahnpur",
+    "latitude": 27.8556488,
+    "longitude": 79.8950002,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "District Women Hospital Shahjahnpur, SH29, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7018091757",
+    "name": "Shekhar Hospital",
+    "latitude": 27.8746019,
+    "longitude": 79.9173195,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shekhar Hospital, NH731, Rosa, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7035164736",
+    "name": "Shri Balaji Hospital and Maternity Center",
+    "latitude": 27.872651,
+    "longitude": 79.9105583,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shri Balaji Hospital and Maternity Center, SH29, Cantonment, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4511048924",
+    "name": "NH731",
+    "latitude": 27.9170424,
+    "longitude": 79.9387521,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "NH731, Cantonment, Shahjahanpur, Uttar Pradesh, 242001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4226631791",
+    "name": "Mezbann Motel Restaurant",
+    "latitude": 27.8538903,
+    "longitude": 79.9380856,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Mezbann Motel Restaurant, NH30, Rosa, Shahjahanpur, Uttar Pradesh, 242306, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

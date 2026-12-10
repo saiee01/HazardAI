@@ -22,6 +22,11 @@ from data_acquisition import (
     TerrainLookupEngine,
     WeatherAcquirer,
 )
+from data_acquisition.environmental import (
+    fetch_terrain_metrics,
+    fetch_meteorological_data,
+)
+from database import get_db_connection
 from predictor import LandslidePredictor, WildfirePredictor, classify_risk
 from route_planner import RoutePlanner
 from schemas import (
@@ -81,8 +86,15 @@ class HomestayRecommender:
         logger.info("HomestayRecommender loaded %d POIs.", len(self.accommodations))
 
     def evaluate_location_hazard(self, lat: float, lon: float) -> dict[str, Any]:
-        """Evaluate wildfire and landslide hazard risk at a specific location."""
+        """Evaluate wildfire and landslide hazard risk at any Indian location."""
         terrain = self.terrain_lookup.get_terrain_features(lat, lon)
+        if terrain is None:
+            try:
+                terrain = fetch_terrain_metrics(lat, lon)
+            except Exception as exc:
+                logger.warning("Copernicus DEM terrain fetch failed at (%.4f, %.4f): %s", lat, lon, exc)
+                terrain = None
+
         if terrain is None:
             return {
                 "wildfire_risk": None,
@@ -94,13 +106,17 @@ class HomestayRecommender:
         try:
             weather = self.weather_acquirer.fetch_weather(lat, lon)
         except Exception as exc:
-            logger.warning("Weather fetch failed at (%.4f, %.4f): %s", lat, lon, exc)
-            return {
-                "wildfire_risk": None,
-                "landslide_risk": None,
-                "combined_risk": None,
-                "risk_level": "Unavailable",
-            }
+            logger.warning("WeatherAcquirer failed at (%.4f, %.4f): %s. Trying environmental service.", lat, lon, exc)
+            try:
+                weather = fetch_meteorological_data(lat, lon)
+            except Exception as exc2:
+                logger.warning("Environmental weather fetch failed at (%.4f, %.4f): %s", lat, lon, exc2)
+                return {
+                    "wildfire_risk": None,
+                    "landslide_risk": None,
+                    "combined_risk": None,
+                    "risk_level": "Unavailable",
+                }
 
         wf_input = {
             "latitude": lat,
@@ -153,9 +169,50 @@ class HomestayRecommender:
         ref_lon = request.destination_longitude if request.destination_longitude is not None else user_lon
 
         candidates: list[dict[str, Any]] = []
+        pool_by_id: dict[str, dict[str, Any]] = {}
+
+        for acc in self.accommodations:
+            pool_by_id[str(acc.get("osm_id"))] = acc
+
+        # Fetch dynamic India-wide OSM shelters/accommodations around reference point
+        if hasattr(self.accommodation_acquirer, "fetch_accommodations_around"):
+            try:
+                regional_pois = self.accommodation_acquirer.fetch_accommodations_around(
+                    ref_lat, ref_lon, request.max_distance_km
+                )
+                for acc in regional_pois:
+                    pool_by_id[str(acc.get("osm_id"))] = acc
+            except Exception as exc:
+                logger.warning("Regional shelter lookup failed at (%.4f, %.4f): %s", ref_lat, ref_lon, exc)
+
+        # Include verified active safe zones from SQLite database
+        try:
+            with get_db_connection() as conn:
+                rows = conn.execute(
+                    "SELECT id, name, state, facility_type, latitude, longitude, capacity, contact_phone "
+                    "FROM safe_zones WHERE is_active = 1"
+                ).fetchall()
+                for row in rows:
+                    sz_id = f"safezone/{row['id']}"
+                    pool_by_id[sz_id] = {
+                        "osm_id": sz_id,
+                        "name": row["name"],
+                        "latitude": float(row["latitude"]),
+                        "longitude": float(row["longitude"]),
+                        "facility_type": row["facility_type"] or "emergency_shelter",
+                        "is_emergency_shelter": True,
+                        "contact_phone": row["contact_phone"],
+                        "osm_tags": {"state_name": row["state"] or "", "source": "HazardAI Verified Safe Zone"},
+                        "price_per_night_inr": None,
+                        "rating": None,
+                        "capacity_beds": row["capacity"],
+                        "realtime_availability": None,
+                    }
+        except Exception as exc:
+            logger.warning("Failed to load DB safe_zones: %s", exc)
 
         # 1. Filter candidates by distance and shelter type
-        for acc in self.accommodations:
+        for acc in pool_by_id.values():
             acc_lat = acc["latitude"]
             acc_lon = acc["longitude"]
             dist_km = haversine_distance_km(ref_lat, ref_lon, acc_lat, acc_lon)
@@ -170,6 +227,10 @@ class HomestayRecommender:
                 "poi": acc,
                 "dist_km": dist_km,
             })
+
+        # Sort by distance and cap to closest 12 candidates for fast MCDA + routing evaluation
+        candidates.sort(key=lambda c: c["dist_km"])
+        candidates = candidates[: max(request.top_n * 3, 12)]
 
         if not candidates:
             return HomestayResponse(

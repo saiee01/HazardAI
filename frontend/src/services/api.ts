@@ -13,6 +13,10 @@ import type {
   EnvironmentalDataResponse,
   AuthResponse,
   AuthUser,
+  NotificationItem,
+  SOSCreatePayload,
+  SOSRecord,
+  SOSStatistics,
   SystemSettingsData,
 } from '../types';
 
@@ -374,6 +378,112 @@ export const api = {
   async getAdminAuditLogs(params?: { action?: string; q?: string }): Promise<any> {
     try {
       const { data } = await apiClient.get('/admin/audit-logs', { params });
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  // ─── SOS Emergency & Notifications Endpoints ─────────────────────────────
+  async createSOS(payload: SOSCreatePayload): Promise<SOSRecord> {
+    try {
+      const { data } = await apiClient.post<SOSRecord>('/sos/create', payload);
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async getMySOSRequests(): Promise<{ total: number; requests: SOSRecord[] }> {
+    try {
+      const { data } = await apiClient.get('/sos/my-requests');
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async getSOSDetail(sosId: string): Promise<SOSRecord> {
+    try {
+      const { data } = await apiClient.get<SOSRecord>(`/sos/${encodeURIComponent(sosId)}`);
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async cancelMySOS(sosId: string): Promise<SOSRecord> {
+    try {
+      const { data } = await apiClient.post<SOSRecord>(`/sos/${encodeURIComponent(sosId)}/cancel`);
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async getNotifications(): Promise<{ unread_count: number; notifications: NotificationItem[] }> {
+    try {
+      const { data } = await apiClient.get('/notifications');
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async markNotificationRead(notifId: number): Promise<void> {
+    try {
+      await apiClient.post(`/notifications/${notifId}/read`);
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async markAllNotificationsRead(): Promise<void> {
+    try {
+      await apiClient.post('/notifications/read-all');
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  // ─── Admin SOS Monitoring Endpoints ──────────────────────────────────────
+  async getAdminSOSList(params?: { status?: string; emergency_type?: string; q?: string }): Promise<{ total: number; requests: SOSRecord[] }> {
+    try {
+      const { data } = await apiClient.get('/admin/sos', { params });
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async getAdminSOSStatistics(): Promise<SOSStatistics> {
+    try {
+      const { data } = await apiClient.get<SOSStatistics>('/admin/sos/statistics');
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async getAdminSOSDetail(sosId: string): Promise<SOSRecord> {
+    try {
+      const { data } = await apiClient.get<SOSRecord>(`/admin/sos/${encodeURIComponent(sosId)}`);
+      return data;
+    } catch (err) {
+      return handleApiError(err);
+    }
+  },
+
+  async updateAdminSOSStatus(
+    sosId: string,
+    payload: {
+      status: 'Acknowledged' | 'Responding' | 'Resolved' | 'Cancelled';
+      assigned_responder?: string;
+      admin_notes?: string;
+    }
+  ): Promise<SOSRecord> {
+    try {
+      const { data } = await apiClient.patch<SOSRecord>(`/admin/sos/${encodeURIComponent(sosId)}/status`, payload);
       return data;
     } catch (err) {
       return handleApiError(err);

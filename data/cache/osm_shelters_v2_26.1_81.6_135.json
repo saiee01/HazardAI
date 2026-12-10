@@ -1,0 +1,818 @@
+[
+  {
+    "osm_id": "node/7507287624",
+    "name": "Surya Hospital",
+    "latitude": 25.3961824,
+    "longitude": 81.8701322,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Surya Hospital, Chak Bhatahi Road, ADA Colony, Naini, Karchhana, Prayagraj, Uttar Pradesh, 211008, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7507287658",
+    "name": "Siddhi Vinayak Hospital",
+    "latitude": 25.3488454,
+    "longitude": 81.860773,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Siddhi Vinayak Hospital, Karma Road, Chaka, Pipirasa, Karchhana, Prayagraj, Uttar Pradesh, 211010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7507287542",
+    "name": "Awami Hospital",
+    "latitude": 25.4138395,
+    "longitude": 81.8413476,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Awami Hospital, Mahewa-Rewa Marg, Mahewa, Naini, Karchhana, Prayagraj, Uttar Pradesh, 211007, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7507287665",
+    "name": "Surbhi Hospital",
+    "latitude": 25.430112,
+    "longitude": 81.8468066,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Surbhi Hospital, Gaughat Road, Roshan Bagh, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7019059265",
+    "name": "Jahangir Memorial Charitable Hospital",
+    "latitude": 25.4025358,
+    "longitude": 81.8692489,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Jahangir Memorial Charitable Hospital, Mirzapur Road, Railway Colony Naini, Kharkauni, Naini, Karchhana, Prayagraj, Uttar Pradesh, 211008, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4152488497",
+    "name": "Jeevan Jyoti Hospital, Allahabad",
+    "latitude": 25.436294,
+    "longitude": 81.8465893,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Jeevan Jyoti Hospital, Allahabad, Grand Trunk Road, Chowk, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7506643255",
+    "name": "Chandra Hospital",
+    "latitude": 26.440292,
+    "longitude": 80.2796814,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Chandra Hospital, Kanpur Bypass, Naubasta, Kanpur, Kanpur Nagar, Uttar Pradesh, 208027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7506643273",
+    "name": "New City Hospital",
+    "latitude": 26.4373156,
+    "longitude": 80.2826888,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "New City Hospital, Kanpur Bypass, Naubasta, Kanpur, Kanpur Nagar, Uttar Pradesh, 208022, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7017979038",
+    "name": "Shekhar Rastogi Eye Hospital",
+    "latitude": 26.4945033,
+    "longitude": 80.2790838,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shekhar Rastogi Eye Hospital, NH34, Kanpur, Kanpur Nagar, Uttar Pradesh, 208001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7506643282",
+    "name": "Delight Hospital",
+    "latitude": 26.4742698,
+    "longitude": 80.2837909,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Delight Hospital, School area, Kanpur, Kanpur Nagar, Uttar Pradesh, 208019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7513990138",
+    "name": "City Hospital",
+    "latitude": 25.1514288,
+    "longitude": 82.5721034,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "City Hospital, Station Road, Katra Bajirao, Mirzapur, Uttar Pradesh, 231001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7513990112",
+    "name": "Krishna Hospital",
+    "latitude": 25.1529914,
+    "longitude": 82.5785469,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Krishna Hospital, Station Road, Katra Bajirao, Mirzapur, Uttar Pradesh, 231001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1428329458",
+    "name": "Bus Stop",
+    "latitude": 26.8489933,
+    "longitude": 80.9475878,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Bus Stop, Ashok Marg, Hazratganj, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/675313251",
+    "name": "Lohia Path",
+    "latitude": 26.8551546,
+    "longitude": 80.9811954,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Lohia Path, Vipin Khand, Civil Lines, Lucknow, Uttar Pradesh, 226010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/971801506",
+    "name": "Lohia Path",
+    "latitude": 26.8436007,
+    "longitude": 80.9535183,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Lohia Path, Civil Lines, Lucknow, Uttar Pradesh, 226027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/508418486",
+    "name": "G20 Road",
+    "latitude": 26.8388651,
+    "longitude": 80.9916114,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "G20 Road, Sector 4, Malesemau, Lucknow, Uttar Pradesh, 226010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/971801500",
+    "name": "Rana Pratap Marg",
+    "latitude": 26.8461267,
+    "longitude": 80.9550597,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Rana Pratap Marg, Civil Lines, Lucknow, Uttar Pradesh, 226027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/971801502",
+    "name": "Park Road",
+    "latitude": 26.8450428,
+    "longitude": 80.9523347,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Park Road, Hazratganj, Lucknow, Uttar Pradesh, 226027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5277836225",
+    "name": "Hardoi Road",
+    "latitude": 26.8802014,
+    "longitude": 80.880366,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Hardoi Road, Sarfarazganj, Lucknow, Uttar Pradesh, 266003, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13462249536",
+    "name": "Ashok Marg",
+    "latitude": 26.8672627,
+    "longitude": 80.9564279,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ashok Marg, Nishat Ganj, Mahanagar Colony, Lucknow, Uttar Pradesh, 226006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/878552325",
+    "name": "kust rogi seva aashram",
+    "latitude": 25.4186554,
+    "longitude": 81.8211963,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "kust rogi seva aashram, Noorullah Road, Roshan Bagh, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1389441026",
+    "name": "NH19",
+    "latitude": 25.4250116,
+    "longitude": 81.9518632,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "NH19, Jhusi, Phulpur, Prayagraj, Uttar Pradesh, 211019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/10749877682",
+    "name": "GE Road",
+    "latitude": 25.4279001,
+    "longitude": 81.7887974,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "GE Road, Kalindipuram, Chakia, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1387396896",
+    "name": "SH58",
+    "latitude": 26.455022,
+    "longitude": 80.3517788,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "SH58, Kidwai Nagar, Kanpur, Kanpur Nagar, Uttar Pradesh, 208012, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14201839301",
+    "name": "Hotel I.P. Palace, Conference and Banquet",
+    "latitude": 26.8337988,
+    "longitude": 80.9183092,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel I.P. Palace, Conference and Banquet, Pan Dariba Marg, Arya Nagar, Lucknow, Uttar Pradesh, 266004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14202561901",
+    "name": "Hotel Vishwanath",
+    "latitude": 26.8336234,
+    "longitude": 80.9212314,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Vishwanath, Subhash Marg, Arya Nagar, Lucknow, Uttar Pradesh, 226004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14202554401",
+    "name": "HOTEL RAJ PALACE",
+    "latitude": 26.833721,
+    "longitude": 80.9178625,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "HOTEL RAJ PALACE, Pan Dariba Marg, Arya Nagar, Lucknow, Uttar Pradesh, 226004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/2322522420",
+    "name": "Hotel Metro",
+    "latitude": 26.818672,
+    "longitude": 80.907891,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Metro, Kanpur-Lucknow Road, Alambagh, Lucknow, Uttar Pradesh, 226005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/8899865491",
+    "name": "Purvanchal Hotel",
+    "latitude": 26.8733715,
+    "longitude": 81.0028984,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Purvanchal Hotel, Faizabad Road, Kamta, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14018860501",
+    "name": "Hotel Triveni Kalash",
+    "latitude": 25.5259038,
+    "longitude": 81.8556862,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Triveni Kalash, NH30, Shantipuram, Phaphamau, Soraon, Prayagraj, Uttar Pradesh, 211013, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12847114011",
+    "name": "Madina Hotel",
+    "latitude": 25.4319533,
+    "longitude": 81.8227736,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Madina Hotel, Atala Road, Kareli, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6207525487",
+    "name": "City Hotel",
+    "latitude": 25.4414098,
+    "longitude": 81.83851,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "City Hotel, Hewett Road, Chowk, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12844677889",
+    "name": "Hotel Valentines",
+    "latitude": 25.4502078,
+    "longitude": 81.8304419,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Valentines, Clive Road, Civil Lines, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9249545959",
+    "name": "hotel",
+    "latitude": 26.4430178,
+    "longitude": 80.2783126,
+    "facility_type": "fast_food",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "hotel, J812, Underpass, Kanpur, Kanpur Nagar, Uttar Pradesh, 208012, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1512630991",
+    "name": "Omaxe Hazratganj",
+    "latitude": 26.8117174,
+    "longitude": 80.997638,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Omaxe Hazratganj, 2/139, Sultanpur Road, Sarswan, Lucknow, Uttar Pradesh, 226002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1512663410",
+    "name": "Omaxe Mini Hazratganj",
+    "latitude": 26.8113944,
+    "longitude": 80.9963211,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Omaxe Mini Hazratganj, Sultanpur Road, Sarswan, Sarojani Nagar, Lucknow, Uttar Pradesh, 226030, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1457994889",
+    "name": "H.A.L. Guest House",
+    "latitude": 26.869516,
+    "longitude": 80.9863779,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "H.A.L. Guest House, Faizabad Road, Block A, Indira Nagar, Lucknow, Uttar Pradesh, 226016, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6634721888",
+    "name": "Power Grid Corporation Guest House",
+    "latitude": 26.8521721,
+    "longitude": 80.9822424,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Power Grid Corporation Guest House, 2/3, Vishal Khand, Gomti Nagar, Lucknow, Uttar Pradesh, 226010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6621697163",
+    "name": "Ram Krishna Guest House",
+    "latitude": 26.8450829,
+    "longitude": 80.9482153,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Ram Krishna Guest House, Park Road, Hazratganj, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11699197813",
+    "name": "Guest House A",
+    "latitude": 26.7699661,
+    "longitude": 80.9917871,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House A, Sultanpur Road, Marhar Mau Khurd, Sarojani Nagar, Lucknow, Uttar Pradesh, 226030, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11698456688",
+    "name": "Guest House Number 2",
+    "latitude": 26.8688023,
+    "longitude": 81.0236298,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House Number 2, Viraj Khand Road, Vijayant Khand, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/10540103108",
+    "name": "Janardan Guest House Lucknow",
+    "latitude": 26.9294726,
+    "longitude": 80.9350308,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Janardan Guest House Lucknow, 643/068, Bhitauli Flyover, Bhitauli, Bakshi Ka Talab, Lucknow, Uttar Pradesh, 226020, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11698466981",
+    "name": "Guest House 2",
+    "latitude": 26.8686833,
+    "longitude": 81.0241717,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House 2, Viraj Khand Road, Vijayant Khand, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11698437040",
+    "name": "Guest House 1",
+    "latitude": 26.8689479,
+    "longitude": 81.0229991,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House 1, Viraj Khand Road, Vijayant Khand, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11698466707",
+    "name": "Guest House 4",
+    "latitude": 26.8685952,
+    "longitude": 81.024713,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House 4, Viraj Khand Road, Vijayant Khand, Lucknow, Uttar Pradesh, 226001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7897397106",
+    "name": "Guest House",
+    "latitude": 25.4108005,
+    "longitude": 81.9091196,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House, NH319D, Jhusi, Phulpur, Prayagraj, Uttar Pradesh, 211019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4162241389",
+    "name": "parinay guest house",
+    "latitude": 25.4394682,
+    "longitude": 81.8597057,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "parinay guest house, Old Bairhana Chauraha, New Bairahana, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6433492485",
+    "name": "Arora Guest House",
+    "latitude": 25.4531758,
+    "longitude": 81.8246641,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Arora Guest House, Purushottamdas Tandon Marg, Civil Lines, Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

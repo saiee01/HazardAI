@@ -1,0 +1,699 @@
+[
+  {
+    "osm_id": "node/6998259299",
+    "name": "Deulekh Hospital",
+    "latitude": 29.522199,
+    "longitude": 80.8194624,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Deulekh Hospital, Bajang Road, Tolyan, Bithadchir-05, Deulekh, Bithadchir, बझाङ, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6998259300",
+    "name": "Deulekh Hospital",
+    "latitude": 29.5218366,
+    "longitude": 80.8193072,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Deulekh Hospital, Bajang Road, Suwakot Bazar, Bithadchir-05, Deulekh, Bithadchir, बझाङ, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7486360448",
+    "name": "Healing Touch Hospital",
+    "latitude": 29.5846352,
+    "longitude": 80.2210437,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Healing Touch Hospital, Jhulaghat Road, Kashni, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7486360412",
+    "name": "Kilkari Hospital",
+    "latitude": 29.5860683,
+    "longitude": 80.2124683,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kilkari Hospital, Pithoragarh to Bans, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7121752350",
+    "name": "Government Female Hospital, Pithoragarh",
+    "latitude": 29.5862302,
+    "longitude": 80.2132773,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Female Hospital, Pithoragarh, Pithoragarh to Bans, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7486360415",
+    "name": "T.B. Hospital",
+    "latitude": 29.5831128,
+    "longitude": 80.212809,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "T.B. Hospital, NH9, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6957987679",
+    "name": "Dr Renu Jagdish Hospital",
+    "latitude": 29.5844182,
+    "longitude": 80.2040657,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dr Renu Jagdish Hospital, Pithoragarh to Bans, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7486360393",
+    "name": "Sanwal Hospital",
+    "latitude": 29.590269,
+    "longitude": 80.218507,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sanwal Hospital, NH9, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7121752359",
+    "name": "Government Hospital Muwani",
+    "latitude": 29.7507335,
+    "longitude": 80.1331701,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital Muwani, SH 60, Bhes, Muwani, Didihat, Pithoragarh district, Uttarakhand, 262552, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7479937271",
+    "name": "Government Hospital, Jalmani",
+    "latitude": 29.8792682,
+    "longitude": 79.9747553,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, Jalmani, SH 60, uttardug, Sankot, Kanda, Bageshwar, Uttarakhand, 263640, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7479937226",
+    "name": "Governnment Hospital",
+    "latitude": 29.8801149,
+    "longitude": 79.9810673,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Governnment Hospital, SH 60, uttardug, Sankot, Kanda, Bageshwar, Uttarakhand, 263640, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1052722842",
+    "name": "जिल्ला अस्पताल बैतडी",
+    "latitude": 29.559374,
+    "longitude": 80.4181183,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "जिल्ला अस्पताल बैतडी, Way To National  brighter Academy, Gothalapani Bazar, Rigtoli, Dasharathchanda-05, दशरथचन्द, Dasharathchanda, बैतडी, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520242950",
+    "name": "Shelter",
+    "latitude": 30.062178,
+    "longitude": 80.5075785,
+    "facility_type": "animal_shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shelter, Bona to Teejam, Sungdom, Dharchula, Pithoragarh district, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520252414",
+    "name": "Shepherd shelter",
+    "latitude": 30.0617422,
+    "longitude": 80.4975617,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shepherd shelter, Bona to Teejam, Sungdom, Dharchula, Pithoragarh district, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520261509",
+    "name": "Lilam to Martoli",
+    "latitude": 30.1804342,
+    "longitude": 80.2713347,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Lilam to Martoli, Lilam, Buin, Munsiari tehsil, Pithoragarh district, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520210189",
+    "name": "Kapkot",
+    "latitude": 30.2515917,
+    "longitude": 79.9941225,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/8324662042",
+    "name": "NH109K",
+    "latitude": 30.0792149,
+    "longitude": 80.1135618,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "NH109K, Bhurting, Balla, Munsiari tehsil, Pithoragarh district, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12707511501",
+    "name": "Hotel ApiNampa",
+    "latitude": 29.667779,
+    "longitude": 80.544392,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel ApiNampa, Mahakali Highway, Dhanakheti, Shailyashikhar-09, गोकुलेश्वर, Shailyashikhar, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13605660358",
+    "name": "kripal Hotel",
+    "latitude": 29.60323,
+    "longitude": 80.6933902,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "kripal Hotel, 74DR018, Purchaudi-01, Purchaudi, बैतडी, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4750740537",
+    "name": "Shikhar Hotel",
+    "latitude": 29.8344182,
+    "longitude": 80.5316465,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Shikhar Hotel, Mahakali Highway, तल्लो मोहती, Dhauligadgau, Mahakali-05, Khalanga, Mahakali, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14295765719",
+    "name": "Hotel Samrat",
+    "latitude": 29.5830845,
+    "longitude": 80.2117008,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Samrat, NH9, Pithoragarh, Pithoragarh Tehsil, Pithoragarh district, Uttarakhand, 262501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6564485485",
+    "name": "Hotel Bala Paradise & Restaurant",
+    "latitude": 30.0672428,
+    "longitude": 80.2377405,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Bala Paradise & Restaurant, NH109K, Munsyari, Munsiari tehsil, Pithoragarh district, Uttarakhand, 262554, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1311411875",
+    "name": "NH03",
+    "latitude": 29.5613159,
+    "longitude": 80.4194456,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "NH03, Gothalapani Bazar, Rigtoli, Dasharathchanda-05, Gothalapani, Dasharathchanda, बैतडी, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9697665866",
+    "name": "बिस्ट होटल",
+    "latitude": 29.8484312,
+    "longitude": 80.5529998,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "बिस्ट होटल, 75DR009, Tallo Jhasku, Mahakali-04, Jaijhul, Mahakali, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5198499794",
+    "name": "Chamlek",
+    "latitude": 29.6188868,
+    "longitude": 80.5478482,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Chamlek, Chamlekh-Bagaura Way, Bhagauti, Dogadakedar-01, Sunalibata, Dogadakedar, बैतडी, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/429807251",
+    "name": "Jatoli",
+    "latitude": 30.142874,
+    "longitude": 79.9232836,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Jatoli, Jatuli, Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/428123686",
+    "name": "Kharkiya to Kheta",
+    "latitude": 30.0937129,
+    "longitude": 79.9186742,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Kharkiya to Kheta, Patak, Badiyakot, Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/720793606",
+    "name": "Bajang Road",
+    "latitude": 29.533144,
+    "longitude": 80.8109944,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Bajang Road, Dungri Gaun, Bithadchir-05, Lim, Bithadchir, बझाङ, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1071305620",
+    "name": "Mahakali Highway",
+    "latitude": 29.5233561,
+    "longitude": 80.5099158,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Mahakali Highway, Jeude, Surnaya-02, Surnaya, बैतडी, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1546682063",
+    "name": "PWD Guest House",
+    "latitude": 29.8037994,
+    "longitude": 80.2469964,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "PWD Guest House, PWD Guest House Road, Barla, Didihat, Pithoragarh district, Uttarakhand, 262551, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/8324636115",
+    "name": "Guest house",
+    "latitude": 30.0941894,
+    "longitude": 80.2426107,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest house, NH109K, Ranti, Jainti Band, Munsiari tehsil, Pithoragarh district, Uttarakhand, 262554, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520184160",
+    "name": "Guest house",
+    "latitude": 30.2024109,
+    "longitude": 79.9978576,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest house, Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520232704",
+    "name": "Rest house",
+    "latitude": 30.143012,
+    "longitude": 79.9655429,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Rest house, Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6564481490",
+    "name": "Sahara Homestay",
+    "latitude": 30.0643962,
+    "longitude": 80.2381575,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sahara Homestay, NH109K, Munsyari, Munsiari tehsil, Pithoragarh district, Uttarakhand, 262554, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5645503321",
+    "name": "Johar hilltop",
+    "latitude": 30.0685331,
+    "longitude": 80.2362183,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Johar hilltop, NH109K, Munsyari, Munsiari tehsil, Pithoragarh district, Uttarakhand, 262554, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/429807249",
+    "name": "KMVN Jatuli",
+    "latitude": 30.1424312,
+    "longitude": 79.9224307,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "KMVN Jatuli, Jatoli, Jatuli, Kapkot, Bageshwar, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/232451924",
+    "name": "PWD Dhakuri",
+    "latitude": 30.0769152,
+    "longitude": 79.9186414,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "PWD Dhakuri, Kharkiya to Kheta, Patak, Badiyakot, Kapkot, Bageshwar, Uttarakhand, 263679, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6520256949",
+    "name": "Dhaba shelter",
+    "latitude": 30.1998652,
+    "longitude": 80.2620905,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Dhaba shelter, Lilam to Martoli, Lilam, Buin, Munsiari tehsil, Pithoragarh district, Uttarakhand, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5310409121",
+    "name": "sunita ko ghar",
+    "latitude": 29.683852,
+    "longitude": 80.6513672,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "sunita ko ghar, 75DR010, Shailyashikhar-01, Balach, Shailyashikhar, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5196415424",
+    "name": "मामा घर",
+    "latitude": 29.7856105,
+    "longitude": 80.4349631,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "मामा घर, Mahakali Highway, सकार, दत्तु, Mahakali-09, Dattu, Mahakali, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1070700328",
+    "name": "75DR009",
+    "latitude": 29.8014066,
+    "longitude": 80.6208379,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "75DR009, मैखोली, Maikholi, Naugad-02, मुल्ला, Naugad, दार्चुला, सुदूरपश्चिम प्रदेश, नेपाल"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "osm_id": "node/7025126885",
+    "name": "Shri Ram Ganga Hospital",
+    "latitude": 28.3339901,
+    "longitude": 79.3991308,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shri Ram Ganga Hospital, Badaun Bypass Road, Bareilly, Uttar Pradesh, 243001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7035771420",
+    "name": "Saran Hospital & Institute of Para Medical Sciences",
+    "latitude": 28.3405036,
+    "longitude": 79.4115454,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Saran Hospital & Institute of Para Medical Sciences, Maalgodam Road, Bareilly, Uttar Pradesh, 243122, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7018444589",
+    "name": "Ravi Sadhana Hospital",
+    "latitude": 28.3131463,
+    "longitude": 79.4175321,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ravi Sadhana Hospital, Badaun Road, Kandharpur, Bareilly, Uttar Pradesh, 243001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7018564206",
+    "name": "Hora Hospital",
+    "latitude": 28.3382728,
+    "longitude": 79.4073494,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Hora Hospital, Station Road, Bareilly Cantonment, Bareilly, Uttar Pradesh, 243001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7033579639",
+    "name": "Sewa Hospital and IVF Centre",
+    "latitude": 28.3408618,
+    "longitude": 79.4115541,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sewa Hospital and IVF Centre, Maalgodam Road, Bareilly, Uttar Pradesh, 243001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7034980668",
+    "name": "Jan Seva Hospital",
+    "latitude": 28.3221402,
+    "longitude": 79.3917882,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Jan Seva Hospital, Badaun Bypass Road, Bareilly, Uttar Pradesh, 243001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7498021922",
+    "name": "G1 Hospital",
+    "latitude": 28.2959818,
+    "longitude": 79.4824538,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "G1 Hospital, Transport Nagar Road, Bareilly, Uttar Pradesh, 243123, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7165125407",
+    "name": "District Male Hospital Budaun",
+    "latitude": 28.027692,
+    "longitude": 79.1254409,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "District Male Hospital Budaun, SH33, Budaun, Badaun, Uttar Pradesh, 243601, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7175677447",
+    "name": "District Women Hospital Budaun",
+    "latitude": 28.0298975,
+    "longitude": 79.1263877,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "District Women Hospital Budaun, SH33, Budaun, Badaun, Uttar Pradesh, 243601, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7028345702",
+    "name": "Sanjivani Hospital, Budaun",
+    "latitude": 28.0010433,
+    "longitude": 79.0152343,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sanjivani Hospital, Budaun, NH21, Ujhani, Budaun, Badaun, Uttar Pradesh, 243601, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7021131940",
+    "name": "Hira Hospital",
+    "latitude": 28.0352327,
+    "longitude": 79.122308,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Hira Hospital, SH33, Budaun, Badaun, Uttar Pradesh, 243601, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7187945511",
+    "name": "Government Hospital BILSI",
+    "latitude": 28.1282218,
+    "longitude": 78.906346,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital BILSI, SH51, Bilsi, Bisauli, Badaun, Uttar Pradesh, 243724, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -2,6 +2,7 @@ import { Mountain, Flame, Activity, CheckCircle, XCircle, AlertTriangle, Clock, 
 import { Link } from 'react-router-dom';
 import { useHealth } from '../../hooks/useHealth';
 import { usePredictionHistory } from '../../hooks/usePredictionHistory';
+import { useChartTheme } from '../../context/ThemeContext';
 import StatCard from '../common/StatCard';
 import PageHeader from '../common/PageHeader';
 import { RiskBadge } from '../common/RiskIndicator';
@@ -21,6 +22,7 @@ const RISK_COLORS = {
 export default function Dashboard() {
   const { health, loading: healthLoading, error: healthError } = useHealth();
   const { history, clear } = usePredictionHistory();
+  const chart = useChartTheme();
 
   const wildfireHistory = history.filter(h => h.type === 'wildfire');
   const landslideHistory = history.filter(h => h.type === 'landslide');
@@ -132,7 +134,7 @@ export default function Dashboard() {
                       <Cell key={entry.name} fill={RISK_COLORS[entry.name as keyof typeof RISK_COLORS] || '#6b7280'} />
                     ))}
                   </Pie>
-                  <Tooltip contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }} />
+                  <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
                 </PieChart>
               </ResponsiveContainer>
             )}
@@ -157,7 +159,7 @@ export default function Dashboard() {
                       <Cell key={entry.name} fill={RISK_COLORS[entry.name as keyof typeof RISK_COLORS] || '#6b7280'} />
                     ))}
                   </Pie>
-                  <Tooltip contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }} />
+                  <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
                 </PieChart>
               </ResponsiveContainer>
             )}
@@ -173,14 +175,16 @@ export default function Dashboard() {
                   probability: Math.round(('fire_probability' in h.result ? h.result.fire_probability : h.result.landslide_probability) * 100),
                   type: h.type,
                 }))}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                  <XAxis dataKey="name" tick={{ fill: '#64748b', fontSize: 10 }} />
-                  <YAxis tick={{ fill: '#64748b', fontSize: 10 }} domain={[0, 100]} unit="%" />
+                  <CartesianGrid strokeDasharray="3 3" stroke={chart.gridStroke} />
+                  <XAxis dataKey="name" tick={{ fill: chart.axisStroke, fontSize: 10 }} />
+                  <YAxis tick={{ fill: chart.axisStroke, fontSize: 10 }} domain={[0, 100]} unit="%" />
                   <Tooltip
-                    contentStyle={{ background: '#1e293b', border: '1px solid #334155', borderRadius: 8 }}
+                    contentStyle={chart.tooltipStyle}
+                    labelStyle={chart.tooltipLabelStyle}
+                    itemStyle={chart.tooltipItemStyle}
                     formatter={(v: any) => [`${v}%`, 'Risk Probability']}
                   />
-                  <Bar dataKey="probability" fill="#3b82f6" radius={[3, 3, 0, 0]} />
+                  <Bar dataKey="probability" fill={chart.barPrimary} radius={[3, 3, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>

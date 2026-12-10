@@ -1,0 +1,818 @@
+[
+  {
+    "osm_id": "way/352962484",
+    "name": "Hospital",
+    "latitude": 19.2179238,
+    "longitude": 72.8654608,
+    "facility_type": "commercial",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Hospital, Rivali Park Road, Rivali Park, Borivali East, R/C Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400066, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4211040735",
+    "name": "Hospital",
+    "latitude": 19.1720086,
+    "longitude": 72.9599368,
+    "facility_type": "bus_stop",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "highway",
+      "display_name": "Hospital, Mahatma Phule Marg, Gavan Pada Koliwada, Mulund East, T Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9027663699",
+    "name": "Radhakrishna Hospital",
+    "latitude": 19.1829552,
+    "longitude": 72.9749344,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Radhakrishna Hospital, 123, Dr Hemu Kalani Road, Parshi Wadi, Kopri, Thane, Thane Subdistrict, Thane, Maharashtra, 400605, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7601732149",
+    "name": "Government Hospital, Juchandra",
+    "latitude": 19.3572331,
+    "longitude": 72.870504,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, Juchandra, Juchandra Road Sane Guruji Marg, Juchandra, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401208, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6189712377",
+    "name": "Highway Hospital हायवे हॉस्पिटल",
+    "latitude": 19.4601934,
+    "longitude": 72.8851639,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Highway Hospital हायवे हॉस्पिटल, Mumbai Delhi Highway, Shirsad, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401303, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7601784626",
+    "name": "Government Hospital, sativli",
+    "latitude": 19.405524,
+    "longitude": 72.8736549,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, sativli, Vasai Road, Waliv, Ambawadi, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401208, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7656512800",
+    "name": "Al-Hasan Children Hospital",
+    "latitude": 19.420469,
+    "longitude": 72.815941,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Al-Hasan Children Hospital, Nalasopara Flyover, Nallasopara West, Nala Sopara, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401203, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7656512745",
+    "name": "Vikas Children Hospital",
+    "latitude": 19.379493,
+    "longitude": 72.828042,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Vikas Children Hospital, Bassein Road, Vasai Road, Vasai, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401202, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7043269167",
+    "name": "Krishna Hospital, Vasai",
+    "latitude": 19.3823763,
+    "longitude": 72.8236967,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Krishna Hospital, Vasai, 60 Feet Road, Navghar-Manikpur, Vasai, Vasai-Virar, Vasai Subdistrict, Thane, Maharashtra, 421202, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7656512750",
+    "name": "Patil Hospital",
+    "latitude": 19.419617,
+    "longitude": 72.815243,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Patil Hospital, Station Road, Nallasopara West, Nala Sopara, Vasai-Virar, Vasai Subdistrict, Palghar, Maharashtra, 401303, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7043260875",
+    "name": "Krishna Hospital, Nallasopara",
+    "latitude": 19.4181746,
+    "longitude": 72.8157721,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Krishna Hospital, Nallasopara, ST Depot Road, Nallasopara West, Nala Sopara, Vasai-Virar, Vasai Subdistrict, Thane, Maharashtra, 401203, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7044778897",
+    "name": "Dr Dandawate's Sushrut Hospital",
+    "latitude": 19.4197821,
+    "longitude": 72.8145896,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dr Dandawate's Sushrut Hospital, Station Road, Nallasopara West, Nala Sopara, Vasai-Virar, Vasai Subdistrict, Thane, Maharashtra, 401203, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/360246333",
+    "name": "Shelter",
+    "latitude": 19.0568834,
+    "longitude": 72.8256095,
+    "facility_type": "apartments",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Shelter, Saint Francis Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1473196643",
+    "name": "Senapati Bapat Marg",
+    "latitude": 19.0249492,
+    "longitude": 72.8459452,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Senapati Bapat Marg, Telephone Colony, Matunga West, G/N Ward, Mumbai Zone 2, Mumbai, Mumbai City District, Maharashtra, 400016, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1378123602",
+    "name": "Khareghat Road",
+    "latitude": 19.0217204,
+    "longitude": 72.8470905,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Khareghat Road, Matunga East, F/N Ward, Mumbai Zone 2, Mumbai, Mumbai City District, Maharashtra, 400014, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1455096286",
+    "name": "Naushad Ali Road",
+    "latitude": 19.0593864,
+    "longitude": 72.821419,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Naushad Ali Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1287697988",
+    "name": "Green Wheels Along Blue Lines",
+    "latitude": 19.1540791,
+    "longitude": 72.9268794,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Green Wheels Along Blue Lines, Lok Rachna, Mulund Colony, T Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400078, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1006878176",
+    "name": "E.S. Patanwala Marg",
+    "latitude": 18.9788184,
+    "longitude": 72.8372813,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "E.S. Patanwala Marg, Mustafa Bazaar, Byculla East, E Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1328347051",
+    "name": "Oshiwara Garden Road",
+    "latitude": 19.1468066,
+    "longitude": 72.8454287,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Oshiwara Garden Road, Oshiwara, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400102, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/844469866",
+    "name": "Waghjai Devi Mata Mandir Marg",
+    "latitude": 19.1809754,
+    "longitude": 72.9669835,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Waghjai Devi Mata Mandir Marg, Anand Nagar, Hariom Nagar, Mumbai Zone 6, Thane, Thane Subdistrict, Thane, Maharashtra, 400081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/844774346",
+    "name": "Kopri Flyover",
+    "latitude": 19.1804687,
+    "longitude": 72.9673936,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kopri Flyover, Anand Nagar, Hariom Nagar, Mumbai Zone 6, Thane, Thane Subdistrict, Thane, Maharashtra, 400081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/840070618",
+    "name": "Station Road",
+    "latitude": 19.180512,
+    "longitude": 72.9686563,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Station Road, Kopri Colony, Hariom Nagar, Thane, Thane Subdistrict, Thane, Maharashtra, 400081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12855220560",
+    "name": "Waghjai Devi Mata Mandir Marg",
+    "latitude": 19.1795135,
+    "longitude": 72.9667114,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Waghjai Devi Mata Mandir Marg, Anand Nagar, Hariom Nagar, Mumbai Zone 6, Thane, Thane Subdistrict, Thane, Maharashtra, 400081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5839259786",
+    "name": "Duck Line Road",
+    "latitude": 19.1595741,
+    "longitude": 72.9287728,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Duck Line Road, Tanajiwadi, Sonapur, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400082, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/353423394",
+    "name": "Regent Hotel",
+    "latitude": 18.9217634,
+    "longitude": 72.8319766,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Regent Hotel, Nanabhai Moos Marg (Upper Colaba Road), Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400021, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/40384228",
+    "name": "Garden Hotel",
+    "latitude": 18.9189726,
+    "longitude": 72.8307421,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Garden Hotel, Shri Haji Niyaz Ahmed Azmi Marg, Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3206255569",
+    "name": "hotel",
+    "latitude": 19.0650055,
+    "longitude": 72.929413,
+    "facility_type": "restaurant",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "hotel, road no12 plot no41 azad nagar shivaji nagar baiganwadi mumbai 400043, 90 Feet Road, Pant Nagar, Ghatkopar East, N Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400043, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12771009076",
+    "name": "Hotel Broadway Colaba",
+    "latitude": 18.9224171,
+    "longitude": 72.8315865,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Broadway Colaba, Nanabhai Moos Marg (Upper Colaba Road), Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400021, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6185698086",
+    "name": "Hotel Al Mehraj (correct location)",
+    "latitude": 18.9556766,
+    "longitude": 72.8369019,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Al Mehraj (correct location), Hazrat Abbas Street, Khadak, Masjid Bunder, B Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400009, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14213578563",
+    "name": "Hotel Starlight",
+    "latitude": 19.1260349,
+    "longitude": 72.8562559,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Starlight, Western Express Highway, Aghadi Nagar, MIDC, K/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400060, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3518703303",
+    "name": "Holiday Inn International Hotel",
+    "latitude": 19.1030238,
+    "longitude": 72.8872771,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Holiday Inn International Hotel, Baji Pasalkar Marg (Saki Vihar Road), Chandivali, L Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District, Maharashtra, 400076, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/206478064",
+    "name": "The Westin Mumbai Powai Lake",
+    "latitude": 19.1349206,
+    "longitude": 72.9018792,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "The Westin Mumbai Powai Lake, #2&3B, Saki Vihar Road, Paspoli Village, Powai, S Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400087, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/905319551",
+    "name": "HBNI Hostel",
+    "latitude": 19.0374238,
+    "longitude": 72.924454,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "HBNI Hostel, Dr. Homi J. Bhabha Road, Anushakti Nagar, M/E Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District, Maharashtra, 400094, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/54224854",
+    "name": "Taj Wellington Mews",
+    "latitude": 18.9218029,
+    "longitude": 72.8286105,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Taj Wellington Mews, Nathalal M. Parikh Road, Shiv Shakti Nagar, Colaba, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/353789529",
+    "name": "Tata Memorial Hospital Post Graduate's Hostel",
+    "latitude": 19.0366473,
+    "longitude": 72.9100513,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Tata Memorial Hospital Post Graduate's Hostel, C V Raman Road, Anushakti Nagar, M/E Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District, Maharashtra, 400094, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/353351811",
+    "name": "The Ambassador",
+    "latitude": 18.9337715,
+    "longitude": 72.8248033,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "The Ambassador, Veer Nariman Road, Churchgate, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400020, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1544960676",
+    "name": "Guest House",
+    "latitude": 19.1673257,
+    "longitude": 72.8792531,
+    "facility_type": "college",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Guest House, Swami vivekanand Rd, Nagari Niwara Colony, P/N Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400065, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/522008032",
+    "name": "Aarey Guest House",
+    "latitude": 19.1436974,
+    "longitude": 72.8824318,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Aarey Guest House, Aarey Colony Road, Navjeevan Nagar, Aarey Milk Colony, P/S Ward, Mumbai Zone 4, Mumbai, Mumbai Suburban District, Maharashtra, 400065, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9740687823",
+    "name": "Central Government Touring Officers Guest House",
+    "latitude": 18.9594735,
+    "longitude": 72.8012181,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Central Government Touring Officers Guest House, Laxmibai Jagmohandas Marg, Malabar Hill, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/487526196",
+    "name": "Guest House",
+    "latitude": 19.0716159,
+    "longitude": 73.1236668,
+    "facility_type": "yes",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Guest House, Temple, Maharashtra Industrial Development Centre - MIDC Taloja, Tondhare, Devichapada, Panvel, Panvel Subdistrict, Raigad, Maharashtra, 410208, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/116328142",
+    "name": "Adarsh Hotel",
+    "latitude": 18.950685,
+    "longitude": 72.8287032,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Adarsh Hotel, Kalbadevi Road, Navi Wadi, Kalbadevi, C Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400002, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/249860361",
+    "name": "Gujarati Samaj Bhavan",
+    "latitude": 19.1438315,
+    "longitude": 72.8310221,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Gujarati Samaj Bhavan, Oshiwara, K/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400102, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/353354130",
+    "name": "Relax",
+    "latitude": 18.9517157,
+    "longitude": 72.8379765,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Relax, Sayed Mukri Street, Dana Bandar, Masjid Bunder, B Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400009, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4621957990",
+    "name": "Shubash Lodge",
+    "latitude": 19.0615295,
+    "longitude": 72.9008583,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Shubash Lodge, D Saraswati Marg (Central Avenue), Phule Nagar, Chembur, M/W Ward, Mumbai Zone 5, Mumbai, Mumbai Suburban District, Maharashtra, 400089, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4717746493",
+    "name": "Bed and Breakfast at Colava",
+    "latitude": 18.9207363,
+    "longitude": 72.8307296,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Bed and Breakfast at Colava, Nanabhai Moos Marg (Upper Colaba Road), Apollo Bandar, Koli Nagar, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400021, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/1056702163",
+    "name": "Hotel Lawrence",
+    "latitude": 18.9278369,
+    "longitude": 72.8326261,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Lawrence, Sai Baba Road, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400039, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6789090825",
+    "name": "Aristo Hospitality Apartment Santacruz",
+    "latitude": 19.0818622,
+    "longitude": 72.8440285,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Aristo Hospitality Apartment Santacruz, 1201, Guru Narayan Marg, Anand Nagar, Golibar, H/E Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400055, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4844717528",
+    "name": "Anupam",
+    "latitude": 18.956986,
+    "longitude": 72.8203463,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Anupam, Vithalbhai Patel Road, Girgaon, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400004, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

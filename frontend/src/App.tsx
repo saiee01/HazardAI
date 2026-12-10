@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
+import { ThemeProvider } from './context/ThemeContext';
 import ProtectedRoute from './components/auth/ProtectedRoute';
 import LoginPage from './components/auth/LoginPage';
 import AppLayout from './components/layout/AppLayout';
@@ -17,9 +18,12 @@ import EmergencyInfo from './components/emergency/EmergencyInfo';
 import MyPredictionHistory from './components/user/MyPredictionHistory';
 import MyRouteHistory from './components/user/MyRouteHistory';
 import ProfileSettings from './components/user/ProfileSettings';
+import SOSEmergencyPage from './components/user/SOSEmergencyPage';
+import MySOSHistory from './components/user/MySOSHistory';
 
 // New Admin Pages
 import AdminDashboard from './components/admin/AdminDashboard';
+import AdminSOSMonitoring from './components/admin/AdminSOSMonitoring';
 import UserManagement from './components/admin/UserManagement';
 import AdminPredictionHistory from './components/admin/AdminPredictionHistory';
 import AdminRouteHistory from './components/admin/AdminRouteHistory';
@@ -32,9 +36,10 @@ import AuditLogs from './components/admin/AuditLogs';
 
 export default function App() {
   return (
-    <AuthProvider>
-      <BrowserRouter>
-        <Routes>
+    <ThemeProvider>
+      <AuthProvider>
+        <BrowserRouter>
+          <Routes>
           <Route path="/login" element={<LoginPage />} />
 
           {/* USER PANEL ROUTES */}
@@ -47,6 +52,8 @@ export default function App() {
               <Route path="/evacuation" element={<EvacuationPlanner />} />
               <Route path="/analytics" element={<Analytics />} />
               <Route path="/emergency" element={<EmergencyInfo />} />
+              <Route path="/sos" element={<SOSEmergencyPage />} />
+              <Route path="/my-sos" element={<MySOSHistory />} />
               <Route path="/my-predictions" element={<MyPredictionHistory />} />
               <Route path="/my-routes" element={<MyRouteHistory />} />
               <Route path="/profile" element={<ProfileSettings />} />
@@ -57,6 +64,7 @@ export default function App() {
           <Route element={<ProtectedRoute allowedRoles={['ADMIN']} />}>
             <Route element={<AppLayout />}>
               <Route path="/admin" element={<AdminDashboard />} />
+              <Route path="/admin/sos" element={<AdminSOSMonitoring />} />
               <Route path="/admin/users" element={<UserManagement />} />
               <Route path="/admin/predictions" element={<AdminPredictionHistory />} />
               <Route path="/admin/routes" element={<AdminRouteHistory />} />
@@ -70,8 +78,9 @@ export default function App() {
           </Route>
 
           <Route path="*" element={<Navigate to="/login" replace />} />
-        </Routes>
-      </BrowserRouter>
-    </AuthProvider>
+          </Routes>
+        </BrowserRouter>
+      </AuthProvider>
+    </ThemeProvider>
   );
 }

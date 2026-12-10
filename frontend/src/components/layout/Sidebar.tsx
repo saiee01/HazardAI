@@ -21,18 +21,21 @@ import {
   Activity,
   ShieldCheck,
   FileText,
+  AlertOctagon,
 } from 'lucide-react';
 import clsx from 'clsx';
 import { useAuth } from '../../context/AuthContext';
 
 const userNavItems = [
   { to: '/', icon: LayoutDashboard, label: 'Dashboard', end: true },
+  { to: '/sos', icon: AlertOctagon, label: 'SOS Emergency' },
   { to: '/landslide', icon: Mountain, label: 'Landslide Prediction' },
   { to: '/wildfire', icon: Flame, label: 'Wildfire Prediction' },
   { to: '/map', icon: Map, label: 'Hazard Map' },
   { to: '/evacuation', icon: Route, label: 'Evacuation Planner' },
   { to: '/analytics', icon: BarChart3, label: 'Risk Analytics' },
   { to: '/emergency', icon: AlertTriangle, label: 'Emergency Information' },
+  { to: '/my-sos', icon: AlertOctagon, label: 'My SOS History' },
   { to: '/my-predictions', icon: History, label: 'My Prediction History' },
   { to: '/my-routes', icon: Navigation, label: 'My Route History' },
   { to: '/profile', icon: UserCog, label: 'My Profile / Account Settings' },
@@ -40,6 +43,7 @@ const userNavItems = [
 
 const adminNavItems = [
   { to: '/admin', icon: LayoutDashboard, label: 'Admin Dashboard', end: true },
+  { to: '/admin/sos', icon: AlertOctagon, label: 'SOS Monitoring' },
   { to: '/admin/users', icon: Users, label: 'User Management' },
   { to: '/admin/predictions', icon: History, label: 'Prediction History' },
   { to: '/admin/routes', icon: Navigation, label: 'Evacuation Route History' },

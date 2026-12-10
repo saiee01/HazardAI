@@ -425,3 +425,79 @@ class SystemSettingsUpdateRequest(BaseModel):
     maintenance_notice: str = Field("", max_length=500)
 
 
+# ============================================================
+# SOS EMERGENCY ASSISTANCE & NOTIFICATIONS
+# ============================================================
+
+SOSEmergencyType = Literal[
+    "Landslide",
+    "Wildfire",
+    "Flood",
+    "Medical Emergency",
+    "Accident",
+    "Trapped / Missing Person",
+    "Other",
+]
+
+SOSResponseStatus = Literal[
+    "Pending",
+    "Acknowledged",
+    "Responding",
+    "Resolved",
+    "Cancelled",
+]
+
+
+class SOSCreateRequest(BaseModel):
+    client_message_id: str | None = Field(None, min_length=4, max_length=120)
+    emergency_type: SOSEmergencyType
+    latitude: float = Field(..., ge=-90.0, le=90.0)
+    longitude: float = Field(..., ge=-180.0, le=180.0)
+    location_description: str | None = Field(None, max_length=300)
+    affected_people: int = Field(1, ge=1, le=500)
+    message: str = Field(..., min_length=3, max_length=1000)
+    contact_info: str | None = Field(None, max_length=120)
+    client_created_at: str | None = Field(None, max_length=64)
+
+
+class SOSStatusUpdateRequest(BaseModel):
+    status: Literal["Acknowledged", "Responding", "Resolved", "Cancelled"]
+    assigned_responder: str | None = Field(None, max_length=120)
+    admin_notes: str | None = Field(None, max_length=1000)
+
+
+class SOSStatusHistoryItem(BaseModel):
+    id: int
+    previous_status: str | None = None
+    new_status: str
+    changed_by_email: str | None = None
+    note: str | None = None
+    created_at: str
+
+
+class SOSRecordResponse(BaseModel):
+    id: int
+    sos_id: str
+    client_message_id: str | None = None
+    user_id: int | None = None
+    user_name: str | None = None
+    user_email: str | None = None
+    emergency_type: str
+    latitude: float
+    longitude: float
+    location_description: str | None = None
+    affected_people: int
+    message: str
+    contact_info: str | None = None
+    delivery_status: str
+    response_status: str
+    assigned_responder: str | None = None
+    admin_notes: str | None = None
+    client_created_at: str | None = None
+    created_at: str
+    updated_at: str
+    idempotent_replay: bool = False
+    status_history: list[SOSStatusHistoryItem] = Field(default_factory=list)
+
+
+

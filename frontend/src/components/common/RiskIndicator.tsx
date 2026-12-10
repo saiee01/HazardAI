@@ -62,7 +62,7 @@ export function RiskGauge({ probability, level, label }: RiskGaugeProps) {
         <svg className="w-28 h-28 -rotate-90" viewBox="0 0 100 100">
           <circle
             cx="50" cy="50" r="42"
-            fill="none" stroke="#1e293b" strokeWidth="10"
+            fill="none" stroke="var(--hz-gauge-track, #1e293b)" strokeWidth="10"
           />
           <circle
             cx="50" cy="50" r="42"

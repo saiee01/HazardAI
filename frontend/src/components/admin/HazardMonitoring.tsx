@@ -7,6 +7,7 @@ import PageHeader from '../common/PageHeader';
 import { ErrorMessage, LoadingSpinner } from '../common/Feedback';
 import { api } from '../../services/api';
 import { getRiskColor, INDIA_BOUNDS } from '../../utils';
+import { useChartTheme } from '../../context/ThemeContext';
 
 const RISK_COLORS: Record<string, string> = {
   Low: '#10b981',
@@ -16,6 +17,7 @@ const RISK_COLORS: Record<string, string> = {
 };
 
 export default function HazardMonitoring() {
+  const chart = useChartTheme();
   const mapRef = useRef<L.Map | null>(null);
   const layerRef = useRef<L.LayerGroup | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -54,10 +56,12 @@ export default function HazardMonitoring() {
   }, [loadData]);
 
   useEffect(() => {
-    if (!containerRef.current || mapRef.current) return;
+    if (loading || !containerRef.current || mapRef.current) return;
     const map = L.map(containerRef.current, {
       center: [INDIA_BOUNDS.centerLat, INDIA_BOUNDS.centerLng],
       zoom: 5,
+      minZoom: 4,
+      maxZoom: 18,
     });
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '© OpenStreetMap contributors',
@@ -65,32 +69,46 @@ export default function HazardMonitoring() {
     }).addTo(map);
     layerRef.current = L.layerGroup().addTo(map);
     mapRef.current = map;
+
+    const timer = setTimeout(() => {
+      map.invalidateSize();
+    }, 100);
+
     return () => {
+      clearTimeout(timer);
       map.remove();
       mapRef.current = null;
       layerRef.current = null;
     };
-  }, []);
+  }, [loading]);
 
   useEffect(() => {
     const layer = layerRef.current;
-    if (!layer || !data) return;
+    const map = mapRef.current;
+    if (!layer || !map || !data) return;
     layer.clearLayers();
+    const bounds: L.LatLngExpression[] = [];
     data.points.forEach(pt => {
       const color = getRiskColor(pt.risk_level);
-      L.circleMarker([pt.latitude, pt.longitude], {
-        radius: 6,
+      const latlng: L.LatLngExpression = [pt.latitude, pt.longitude];
+      bounds.push(latlng);
+      L.circleMarker(latlng, {
+        radius: 7,
         color: '#ffffff',
         weight: 1.5,
         fillColor: color,
         fillOpacity: 0.9,
       })
         .bindPopup(
-          `<div style="font-size:12px;color:#0f172a"><strong>${pt.hazard_type.toUpperCase()}</strong><br/>Risk: ${pt.risk_level} (${(pt.probability * 100).toFixed(1)}%)<br/>${pt.latitude.toFixed(4)}°N, ${pt.longitude.toFixed(4)}°E</div>`
+          `<div style="font-size:12px"><strong>${pt.hazard_type.toUpperCase()}</strong><br/>Risk: ${pt.risk_level} (${(pt.probability * 100).toFixed(1)}%)<br/>${pt.latitude.toFixed(4)}°N, ${pt.longitude.toFixed(4)}°E</div>`
         )
         .addTo(layer);
     });
-  }, [data]);
+    if (bounds.length > 0) {
+      map.fitBounds(L.latLngBounds(bounds), { padding: [30, 30], maxZoom: 7 });
+    }
+    map.invalidateSize();
+  }, [data, loading]);
 
   return (
     <div className="space-y-6">
@@ -125,7 +143,7 @@ export default function HazardMonitoring() {
                           <Cell key={entry.name} fill={RISK_COLORS[entry.name] || '#64748b'} />
                         ))}
                       </Pie>
-                      <Tooltip />
+                      <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
                     </PieChart>
                   </ResponsiveContainer>
                 ) : (
@@ -142,11 +160,11 @@ export default function HazardMonitoring() {
                 {data?.hazard_distribution.length ? (
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart data={data.hazard_distribution}>
-                      <CartesianGrid strokeDasharray="3 3" stroke="#334155" />
-                      <XAxis dataKey="name" stroke="#94a3b8" fontSize={12} />
-                      <YAxis stroke="#94a3b8" fontSize={12} allowDecimals={false} />
-                      <Tooltip />
-                      <Bar dataKey="value" fill="#8b5cf6" radius={[6, 6, 0, 0]} />
+                      <CartesianGrid strokeDasharray="3 3" stroke={chart.gridStroke} />
+                      <XAxis dataKey="name" stroke={chart.axisStroke} tick={{ fill: chart.axisStroke, fontSize: 12 }} />
+                      <YAxis stroke={chart.axisStroke} tick={{ fill: chart.axisStroke, fontSize: 12 }} allowDecimals={false} />
+                      <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
+                      <Bar dataKey="value" fill={chart.barPurple} radius={[6, 6, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 ) : (

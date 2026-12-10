@@ -1,0 +1,461 @@
+[
+  {
+    "osm_id": "node/3529743504",
+    "name": "Kamineni Institute Of Medical Sciences Hospital",
+    "latitude": 17.1991523,
+    "longitude": 79.2127617,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Kamineni Institute Of Medical Sciences Hospital, NH65, Narkatpalli, Narketpally mandal, Nalgonda, Telangana, 508254, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6830204364",
+    "name": "Vishwas Hospital",
+    "latitude": 17.0536259,
+    "longitude": 79.2692159,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Vishwas Hospital, قاضی گلی, New Prakasham Bazar, Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6830204412",
+    "name": "Madhu Babu Hospital",
+    "latitude": 17.14819,
+    "longitude": 79.62189,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Madhu Babu Hospital, MG road, Suryapet, Suryapet mandal, Nalgonda, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6830204409",
+    "name": "Medicare Hospital",
+    "latitude": 16.99986,
+    "longitude": 79.95912,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Medicare Hospital, Old NH9, Naya Nagar, Kodada, Kodad mandal, Nalgonda, Telangana, 508206, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6548832310",
+    "name": "SRI TIRUMALA HOSPITAL",
+    "latitude": 16.9959896,
+    "longitude": 79.9709308,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "SRI TIRUMALA HOSPITAL, Old NH9, Naya Nagar, Kodada, Kodad mandal, Suryapet, Telangana, 508206, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3391138476",
+    "name": "hospital",
+    "latitude": 17.7183882,
+    "longitude": 79.1633526,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "hospital, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6840179602",
+    "name": "Vatsalya Hospital",
+    "latitude": 17.7198633,
+    "longitude": 79.1612664,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Vatsalya Hospital, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7246490340",
+    "name": "Suraksha Hospital",
+    "latitude": 17.7176228,
+    "longitude": 79.1614719,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Suraksha Hospital, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6840179601",
+    "name": "Dental Hospital",
+    "latitude": 17.7201852,
+    "longitude": 79.1611104,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dental Hospital, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6840179600",
+    "name": "Ashwini Hospital",
+    "latitude": 17.7201168,
+    "longitude": 79.1606095,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ashwini Hospital, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6840179573",
+    "name": "Dr. Manmoham Reddy Memorial Multi Speciality Hospital",
+    "latitude": 17.5945154,
+    "longitude": 80.0034858,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dr. Manmoham Reddy Memorial Multi Speciality Hospital, NH365, Mahabubabad, Mahabubabad mandal, Mahabubabad, Telangana, 506101, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6830428448",
+    "name": "Gandhi Hospital",
+    "latitude": 16.8935883,
+    "longitude": 79.8725466,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Gandhi Hospital, NH167, Huzurnagar, Huzur nagar mandal, Suryapet, Telangana, 508204, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13337287580",
+    "name": "Hotel Vista Grand",
+    "latitude": 17.0644582,
+    "longitude": 79.2658138,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Vista Grand, NH565, New Prakasham Bazar, Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11982616129",
+    "name": "Bhanu Shree Hotel",
+    "latitude": 17.1346932,
+    "longitude": 79.6293148,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Bhanu Shree Hotel, Old NH9, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5289693122",
+    "name": "MNR Hotel",
+    "latitude": 17.1496612,
+    "longitude": 79.6228194,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "MNR Hotel, TGSRTC Suryapeta New Bus Stand Inner Road, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/10901162428",
+    "name": "OYO 45679 Hotel Tirumala Grand",
+    "latitude": 17.141865,
+    "longitude": 79.6235146,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "OYO 45679 Hotel Tirumala Grand, K.K Road, Vidyanagar, Suryapet, Telangana 508213, mg road, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/11775889350",
+    "name": "Hotel Durga",
+    "latitude": 17.2085035,
+    "longitude": 79.1757388,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Durga, NH65, Chamathota Bai, Chityal, Narketpally mandal, Nalgonda, Telangana, 508114, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6847914883",
+    "name": "Akshaya hotel",
+    "latitude": 17.717949,
+    "longitude": 79.161829,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Akshaya hotel, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7246587080",
+    "name": "Hotel Sri Durga Bhavani Tiffins Mess & Biryani",
+    "latitude": 17.7186687,
+    "longitude": 79.1623014,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Sri Durga Bhavani Tiffins Mess & Biryani, NH365B, Jangaon, Jangoan mandal, Jangaon, Telangana, 506167, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13004937797",
+    "name": "New Vijetha Deluxe Lodge",
+    "latitude": 17.1544575,
+    "longitude": 79.6191771,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "New Vijetha Deluxe Lodge, NH65, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/10901131796",
+    "name": "MNR Lodge and Restaurant",
+    "latitude": 17.1409898,
+    "longitude": 79.6228477,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "MNR Lodge and Restaurant, 1-4-249/132/E7, NH 65, Manasa Nagar, Suryapet, Telangana 508213, 60 feet road, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13004938655",
+    "name": "Radhika Inn",
+    "latitude": 17.1315909,
+    "longitude": 79.6342208,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Radhika Inn, NH65, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5340616421",
+    "name": "Sri Mamatha",
+    "latitude": 17.1430244,
+    "longitude": 79.6215738,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sri Mamatha, MG road, Suryapet, Suryapet mandal, Suryapet, Telangana, 508213, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3529726201",
+    "name": "NH65",
+    "latitude": 17.0128686,
+    "longitude": 79.9061304,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "NH65, Narasimhapuram, Aakupamula, Munagala mandal, Suryapet, Telangana, 508234, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9370063029",
+    "name": "govt guest house",
+    "latitude": 17.5052559,
+    "longitude": 79.2924761,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "govt guest house, NH365B, vanaparthi, Kammareddigudam, Devaruppula mandal, Jangaon, Telangana, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3535577026",
+    "name": "NH65",
+    "latitude": 17.0677047,
+    "longitude": 79.8655437,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "NH65, Krishna Nagar, Nadigudem mandal, Suryapet, Telangana, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6840090647",
+    "name": "Vinoothna Junior College",
+    "latitude": 17.0540112,
+    "longitude": 79.2754761,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Vinoothna Junior College, قاضی گلی, New Prakasham Bazar, Nalgonda, Nalgonda mandal, Nalgonda, Telangana, 508001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

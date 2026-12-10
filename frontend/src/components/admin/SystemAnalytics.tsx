@@ -5,8 +5,10 @@ import PageHeader from '../common/PageHeader';
 import StatCard from '../common/StatCard';
 import { ErrorMessage, LoadingSpinner } from '../common/Feedback';
 import { api } from '../../services/api';
+import { useChartTheme } from '../../context/ThemeContext';
 
 export default function SystemAnalytics() {
+  const chart = useChartTheme();
   const [days, setDays] = useState(30);
   const [data, setData] = useState<any>(null);
   const [loading, setLoading] = useState(true);
@@ -96,13 +98,13 @@ export default function SystemAnalytics() {
                 {data?.predictions_by_day?.length ? (
                   <ResponsiveContainer width="100%" height="100%">
                     <BarChart data={data.predictions_by_day}>
-                      <CartesianGrid strokeDasharray="3 3" stroke="#334155" />
-                      <XAxis dataKey="day" stroke="#94a3b8" fontSize={11} />
-                      <YAxis stroke="#94a3b8" fontSize={11} allowDecimals={false} />
-                      <Tooltip />
-                      <Legend />
+                      <CartesianGrid strokeDasharray="3 3" stroke={chart.gridStroke} />
+                      <XAxis dataKey="day" stroke={chart.axisStroke} tick={{ fill: chart.axisStroke, fontSize: 11 }} />
+                      <YAxis stroke={chart.axisStroke} tick={{ fill: chart.axisStroke, fontSize: 11 }} allowDecimals={false} />
+                      <Tooltip contentStyle={chart.tooltipStyle} labelStyle={chart.tooltipLabelStyle} itemStyle={chart.tooltipItemStyle} />
+                      <Legend wrapperStyle={chart.legendStyle} />
                       <Bar dataKey="wildfire" name="Wildfire" fill="#f97316" radius={[4, 4, 0, 0]} />
-                      <Bar dataKey="landslide" name="Landslide" fill="#3b82f6" radius={[4, 4, 0, 0]} />
+                      <Bar dataKey="landslide" name="Landslide" fill={chart.barPrimary} radius={[4, 4, 0, 0]} />
                     </BarChart>
                   </ResponsiveContainer>
                 ) : (

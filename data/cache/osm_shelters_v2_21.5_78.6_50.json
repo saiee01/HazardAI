@@ -1,0 +1,631 @@
+[
+  {
+    "osm_id": "way/756311320",
+    "name": "Wockhardt Heart Hospital",
+    "latitude": 21.1322238,
+    "longitude": 79.0541473,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Wockhardt Heart Hospital, North Ambazari Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440033, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7631501028",
+    "name": "Child Hospital",
+    "latitude": 21.0932935,
+    "longitude": 79.0777707,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Child Hospital, Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7631501024",
+    "name": "Iris Eye Hospital",
+    "latitude": 21.0947765,
+    "longitude": 79.0797539,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Iris Eye Hospital, Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7048433641",
+    "name": "Dhawale Hospital",
+    "latitude": 21.106927,
+    "longitude": 79.0685955,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dhawale Hospital, Wardha Road, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7631501076",
+    "name": "Naik Hospital",
+    "latitude": 21.1108614,
+    "longitude": 79.0683627,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Naik Hospital, Ring Road, Gayatri Nagar, Digdoh, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7631501092",
+    "name": "Shri Swami Samarth Hospital",
+    "latitude": 21.1145409,
+    "longitude": 79.0426266,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shri Swami Samarth Hospital, SH260, Swaroop Nagar, Digdoh, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440022, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3274089461",
+    "name": "Sanjeevani Hospital, Nagpur",
+    "latitude": 21.0917212,
+    "longitude": 79.0770014,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sanjeevani Hospital, Nagpur, Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3264661241",
+    "name": "Cancer Care Clinic & Hospital",
+    "latitude": 21.1351842,
+    "longitude": 79.0787811,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Cancer Care Clinic & Hospital, Wardha Road Flyover, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440012, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7064941920",
+    "name": "Dr. V.M. Deo Memorial Hospital",
+    "latitude": 21.1353612,
+    "longitude": 79.0551938,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dr. V.M. Deo Memorial Hospital, North Ambazari Road, Dharampeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3259594419",
+    "name": "Wockhardt Super Speciality Hospital",
+    "latitude": 21.1364104,
+    "longitude": 79.0650417,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Wockhardt Super Speciality Hospital, North Ambazari Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7631501030",
+    "name": "Puri Hospital and Maternity Home",
+    "latitude": 21.1003517,
+    "longitude": 79.073112,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Puri Hospital and Maternity Home, Narendra Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7050485736",
+    "name": "Waghralkar Ayurved Hospital",
+    "latitude": 21.1162977,
+    "longitude": 79.0738526,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Waghralkar Ayurved Hospital, Wardha Road, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440014, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1423050174",
+    "name": "MD3504",
+    "latitude": 21.9328526,
+    "longitude": 78.1150835,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "MD3504, Railway Colony, Borkhi, Amla Tahsil, Betul, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1430467033",
+    "name": "kalmeshwar Bypass Road",
+    "latitude": 21.2627637,
+    "longitude": 78.5917897,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "kalmeshwar Bypass Road, Katol, Nagpur, Maharashtra, 441302, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1430467029",
+    "name": "SH247;SH248",
+    "latitude": 21.2628775,
+    "longitude": 78.5925675,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "SH247;SH248, Katol, Nagpur, Maharashtra, 441302, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1262131857",
+    "name": "NH547E",
+    "latitude": 21.364887,
+    "longitude": 78.9272023,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "NH547E, Angewada, Savner, Nagpur, Maharashtra, 441107, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/314579999",
+    "name": "Radisson Blu Hotel Nagpur",
+    "latitude": 21.1060113,
+    "longitude": 79.069631,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Radisson Blu Hotel Nagpur, 93/7, Wardha Road, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1360413618",
+    "name": "hotel flora inn",
+    "latitude": 21.1011721,
+    "longitude": 79.0657946,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "hotel flora inn, om shanti road, Jetwan, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440025, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4822857544",
+    "name": "HOTEL SHOURYA ",
+    "latitude": 21.0786436,
+    "longitude": 79.0781503,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "HOTEL SHOURYA , Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4598364248",
+    "name": "Pride Hotel",
+    "latitude": 21.0871603,
+    "longitude": 79.0645442,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Pride Hotel, NH47, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440025, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4333452695",
+    "name": "Hotel Centre Point",
+    "latitude": 21.5937359,
+    "longitude": 78.5265459,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Centre Point, Pardi Road, Bamhani, Pandhurna, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4408605694",
+    "name": "Hotel Neelkanth",
+    "latitude": 21.5936687,
+    "longitude": 78.5265105,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Neelkanth, Pardi Road, Bamhani, Pandhurna, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4408605695",
+    "name": "Hotel Sai Palace",
+    "latitude": 21.5931994,
+    "longitude": 78.5261878,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Sai Palace, Pardi Road, Bamhani, Pandhurna, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4408572293",
+    "name": "Hotel Payal Palace",
+    "latitude": 21.5945378,
+    "longitude": 78.5267905,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Payal Palace, Pandhurna Bypass, Sawargaon, Pandhurna, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/280676429",
+    "name": "Sant Chokhamela Boys Hostel",
+    "latitude": 21.1263781,
+    "longitude": 79.0690209,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sant Chokhamela Boys Hostel, South Ambazari Road, Vasant Nagar, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440022, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1304093560",
+    "name": "Boys Hostel",
+    "latitude": 21.1239593,
+    "longitude": 79.0044847,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Boys Hostel, Central MIDC Road, Nagpur City, Nagpur Rural Taluka, Nagpur, Maharashtra, 440016, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/280422563",
+    "name": "Tuli International",
+    "latitude": 21.1580016,
+    "longitude": 79.0800685,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Tuli International, NH47, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/743687192",
+    "name": "Central Bazar Road",
+    "latitude": 21.1298322,
+    "longitude": 79.068558,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Central Bazar Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/856300183",
+    "name": "VNIT Guest House",
+    "latitude": 21.1258549,
+    "longitude": 79.0542766,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "VNIT Guest House, VNIT Gate, Shivaji Nagar, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1051471443",
+    "name": "Central Government Touring Officers Guest House",
+    "latitude": 21.1691633,
+    "longitude": 79.0558959,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Central Government Touring Officers Guest House, Seminary Hills Road, Seminary Hills, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/856300184",
+    "name": "VNIT VIP Guest House",
+    "latitude": 21.1262374,
+    "longitude": 79.0539351,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "VNIT VIP Guest House, VNIT Gate, Shivaji Nagar, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4428574740",
+    "name": "Guest House",
+    "latitude": 21.59304,
+    "longitude": 78.5297293,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Guest House, Pardi Road, Bamhani, Pandhurna, Pandhurna Tahsil, Pandhurna, Madhya Pradesh, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/401328213",
+    "name": "Guest House",
+    "latitude": 21.5663729,
+    "longitude": 78.8540198,
+    "facility_type": "house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Guest House, Temple Road, Vijaygram Colony, Lodhikeda, Lodhikheda, Sausar Tahsil, Pandhurna, Madhya Pradesh, 480108, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4832539126",
+    "name": "PWD Guest House",
+    "latitude": 21.467678,
+    "longitude": 78.2569818,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "PWD Guest House, NH353J;NH353K, Warud (rural), Jarud, Warud, Amravati, Maharashtra, 444908, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1060185775",
+    "name": "CPWD Inspection Bunglow",
+    "latitude": 21.1696483,
+    "longitude": 79.0558172,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "CPWD Inspection Bunglow, Seminary Hills Road, Seminary Hills, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/387316515",
+    "name": "Bhikkhu Niwas",
+    "latitude": 21.1287412,
+    "longitude": 79.06758,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Bhikkhu Niwas, South Ambazari Road, Vasant Nagar, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440020, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13641841601",
+    "name": "Nivedita",
+    "latitude": 21.0891632,
+    "longitude": 79.0690075,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Nivedita, 38, Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -319,3 +319,104 @@ export interface SystemSettingsData {
   maintenance_notice: string;
 }
 
+// ─── SOS Emergency Assistance & Notifications ─────────────────────────────────
+
+export type SOSEmergencyType =
+  | 'Landslide'
+  | 'Wildfire'
+  | 'Flood'
+  | 'Medical Emergency'
+  | 'Accident'
+  | 'Trapped / Missing Person'
+  | 'Other';
+
+export type SOSResponseStatus =
+  | 'Pending'
+  | 'Acknowledged'
+  | 'Responding'
+  | 'Resolved'
+  | 'Cancelled';
+
+export type SOSOfflineStatus =
+  | 'Draft'
+  | 'Waiting for Internet'
+  | 'Submitted to Server'
+  | 'Acknowledged by Admin'
+  | 'Responding'
+  | 'Resolved'
+  | 'Cancelled';
+
+export interface SOSStatusHistoryItem {
+  id: number;
+  previous_status?: string | null;
+  new_status: string;
+  changed_by_email?: string | null;
+  note?: string | null;
+  created_at: string;
+}
+
+export interface SOSRecord {
+  id: number;
+  sos_id: string;
+  client_message_id?: string | null;
+  user_id?: number | null;
+  user_name?: string | null;
+  user_email?: string | null;
+  emergency_type: SOSEmergencyType;
+  latitude: number;
+  longitude: number;
+  location_description?: string | null;
+  affected_people: number;
+  message: string;
+  contact_info?: string | null;
+  delivery_status: string;
+  response_status: SOSResponseStatus;
+  assigned_responder?: string | null;
+  admin_notes?: string | null;
+  client_created_at?: string | null;
+  created_at: string;
+  updated_at: string;
+  idempotent_replay?: boolean;
+  status_history?: SOSStatusHistoryItem[];
+}
+
+export interface SOSCreatePayload {
+  client_message_id?: string;
+  emergency_type: SOSEmergencyType;
+  latitude: number;
+  longitude: number;
+  location_description?: string;
+  affected_people: number;
+  message: string;
+  contact_info?: string;
+  client_created_at?: string;
+}
+
+export interface SOSOfflineDraft {
+  client_message_id: string;
+  payload: SOSCreatePayload;
+  local_status: 'Draft' | 'Waiting for Internet';
+  created_at: string;
+  last_attempt_at?: string;
+  last_error?: string;
+}
+
+export interface SOSStatistics {
+  total: number;
+  pending: number;
+  acknowledged: number;
+  responding: number;
+  resolved: number;
+  cancelled: number;
+}
+
+export interface NotificationItem {
+  id: number;
+  title: string;
+  message: string;
+  notification_type: string;
+  related_sos_id?: string | null;
+  is_read: boolean;
+  created_at: string;
+}
+

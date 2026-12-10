@@ -1,0 +1,6 @@
+{
+  "elevation": 15.0,
+  "slope": 1.31,
+  "aspect": 225.0,
+  "source": "Open-Meteo Elevation API (Copernicus DEM 90m 3x3 stencil)"
+}

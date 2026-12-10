@@ -1,0 +1,342 @@
+[
+  {
+    "osm_id": "node/7627932983",
+    "name": "Government Hospital, Kurha Panache",
+    "latitude": 20.9665047,
+    "longitude": 75.7758117,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, Kurha Panache, SH190, Gojore, Bhusawal, Jalgaon, Maharashtra, 425309, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7226872275",
+    "name": "Government Hospital Shendurni",
+    "latitude": 20.6534869,
+    "longitude": 75.591274,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital Shendurni, SH19, Shendurni, Jamner, Jalgaon, Maharashtra, 424204, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3237465493",
+    "name": "civil hospital",
+    "latitude": 20.5678952,
+    "longitude": 75.5508811,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "civil hospital, jarandi road, Jarandi, Soegaon, Chhatrapati Sambhajinagar, Maharashtra, 431120, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653308168",
+    "name": "Shree Govind Samartha Hospital",
+    "latitude": 20.6587189,
+    "longitude": 75.3503419,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shree Govind Samartha Hospital, NH753J, Pachora, Jalgaon, Maharashtra, 424201, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653308072",
+    "name": "Sai Children Hospital",
+    "latitude": 20.6589241,
+    "longitude": 75.3502046,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sai Children Hospital, NH753J, Pachora, Jalgaon, Maharashtra, 424201, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653308150",
+    "name": "Gajendra Hospital",
+    "latitude": 20.6639479,
+    "longitude": 75.3358751,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Gajendra Hospital, MDR33, Pachora, Jalgaon, Maharashtra, 424201, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7793733467",
+    "name": "Government Hospital, Toli Kh",
+    "latitude": 20.959588,
+    "longitude": 75.3039656,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, Toli Kh, State Highway 185, Bambhori Bk, Erandol, Jalgaon, Maharashtra, 425109, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653119669",
+    "name": "Mahajan Accident Hospital",
+    "latitude": 20.8107525,
+    "longitude": 75.774069,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Mahajan Accident Hospital, SH185, Jamner Pura, Palas Khede Bk, Jamner, Jalgaon, Maharashtra, 424206, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653119640",
+    "name": "Sona Hospital and Maternity Home",
+    "latitude": 20.8111185,
+    "longitude": 75.7772443,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sona Hospital and Maternity Home, SH188, Jamner Pura, Jamner, Jalgaon, Maharashtra, 424206, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7226872312",
+    "name": "Rural Hospital, Bhadgaon",
+    "latitude": 20.6663169,
+    "longitude": 75.2394469,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Rural Hospital, Bhadgaon, NH753J, Bhadgaon, Jalgaon, Maharashtra, 424201, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7226872269",
+    "name": "Government Hospital, Lohatar",
+    "latitude": 20.6434755,
+    "longitude": 75.2718318,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Government Hospital, Lohatar, NH753J, Bambarud Kh Pr. Pachora, Pachora, Jalgaon, Maharashtra, 424201, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7653308075",
+    "name": "Nityanand Hospital",
+    "latitude": 20.8711828,
+    "longitude": 75.1161096,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Nityanand Hospital, MK Nagar Road, Parola, Jalgaon, Maharashtra, 425111, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14442241501",
+    "name": "Hotel Ajanta Green",
+    "latitude": 20.5764731,
+    "longitude": 75.7240718,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Ajanta Green, NH753F, Phardapur, Soegaon, Chhatrapati Sambhajinagar, Maharashtra, 431118, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14092295323",
+    "name": "Hotel View Point",
+    "latitude": 20.4943015,
+    "longitude": 75.7222358,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel View Point, NH753F, Golegaon Bk, Sillod, Chhatrapati Sambhajinagar, Maharashtra, 431117, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3240561591",
+    "name": "kailas hotel",
+    "latitude": 20.2658886,
+    "longitude": 75.1335346,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "kailas hotel, SH48, Kannad, Chhatrapati Sambhajinagar, Maharashtra, 431103, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/2376668633",
+    "name": "MTDC Holiday Resort",
+    "latitude": 20.5799914,
+    "longitude": 75.7249627,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "MTDC Holiday Resort, NH753F, Phardapur, Soegaon, Chhatrapati Sambhajinagar, Maharashtra, 431118, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14092261772",
+    "name": "4 Seasons",
+    "latitude": 20.2510683,
+    "longitude": 75.6196411,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "4 Seasons, NH753F, Chinchkheda, Sillod, Chhatrapati Sambhajinagar, Maharashtra, 431135, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14092261795",
+    "name": "NH753F",
+    "latitude": 20.2903822,
+    "longitude": 75.6480827,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "NH753F, Bhawan, Sillod, Chhatrapati Sambhajinagar, Maharashtra, 431135, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/387889450",
+    "name": "MTDC Guest house",
+    "latitude": 20.3243481,
+    "longitude": 75.6565471,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "MTDC Guest house, NH753F, Sillod, Chhatrapati Sambhajinagar, Maharashtra, 431112, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4751496124",
+    "name": "MTDC Lodge",
+    "latitude": 20.3242548,
+    "longitude": 75.656592,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "MTDC Lodge, NH753F, Sillod, Chhatrapati Sambhajinagar, Maharashtra, 431112, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -41,6 +41,7 @@ from predictor import LandslidePredictor, WildfirePredictor
 from route_planner import RoutePlanner
 from routers_admin import router as admin_router
 from routers_auth_user import router as auth_user_router
+from routers_sos import admin_sos_router, user_sos_router
 from schemas import (
     EnvironmentalDataRequest,
     EnvironmentalDataResponse,
@@ -278,6 +279,8 @@ app.add_middleware(
 
 app.include_router(auth_user_router)
 app.include_router(admin_router)
+app.include_router(user_sos_router)
+app.include_router(admin_sos_router)
 
 
 # ============================================================

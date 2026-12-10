@@ -12,6 +12,7 @@ import type { LandslideInput, WildfireInput, RegionSummary } from '../../types';
 
 interface PanelPrediction {
   type: 'landslide' | 'wildfire';
+  source: 'live' | 'saved';
   lat: number;
   lng: number;
   probability: number;
@@ -20,6 +21,14 @@ interface PanelPrediction {
   geographical_scope?: string;
   state_name?: string | null;
   warning?: string | null;
+  timestamp?: string;
+  envSummary?: {
+    rainfall: number;
+    elevation: number;
+    slope: number;
+    temperature?: number;
+    humidity?: number;
+  };
   loading: boolean;
   error?: string;
 }
@@ -44,7 +53,7 @@ export default function HazardMap() {
 
   const [selectedLocation, setSelectedLocation] = useState<{ lat: number; lng: number } | null>(null);
   const [panel, setPanel] = useState<PanelPrediction | null>(null);
-  const { history, add } = usePredictionHistory();
+  const { history, add, clear } = usePredictionHistory();
 
   // Load regions metadata
   useEffect(() => {
@@ -165,10 +174,39 @@ export default function HazardMap() {
       });
 
       const marker = L.marker([entry.latitude, entry.longitude], { icon });
+      marker.on('click', (ev) => {
+        L.DomEvent.stopPropagation(ev);
+        setSelectedLocation({ lat: entry.latitude, lng: entry.longitude });
+        const inp = entry.input as Partial<WildfireInput & LandslideInput>;
+        setPanel({
+          type: entry.type,
+          source: 'saved',
+          lat: entry.latitude,
+          lng: entry.longitude,
+          probability: prob,
+          risk_level: entry.result.risk_level,
+          model_version: entry.result.model_version,
+          geographical_scope: entry.result.geographical_scope,
+          state_name: entry.result.state_name,
+          warning: entry.result.warning,
+          timestamp: entry.timestamp,
+          envSummary:
+            inp.rainfall !== undefined && inp.elevation !== undefined && inp.slope !== undefined
+              ? {
+                  rainfall: inp.rainfall,
+                  elevation: inp.elevation,
+                  slope: inp.slope,
+                  temperature: inp.temperature,
+                  humidity: inp.humidity,
+                }
+              : undefined,
+          loading: false,
+        });
+      });
       marker.bindPopup(`
         <div style="min-width:180px;font-size:13px">
           <div style="font-weight:600;margin-bottom:4px;color:${color}">
-            ${entry.type === 'wildfire' ? '🔥 Wildfire Risk' : '🏔️ Landslide Risk'}
+            ${entry.type === 'wildfire' ? '🔥 Wildfire Risk' : '🏔️ Landslide Risk'} (Saved)
           </div>
           <div>Probability: <strong>${(prob * 100).toFixed(1)}%</strong></div>
           <div>Risk Level: <strong style="color:${color}">${entry.result.risk_level}</strong></div>
@@ -200,6 +238,7 @@ export default function HazardMap() {
     if (!selectedLocation) return;
     setPanel({
       type,
+      source: 'live',
       lat: selectedLocation.lat,
       lng: selectedLocation.lng,
       probability: 0,
@@ -239,6 +278,7 @@ export default function HazardMap() {
         const res = await api.predictLandslide(input);
         setPanel({
           type,
+          source: 'live',
           lat: env.latitude,
           lng: env.longitude,
           probability: res.landslide_probability,
@@ -247,6 +287,11 @@ export default function HazardMap() {
           geographical_scope: res.geographical_scope,
           state_name: env.location_name || res.state_name,
           warning: res.warning,
+          envSummary: {
+            rainfall: env.rainfall,
+            elevation: env.elevation,
+            slope: env.slope,
+          },
           loading: false,
         });
         add({
@@ -282,6 +327,7 @@ export default function HazardMap() {
         const res = await api.predictWildfire(input);
         setPanel({
           type,
+          source: 'live',
           lat: env.latitude,
           lng: env.longitude,
           probability: res.fire_probability,
@@ -290,6 +336,13 @@ export default function HazardMap() {
           geographical_scope: res.geographical_scope,
           state_name: env.location_name || res.state_name,
           warning: res.warning,
+          envSummary: {
+            rainfall: env.rainfall,
+            elevation: env.elevation,
+            slope: env.slope,
+            temperature: env.temperature,
+            humidity: env.humidity,
+          },
           loading: false,
         });
         add({
@@ -440,7 +493,12 @@ export default function HazardMap() {
               <div className="flex items-center justify-between mb-3">
                 <div className="flex items-center gap-2">
                   {panel.type === 'wildfire' ? <Flame size={15} className="text-orange-400" /> : <Mountain size={15} className="text-blue-400" />}
-                  <h3 className="text-sm font-semibold text-slate-300 capitalize">{panel.type} Result</h3>
+                  <h3 className="text-sm font-semibold text-slate-300 capitalize">
+                    {panel.type} Result{' '}
+                    <span className="text-[10px] font-normal text-slate-400">
+                      ({panel.source === 'saved' ? 'Saved Marker' : 'Live Weather'})
+                    </span>
+                  </h3>
                 </div>
                 {panel.state_name && (
                   <span className="text-[10px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-mono">
@@ -465,6 +523,19 @@ export default function HazardMap() {
 
                   {/* Model & Scope Attribution */}
                   <div className="mt-3 p-2 bg-slate-900 rounded-lg border border-slate-800 text-[11px] space-y-1">
+                    {panel.envSummary && (
+                      <div className="pb-1.5 mb-1.5 border-b border-slate-800 grid grid-cols-2 gap-x-2 gap-y-0.5 text-[10px] text-slate-400">
+                        <span>Rain (24h): <strong className="text-slate-200">{panel.envSummary.rainfall.toFixed(1)} mm</strong></span>
+                        <span>Slope: <strong className="text-slate-200">{panel.envSummary.slope.toFixed(1)}°</strong></span>
+                        <span>Elev: <strong className="text-slate-200">{panel.envSummary.elevation.toFixed(0)} m</strong></span>
+                        {panel.envSummary.temperature !== undefined && (
+                          <span>Temp: <strong className="text-slate-200">{panel.envSummary.temperature.toFixed(1)}°C</strong></span>
+                        )}
+                        {panel.envSummary.humidity !== undefined && (
+                          <span>Humidity: <strong className="text-slate-200">{panel.envSummary.humidity.toFixed(0)}%</strong></span>
+                        )}
+                      </div>
+                    )}
                     <div className="flex justify-between text-slate-400">
                       <span>Engine:</span>
                       <span className="text-cyan-300 font-mono">{panel.geographical_scope || 'National Model'}</span>
@@ -510,6 +581,14 @@ export default function HazardMap() {
               <p className="mt-2 text-[10px] text-slate-500 leading-relaxed border-t border-slate-800 pt-2">
                 All India model utilizes spatially stratified cross-validation to prevent geographical leakage.
               </p>
+              {history.length > 0 && (
+                <button
+                  onClick={() => { clear(); setPanel(null); }}
+                  className="mt-2 w-full py-1.5 text-[11px] rounded-lg border border-slate-700 text-slate-400 hover:text-slate-200 hover:bg-slate-800 transition-colors"
+                >
+                  Clear Map Markers ({history.length})
+                </button>
+              )}
             </div>
           </div>
         </div>

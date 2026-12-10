@@ -1,12 +1,14 @@
 import { useState, type FormEvent } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
-import { Shield, LogIn, UserPlus, Lock, Mail, User, Phone, MapPin, AlertTriangle } from 'lucide-react';
+import { Shield, LogIn, UserPlus, Lock, Mail, User, Phone, MapPin, AlertTriangle, Sun, Moon } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import { useTheme } from '../../context/ThemeContext';
 import { LoadingSpinner } from '../common/Feedback';
 import { INDIA_STATES_EMERGENCY } from '../../data/indiaEmergency';
 
 export default function LoginPage() {
   const { user, login, register } = useAuth();
+  const { theme, setTheme } = useTheme();
   const navigate = useNavigate();
 
   const [tab, setTab] = useState<'login' | 'register'>('login');
@@ -48,7 +50,27 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-slate-950 flex items-center justify-center p-4 relative">
+      <div className="absolute top-4 right-4 flex items-center p-0.5 rounded-lg bg-slate-800 border border-slate-700/60">
+        <button
+          type="button"
+          onClick={() => setTheme('dark')}
+          className={`flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium transition-colors ${
+            theme === 'dark' ? 'bg-blue-600 text-white' : 'text-slate-400'
+          }`}
+        >
+          <Moon size={12} /> Dark
+        </button>
+        <button
+          type="button"
+          onClick={() => setTheme('light')}
+          className={`flex items-center gap-1 px-2.5 py-1 rounded-md text-xs font-medium transition-colors ${
+            theme === 'light' ? 'bg-blue-600 text-white' : 'text-slate-400'
+          }`}
+        >
+          <Sun size={12} /> Light
+        </button>
+      </div>
       <div className="w-full max-w-md space-y-6">
         {/* Header / Brand */}
         <div className="text-center space-y-2">

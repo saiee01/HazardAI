@@ -142,9 +142,63 @@ def init_database(db_path: Path | None = None) -> None:
                 created_at TEXT NOT NULL
             );
 
+            CREATE TABLE IF NOT EXISTS sos_requests (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                sos_id TEXT NOT NULL UNIQUE,
+                client_message_id TEXT UNIQUE,
+                user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+                emergency_type TEXT NOT NULL CHECK(emergency_type IN (
+                    'Landslide', 'Wildfire', 'Flood', 'Medical Emergency',
+                    'Accident', 'Trapped / Missing Person', 'Other'
+                )),
+                latitude REAL NOT NULL,
+                longitude REAL NOT NULL,
+                location_description TEXT,
+                affected_people INTEGER NOT NULL DEFAULT 1,
+                message TEXT NOT NULL,
+                contact_info TEXT,
+                delivery_status TEXT NOT NULL DEFAULT 'Submitted to Server',
+                response_status TEXT NOT NULL DEFAULT 'Pending' CHECK(response_status IN (
+                    'Pending', 'Acknowledged', 'Responding', 'Resolved', 'Cancelled'
+                )),
+                assigned_responder TEXT,
+                admin_notes TEXT,
+                client_created_at TEXT,
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS sos_status_history (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                sos_request_id INTEGER NOT NULL REFERENCES sos_requests(id) ON DELETE CASCADE,
+                previous_status TEXT,
+                new_status TEXT NOT NULL,
+                changed_by_user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+                changed_by_email TEXT,
+                note TEXT,
+                created_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS notifications (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                recipient_user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+                recipient_role TEXT NOT NULL DEFAULT 'USER' CHECK(recipient_role IN ('USER', 'ADMIN')),
+                title TEXT NOT NULL,
+                message TEXT NOT NULL,
+                notification_type TEXT NOT NULL,
+                related_sos_id TEXT,
+                is_read INTEGER NOT NULL DEFAULT 0,
+                created_at TEXT NOT NULL
+            );
+
             CREATE INDEX IF NOT EXISTS idx_pred_user_created ON prediction_history(user_id, created_at DESC);
             CREATE INDEX IF NOT EXISTS idx_route_user_created ON route_history(user_id, created_at DESC);
             CREATE INDEX IF NOT EXISTS idx_audit_created ON audit_logs(created_at DESC);
+            CREATE INDEX IF NOT EXISTS idx_sos_user_created ON sos_requests(user_id, created_at DESC);
+            CREATE INDEX IF NOT EXISTS idx_sos_status_created ON sos_requests(response_status, created_at DESC);
+            CREATE INDEX IF NOT EXISTS idx_sos_history_req ON sos_status_history(sos_request_id, created_at ASC);
+            CREATE INDEX IF NOT EXISTS idx_notif_user_created ON notifications(recipient_user_id, created_at DESC);
+            CREATE INDEX IF NOT EXISTS idx_notif_role_created ON notifications(recipient_role, created_at DESC);
             """
         )
 

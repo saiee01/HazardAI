@@ -1,0 +1,818 @@
+[
+  {
+    "osm_id": "way/839844083",
+    "name": "Hospital",
+    "latitude": 23.074194,
+    "longitude": 72.5921305,
+    "facility_type": "commercial",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "Hospital, BULKHIDAS ROAD, Sabarmati, SabarmatiTaluka, Ahmedabad, Gujarat, 380005, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6977963004",
+    "name": "Neeta Maternity and Gynaec Hospital",
+    "latitude": 22.311045,
+    "longitude": 73.2243933,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Neeta Maternity and Gynaec Hospital, Ajwa Road, mahavir char rasta, vadodara, Wadi, Vadodara, Vadodara East Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6970440495",
+    "name": "Ankur Children Hospital, Vihar Road",
+    "latitude": 22.3215968,
+    "longitude": 73.2411504,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Ankur Children Hospital, Vihar Road, Ajwa Road, Sayaji Park, Vadodara Rural Taluka, Vadodara, Gujarat, 390019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085815",
+    "name": "Pioneer Homoeopathic Medical College & Hospital",
+    "latitude": 22.3273069,
+    "longitude": 73.2632792,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Pioneer Homoeopathic Medical College & Hospital, SH_, Vadodara East Taluka, Vadodara, Gujarat, 390019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085800",
+    "name": "Bankers Heart & Multispeciality Hospital",
+    "latitude": 22.3175601,
+    "longitude": 73.2209434,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Bankers Heart & Multispeciality Hospital, New VIP Ring Road, Vadodara Rural Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085798",
+    "name": "Lotus Hospital For Newborn and Children",
+    "latitude": 22.3167882,
+    "longitude": 73.2204661,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Lotus Hospital For Newborn and Children, New VIP Ring Road, Vadodara Rural Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6981889405",
+    "name": "Madhuram Hospital, Vadodara",
+    "latitude": 22.3128601,
+    "longitude": 73.2231742,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Madhuram Hospital, Vadodara, New VIP Ring Road, Vadodara Rural Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085825",
+    "name": "Shree Hospital & ICU",
+    "latitude": 22.3105054,
+    "longitude": 73.2240058,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Shree Hospital & ICU, Ajwa Road, mahavir char rasta, vadodara, Wadi, Vadodara, Vadodara East Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/6989194982",
+    "name": "Dhvani Ent Hospital",
+    "latitude": 22.3027357,
+    "longitude": 73.1976872,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Dhvani Ent Hospital, Kharivav Road, Nava Bazaar, Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085808",
+    "name": "Payal Hospital",
+    "latitude": 22.316131,
+    "longitude": 73.223971,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Payal Hospital, New VIP Ring Road, Vadodara Rural Taluka, Vadodara, Gujarat, 390006, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/7866085809",
+    "name": "Leprosy Hospital",
+    "latitude": 22.3134401,
+    "longitude": 73.2426118,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Leprosy Hospital, Ajwa Road, Sayaji Park, Vadodara Rural Taluka, Vadodara, Gujarat, 390019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/329049159",
+    "name": "Metro Hospital And Research Institute",
+    "latitude": 22.33499,
+    "longitude": 73.2089837,
+    "facility_type": "hospital",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Metro Hospital And Research Institute, Suman Park Society, Vadodara Rural Taluka, Vadodara, Gujarat, 390022, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1192008352",
+    "name": "SG Highway Service road",
+    "latitude": 23.1235122,
+    "longitude": 72.5395433,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "SG Highway Service road, Tragad, Ghatlodiya Taluka, Ahmedabad, Gujarat, 382501, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1394973197",
+    "name": "Sant Rohidas Road",
+    "latitude": 23.0547696,
+    "longitude": 72.6133014,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Sant Rohidas Road, Kalapi nagar, Asarva Taluka, Ahmedabad, Gujarat, 380038, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1291987398",
+    "name": "Rambaug",
+    "latitude": 23.0237348,
+    "longitude": 72.5014047,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Rambaug, Spring Valley Road, Mumatpura, Vejalpur Taluka, Ahmedabad, Gujarat, 380058, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1214070123",
+    "name": "Aurobindo Society Road",
+    "latitude": 23.0391445,
+    "longitude": 72.5203878,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Aurobindo Society Road, Bodakdev, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380054, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1539775943",
+    "name": "Godrej garden City road",
+    "latitude": 23.1146876,
+    "longitude": 72.5469345,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Godrej garden City road, Godrej Garden City, Gota, Chenpur, Ghatlodiya Taluka, Ahmedabad, Gujarat, 382470, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1280093685",
+    "name": "Gota-Chokdi Flyover",
+    "latitude": 23.1010786,
+    "longitude": 72.5399204,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Gota-Chokdi Flyover, Bhagvat, ઓગણજ, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380081, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1033606012",
+    "name": "Corporate road",
+    "latitude": 23.0200928,
+    "longitude": 72.5067215,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Corporate road, Prahladnagar, Sarkhej, Vejalpur Taluka, Ahmedabad, Gujarat, 380051, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1034541688",
+    "name": "100 Ft. Road",
+    "latitude": 23.0132067,
+    "longitude": 72.5123846,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "100 Ft. Road, Prahladnagar, Sarkhej, Vejalpur Taluka, Ahmedabad, Gujarat, 380051, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/5407346973",
+    "name": "Corporate road",
+    "latitude": 23.0135974,
+    "longitude": 72.5062922,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Corporate road, Prahladnagar, Sarkhej, Vejalpur Taluka, Ahmedabad, Gujarat, 380051, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1368598613",
+    "name": "Walking and Jogging Track",
+    "latitude": 23.2183351,
+    "longitude": 72.6670581,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Walking and Jogging Track, Sector 18, Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, 382019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1530442843",
+    "name": "MD4406",
+    "latitude": 22.9069166,
+    "longitude": 74.5392455,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "MD4406, Meghnagar, Meghnagar Tahsil, Jhabua, Madhya Pradesh, 457779, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13685817401",
+    "name": "Butal Kampa",
+    "latitude": 23.3228412,
+    "longitude": 73.1817059,
+    "facility_type": "shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "amenity",
+      "display_name": "Butal Kampa, NH848K, Dhansura, Dhansura Taluka, Aravalli, Gujarat, 383310, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1159836106",
+    "name": "hotel",
+    "latitude": 22.3081732,
+    "longitude": 73.2530665,
+    "facility_type": "industrial",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "building",
+      "display_name": "hotel, Vadodara Bypass, Vadodara Rural Taluka, Vadodara, Gujarat, 390019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4294130796",
+    "name": "Hotel",
+    "latitude": 23.640669,
+    "longitude": 72.382309,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel, Ahmedabad Palanpur State Highway SH41, Mahesana, Mahesana Taluka, Mahesana, Gujarat, 384001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/12595658132",
+    "name": "hotel sanskar, banswara",
+    "latitude": 23.5572354,
+    "longitude": 74.430844,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "hotel sanskar, banswara, SH32, Banswara, Banswara Tehsil, Banswara, Rajasthan, 327001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14156680359",
+    "name": "Hotel Radhe",
+    "latitude": 23.5993417,
+    "longitude": 73.0843199,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hotel Radhe, NH48, Gambhoi, Himatnagar Taluka, Sabarkantha, Gujarat, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/522354375",
+    "name": "French Haveli",
+    "latitude": 23.0188452,
+    "longitude": 72.5917426,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "French Haveli, Habib Ni Golwad, Raipur - Khadiya, Manek Chowk, Khadia, Ahmedabad, Gujarat, 380001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/3306683650",
+    "name": "Sahara",
+    "latitude": 23.0253454,
+    "longitude": 72.5829711,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sahara, Relief Road, Historic City of Ahmadabad, Khadia, Ahmedabad, Gujarat, 380001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/14444722845",
+    "name": "Shivam PG",
+    "latitude": 23.0276334,
+    "longitude": 72.4810366,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Shivam PG, 1-2, Ambli Bopal Road, Ghatlodiya Taluka, Ahmedabad, Gujarat, 380058, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/9312261617",
+    "name": "Holiday Inn Express",
+    "latitude": 23.011444,
+    "longitude": 72.5106175,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Holiday Inn Express, 38/1, Prahlad Nagar Road, Prahladnagar, Sarkhej, Vejalpur Taluka, Ahmedabad, Gujarat, 380015, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1551069786",
+    "name": "Road 7",
+    "latitude": 23.2590502,
+    "longitude": 72.647268,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Road 7, Sector 26, Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, 382027, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1135160676",
+    "name": "Kyzeel Hostel",
+    "latitude": 23.20917,
+    "longitude": 72.6855614,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Kyzeel Hostel, Hostel Road, Gandhinagar Taluka, Gandhinagar, Gujarat, 382019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/692219288",
+    "name": "Duven Hostel",
+    "latitude": 23.2103828,
+    "longitude": 72.6852004,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Duven Hostel, Hostel Road, Gandhinagar Taluka, Gandhinagar, Gujarat, 382019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1281146510",
+    "name": "Hiqom Hostel",
+    "latitude": 23.2097628,
+    "longitude": 72.6836468,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Hiqom Hostel, Hostel Road, Gandhinagar Taluka, Gandhinagar, Gujarat, 382019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/2377178394",
+    "name": "Sahil Guest House",
+    "latitude": 23.0257592,
+    "longitude": 72.5815592,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Sahil Guest House, Relief Road, Historic City of Ahmadabad, Khadia, Ahmedabad, Gujarat, 380001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1342376154",
+    "name": "International Guest House",
+    "latitude": 23.2091177,
+    "longitude": 72.6637601,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "International Guest House, NH147, Sector 19, Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, 382008, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1065792152",
+    "name": "Central Government Touring Officers Guest House",
+    "latitude": 23.2176806,
+    "longitude": 72.6373399,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Central Government Touring Officers Guest House, Road 3, Sector 6, Gandhinagar, Gandhinagar Taluka, Gandhinagar, Gujarat, 382016, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/607266250",
+    "name": "Ambika Guest House",
+    "latitude": 24.0427001,
+    "longitude": 73.0510587,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Ambika Guest House, SH9, Khedbrahma, Khedbrahma Taluka, Sabarkantha, Gujarat, 383255, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4310271191",
+    "name": "Olive Plaza Guest House",
+    "latitude": 23.4327326,
+    "longitude": 72.3907409,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Olive Plaza Guest House, Ahmedabad Palanpur State Highway SH41, Narayanpur, Mevad, Mahesana Taluka, Mahesana, Gujarat, 384435, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4303548392",
+    "name": "Om Santos parotha house",
+    "latitude": 23.6013645,
+    "longitude": 72.3901261,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Om Santos parotha house, Station Road, Suryoday Nagar, Mahesana, Mahesana Taluka, Mahesana, Gujarat, 384001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/607261539",
+    "name": "Government Circuit House",
+    "latitude": 24.0327676,
+    "longitude": 73.0498741,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Government Circuit House, SH9, Vadali, Khedbrahma Taluka, Sabarkantha, Gujarat, 383255, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "way/1202578381",
+    "name": "SH71",
+    "latitude": 23.1243604,
+    "longitude": 72.6138908,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "SH71, Amiyapur, Bhat, Gandhinagar Taluka, Gandhinagar, Gujarat, 382428, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13911503501",
+    "name": "Naniji's home",
+    "latitude": 23.1150163,
+    "longitude": 72.5672211,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Naniji's home, Tragad gam road, Godrej Garden City, Tragad, SabarmatiTaluka, Ahmedabad, Gujarat, 382470, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/13911496801",
+    "name": "Parmeshwar 5",
+    "latitude": 23.1223913,
+    "longitude": 72.5733728,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Parmeshwar 5, Mansarowar road, Gandhinagar Taluka, Gandhinagar, Gujarat, 380019, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/4368863089",
+    "name": "Garden Paradise",
+    "latitude": 23.0451788,
+    "longitude": 72.4615643,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "Garden Paradise, DPS-Bopal Road, shilaj, Ghuma, Sanand Taluka, Ahmedabad, Gujarat, 380058, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/10591957831",
+    "name": "bahumali bhavan",
+    "latitude": 23.0254619,
+    "longitude": 72.5794892,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "category": "tourism",
+      "display_name": "bahumali bhavan, Rustom Cama Marg, Historic City of Ahmadabad, Khadia, Ahmedabad, Gujarat, 380001, India"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]
