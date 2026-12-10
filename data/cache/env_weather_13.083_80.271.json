@@ -1,0 +1,10 @@
+{
+  "rainfall": 0.0,
+  "rainfall_source": "Open-Meteo Hourly Precipitation (trailing 24h sum, mm)",
+  "temperature": 29.0,
+  "humidity": 60.0,
+  "wind_speed": 4.24,
+  "wind_direction": 30.0,
+  "observation_time": "2026-12-06T10:30",
+  "source": "Open-Meteo Weather API"
+}

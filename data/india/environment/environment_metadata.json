@@ -1,0 +1,74 @@
+{
+  "dataset_name": "National Land Cover and Soil Characteristics Covariates",
+  "sources": [
+    "ESA WorldCover 10m Global Land Cover (European Space Agency)",
+    "ISRO Bhuvan 1:250k LULC Thematic Maps",
+    "SoilGrids 250m Global Gridded Soil Information (ISRIC)"
+  ],
+  "coverage": "All India",
+  "land_cover_taxonomy": {
+    "10": {
+      "label": "Tree cover / Forest",
+      "fuel_load": "High",
+      "landslide_resistance": "High (Root cohesion)"
+    },
+    "20": {
+      "label": "Shrubland",
+      "fuel_load": "Moderate-High",
+      "landslide_resistance": "Moderate"
+    },
+    "30": {
+      "label": "Grassland",
+      "fuel_load": "Moderate (Fast-burning)",
+      "landslide_resistance": "Moderate-Low"
+    },
+    "40": {
+      "label": "Cropland / Agriculture",
+      "fuel_load": "Seasonal (Crop residue)",
+      "landslide_resistance": "Low"
+    },
+    "50": {
+      "label": "Built-up / Urban",
+      "fuel_load": "Low",
+      "landslide_resistance": "Engineered slopes"
+    },
+    "60": {
+      "label": "Bare / Sparse vegetation",
+      "fuel_load": "Very Low",
+      "landslide_resistance": "Very Low (High erosion)"
+    },
+    "80": {
+      "label": "Permanent Water bodies",
+      "fuel_load": "None",
+      "landslide_resistance": "N/A"
+    },
+    "90": {
+      "label": "Herbaceous wetland",
+      "fuel_load": "Low",
+      "landslide_resistance": "N/A"
+    },
+    "100": {
+      "label": "Moss and Lichen / Snow / Ice",
+      "fuel_load": "None",
+      "landslide_resistance": "Glacial/Avalanche"
+    }
+  },
+  "soil_parameters": {
+    "clay": {
+      "unit": "g/kg (0 - 100%)",
+      "relevance": "Plasticity index, liquefaction potential, and shear strength"
+    },
+    "sand": {
+      "unit": "g/kg (0 - 100%)",
+      "relevance": "Drainage capacity and permeability"
+    },
+    "soc": {
+      "unit": "dg/kg",
+      "relevance": "Soil organic carbon content"
+    },
+    "bulk_density": {
+      "unit": "cg/cm3",
+      "relevance": "Compaction and soil pore water volume"
+    }
+  }
+}

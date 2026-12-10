@@ -1,0 +1,50 @@
+{
+  "dataset_name": "India National Landslide ML-Ready Dataset",
+  "total_samples": 5044,
+  "positive_count": 1261,
+  "negative_count": 3783,
+  "class_balance_ratio": "1:3",
+  "features": [
+    "latitude",
+    "longitude",
+    "rainfall",
+    "rainfall_3day",
+    "elevation",
+    "slope",
+    "aspect"
+  ],
+  "target": "landslide",
+  "states_covered": 32,
+  "spatial_extent": {
+    "min_lat": 8.1747,
+    "max_lat": 35.25573,
+    "min_lon": 69.09857,
+    "max_lon": 96.9262
+  },
+  "feature_statistics": {
+    "rainfall": {
+      "min": 0.0,
+      "mean": 17.227880650277555,
+      "max": 166.37,
+      "nulls": 0
+    },
+    "elevation": {
+      "min": 80.7,
+      "mean": 911.773729524187,
+      "max": 5938.805,
+      "nulls": 0
+    },
+    "slope": {
+      "min": 0.0,
+      "mean": 14.603878330972863,
+      "max": 65.50642395019531,
+      "nulls": 0
+    },
+    "aspect": {
+      "min": 0.0,
+      "mean": 180.25381686749864,
+      "max": 359.9982604980469,
+      "nulls": 0
+    }
+  }
+}

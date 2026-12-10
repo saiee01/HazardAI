@@ -1,0 +1,47 @@
+{
+  "dataset_name": "National Climate, Meteorological & Rainfall Covariates",
+  "sources": [
+    "India Meteorological Department (IMD) High-Resolution Gridded Daily Rainfall (0.25 x 0.25 deg)",
+    "ERA5-Land Hourly / Daily Atmospheric Reanalysis (ECMWF)",
+    "NASA POWER Agroclimatology Daily Archives"
+  ],
+  "coverage": "All India (8N - 37N, 68E - 97E)",
+  "supported_features": [
+    {
+      "name": "rainfall",
+      "unit": "mm",
+      "description": "Single-day total rainfall"
+    },
+    {
+      "name": "rainfall_3day",
+      "unit": "mm",
+      "description": "3-day cumulative antecedent rainfall"
+    },
+    {
+      "name": "rainfall_7day",
+      "unit": "mm",
+      "description": "7-day cumulative antecedent rainfall"
+    },
+    {
+      "name": "temperature",
+      "unit": "Celsius",
+      "description": "Mean surface temperature"
+    },
+    {
+      "name": "humidity",
+      "unit": "percent",
+      "description": "Relative humidity (2m)"
+    },
+    {
+      "name": "wind_speed",
+      "unit": "m/s",
+      "description": "Wind speed at 10m"
+    },
+    {
+      "name": "wind_direction",
+      "unit": "degrees",
+      "description": "Wind direction (0 - 360)"
+    }
+  ],
+  "caching_policy": "Persistent JSON caching in data/india/climate/cache/"
+}

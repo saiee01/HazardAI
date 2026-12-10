@@ -1,0 +1,741 @@
+event_id,event_date,latitude,longitude,landslide_category,landslide_trigger,landslide_size,landslide_setting,landslide
+5179,2013-07-24 00:00:00,30.262,79.2191,landslide,downpour,medium,unknown,1
+background_0232,,30.232229648210268,78.62162945421008,background,background,background,background,0
+background_0150,,30.486419554179168,80.4860412205409,background,background,background,background,0
+background_0166,,30.93214000881574,79.47926479915803,background,background,background,background,0
+background_0228,,30.585144479076384,78.12143467488627,background,background,background,background,0
+background_0370,,30.47373400177641,79.04485669809769,background,background,background,background,0
+3820,2011-07-21 00:00:00,30.1665,78.1123,landslide,rain,medium,unknown,1
+background_0130,,30.124917722856463,78.81841400641967,background,background,background,background,0
+background_0063,,29.85213562430554,78.06507370138797,background,background,background,background,0
+background_0154,,30.120233999115367,80.5170833769192,background,background,background,background,0
+background_0029,,29.76633884472227,79.12069573881104,background,background,background,background,0
+background_0506,,29.8718954350534,78.76938286793701,background,background,background,background,0
+background_0552,,30.192707668001198,78.8435069726777,background,background,background,background,0
+background_0193,,30.068327210018914,79.32924805205242,background,background,background,background,0
+background_0346,,29.81632419665773,79.53775174473826,background,background,background,background,0
+background_0350,,29.781504628357144,79.15571317324016,background,background,background,background,0
+3914,2011-08-12 00:00:00,28.8665,79.5682,landslide,rain,large,unknown,1
+background_0402,,30.62743741993625,79.7856342932213,background,background,background,background,0
+4966,2013-06-19 00:00:00,29.5935,79.6805,landslide,rain,medium,unknown,1
+2440,2010-09-17 00:00:00,30.75402442,79.49970189,landslide,downpour,very_large,unknown,1
+background_0419,,30.47029937867705,78.78089946862679,background,background,background,background,0
+background_0076,,30.498852708820415,80.26347126308549,background,background,background,background,0
+background_0064,,30.880483117006477,79.17323728914248,background,background,background,background,0
+background_0504,,29.76943424027666,80.37506495684048,background,background,background,background,0
+background_0269,,30.654021186255658,79.43712351908503,background,background,background,background,0
+background_0333,,31.131942605482752,78.69113176660068,background,background,background,background,0
+background_0027,,30.07944605238132,78.13067550106652,background,background,background,background,0
+background_0240,,31.038636135881333,78.46251987625787,background,background,background,background,0
+background_0259,,29.558128059677074,79.85963136719006,background,background,background,background,0
+background_0020,,30.24987234987981,79.76422514145875,background,background,background,background,0
+3859,2011-07-29 00:00:00,30.012,78.197,landslide,downpour,medium,unknown,1
+background_0359,,30.579392989150904,79.82422875218577,background,background,background,background,0
+background_0108,,31.210627799182316,78.22611318398165,background,background,background,background,0
+background_0478,,30.406882907986425,79.79446494676488,background,background,background,background,0
+3900,2011-08-08 00:00:00,30.6521,79.5566,landslide,downpour,medium,unknown,1
+3737,2011-07-06 00:00:00,30.3214,78.0319,landslide,downpour,medium,unknown,1
+background_0474,,30.72290425150615,79.84612401051722,background,background,background,background,0
+background_0080,,29.866745468872782,79.2281822586174,background,background,background,background,0
+background_0519,,29.26498602853171,78.94377845565276,background,background,background,background,0
+2379,2010-09-03 00:00:00,30.2851,78.9829,landslide,downpour,medium,unknown,1
+background_0491,,30.55061752838177,77.86402893789233,background,background,background,background,0
+background_0014,,29.586513938930995,79.99778895100619,background,background,background,background,0
+background_0542,,30.338680664549763,80.39893920312429,background,background,background,background,0
+background_0273,,31.296023081514747,79.08326230653346,background,background,background,background,0
+background_0514,,31.278869327121214,79.01264233706482,background,background,background,background,0
+background_0411,,29.942632259654932,80.09124529676205,background,background,background,background,0
+background_0513,,28.96842872712942,79.33319979209115,background,background,background,background,0
+2041,2010-07-06 00:00:00,30.2485,78.8847,landslide,downpour,medium,unknown,1
+background_0158,,30.35804010985228,78.62922013486958,background,background,background,background,0
+3678,2011-06-30 00:00:00,30.15,78.7753,landslide,downpour,medium,unknown,1
+5181,2013-07-24 00:00:00,30.2733,79.233,landslide,downpour,medium,unknown,1
+7295,2015-07-24 00:00:00,30.4517,78.1443,landslide,continuous_rain,small,above_road,1
+background_0473,,30.24407895411906,80.69610179283806,background,background,background,background,0
+4940,2013-06-17 00:00:00,30.3069,78.0169,landslide,rain,medium,unknown,1
+background_0297,,30.747193851062303,78.92216642516433,background,background,background,background,0
+3141,2011-02-23 00:00:00,30.4749,79.2293,landslide,downpour,medium,unknown,1
+7012,2015-06-25 00:00:00,30.6838,79.0479,landslide,downpour,medium,above_road,1
+background_0127,,29.595782429448477,79.8331998793147,background,background,background,background,0
+background_0522,,29.67286308370956,78.80952808209028,background,background,background,background,0
+background_0196,,29.35404889701753,79.94172353424459,background,background,background,background,0
+background_0024,,30.882129220335294,79.48552673789018,background,background,background,background,0
+background_0293,,28.905712790088554,79.43590806707348,background,background,background,background,0
+background_0264,,30.532426906796143,77.87613720557226,background,background,background,background,0
+background_0509,,30.877640222603258,78.53736220132825,background,background,background,background,0
+background_0341,,29.763175215138556,79.8860283878214,background,background,background,background,0
+background_0284,,31.144779021484,78.4809727336098,background,background,background,background,0
+background_0313,,30.029609062875885,79.19793622335159,background,background,background,background,0
+background_0102,,29.05940921037432,79.78674579798674,background,background,background,background,0
+background_0245,,30.178503330472427,79.2666591986029,background,background,background,background,0
+background_0028,,30.616719134166225,78.08382985327597,background,background,background,background,0
+background_0210,,29.201747776164552,79.97699202723847,background,background,background,background,0
+background_0179,,31.358910464926645,78.99950011495653,background,background,background,background,0
+3757,2011-07-10 00:00:00,30.7333,78.4399,landslide,downpour,medium,unknown,1
+background_0295,,31.069362495297334,78.05108662387897,background,background,background,background,0
+background_0177,,29.70363613611022,78.04885450420336,background,background,background,background,0
+background_0148,,30.058639020708345,78.58294055229592,background,background,background,background,0
+3671,2011-06-29 00:00:00,30.81507336,78.2242533,landslide,downpour,medium,above_road,1
+background_0448,,30.233039189801524,80.4394654791211,background,background,background,background,0
+background_0395,,30.84307156980106,78.4276305954263,background,background,background,background,0
+2452,2010-09-19 09:00:00,30.1977,77.9137,landslide,downpour,medium,unknown,1
+background_0337,,30.92835611021295,77.89601454855902,background,background,background,background,0
+background_0051,,29.590164074479993,79.37394657784064,background,background,background,background,0
+background_0135,,30.755892238983467,78.64164115581401,background,background,background,background,0
+5088,2013-07-12 00:00:00,29.3802,79.4633,mudslide,downpour,medium,unknown,1
+background_0255,,29.806732476399123,79.76131738011354,background,background,background,background,0
+background_0262,,30.498451608531653,79.01358994497495,background,background,background,background,0
+2257,2010-08-16 00:00:00,30.7284,79.4971,landslide,downpour,medium,unknown,1
+7294,2015-07-24 00:00:00,30.4528,78.1045,landslide,continuous_rain,small,above_road,1
+background_0551,,30.517027378317923,78.73460642117841,background,background,background,background,0
+background_0036,,30.44463865848448,79.05904268001488,background,background,background,background,0
+background_0156,,30.183467280932472,79.29496604776486,background,background,background,background,0
+background_0031,,29.466563471494837,79.13725762566199,background,background,background,background,0
+background_0106,,30.517097904037268,79.86834239612138,background,background,background,background,0
+background_0149,,30.081932311491656,79.59950478716742,background,background,background,background,0
+6310,2012-08-05 23:30:00,30.4876,78.0366,rock_fall,unknown,medium,above_river,1
+background_0431,,29.279108817945264,79.79569660673353,background,background,background,background,0
+150,2007-07-30 00:00:00,30.4,79.349,landslide,downpour,medium,unknown,1
+background_0165,,30.077403846240276,80.25923717860323,background,background,background,background,0
+background_0493,,29.630583814821957,78.56937700181179,background,background,background,background,0
+2309,2010-08-22 00:00:00,30.4238,79.6724,landslide,downpour,medium,unknown,1
+background_0429,,30.192308098472786,80.14300118683846,background,background,background,background,0
+background_0550,,28.910239444979037,80.02146482047358,background,background,background,background,0
+background_0250,,29.235811074477976,79.42421963298791,background,background,background,background,0
+background_0368,,30.955849000469293,77.75303935828494,background,background,background,background,0
+background_0224,,30.29881742583747,80.27703288899203,background,background,background,background,0
+background_0204,,29.605518007282804,80.38590452203171,background,background,background,background,0
+background_0398,,30.772810441146138,78.92423641450968,background,background,background,background,0
+background_0457,,30.74958180124583,80.22595728601168,background,background,background,background,0
+background_0364,,31.457928628091533,79.054473229893,background,background,background,background,0
+6510,2014-08-15 00:00:00,30.1176,78.7472,debris_flow,rain,medium,unknown,1
+background_0140,,30.479698842834765,78.90483962561373,background,background,background,background,0
+background_0248,,30.38551280450125,78.67706354771796,background,background,background,background,0
+4240,2012-03-04 08:00:00,29.5798,80.2123,landslide,unknown,medium,unknown,1
+3899,2011-08-08 00:00:00,30.2258,78.3755,landslide,downpour,medium,unknown,1
+background_0047,,30.524309439678778,78.53392286967093,background,background,background,background,0
+background_0361,,29.191236162721033,80.0757907451229,background,background,background,background,0
+5320,2013-08-13 08:00:00,30.6014,78.3449,landslide,downpour,medium,unknown,1
+background_0050,,31.45112131431412,79.04911053521745,background,background,background,background,0
+2339,2010-08-26 08:00:00,30.365,78.0641,landslide,downpour,medium,unknown,1
+background_0546,,29.946335305412425,80.05562118112111,background,background,background,background,0
+background_0075,,28.99950018304038,79.40001267282597,background,background,background,background,0
+background_0070,,30.329104795851556,77.79549258393881,background,background,background,background,0
+background_0494,,30.162301151654535,80.49503221887328,background,background,background,background,0
+background_0178,,29.66991103061036,79.77076677626918,background,background,background,background,0
+background_0495,,29.959014813917914,80.48582008606759,background,background,background,background,0
+background_0081,,29.614594969683072,78.84921635415857,background,background,background,background,0
+3558,2011-05-31 00:00:00,30.9206,78.3276,landslide,rain,medium,unknown,1
+9166,2016-07-18 00:00:00,30.7313,78.4358,rock_fall,rain,medium,above_road,1
+background_0548,,29.95841473928693,78.80310887884961,background,background,background,background,0
+background_0142,,31.00338605660002,78.11951929998774,background,background,background,background,0
+background_0256,,29.99740382084589,80.08316808155445,background,background,background,background,0
+background_0294,,30.850959684084174,79.06561536594486,background,background,background,background,0
+background_0191,,30.614330694213965,77.76519105670643,background,background,background,background,0
+3674,2011-06-29 00:00:00,30.0667,79.0193,landslide,downpour,large,unknown,1
+background_0055,,29.114988450293403,79.31947018625301,background,background,background,background,0
+7160,2015-07-11 00:00:00,30.3799,78.4862,landslide,continuous_rain,medium,above_road,1
+background_0241,,29.839784250576386,78.20033568664597,background,background,background,background,0
+9318,2016-05-23 01:00:00,30.7007,77.8644,rock_fall,rain,small,unknown,1
+background_0187,,30.028527070702808,79.08893584556519,background,background,background,background,0
+background_0097,,29.472565657948365,80.21279886934221,background,background,background,background,0
+4551,2012-09-14 00:00:00,29.841,79.7758,landslide,downpour,large,unknown,1
+background_0160,,30.816656667513016,79.20969204234524,background,background,background,background,0
+background_0015,,29.50776941106813,78.92391335831637,background,background,background,background,0
+3749,2011-07-09 00:00:00,30.7412,79.4929,landslide,downpour,medium,unknown,1
+background_0184,,29.549390650585277,79.83719179730937,background,background,background,background,0
+5240,2013-07-31 08:00:00,30.3822,78.0949,landslide,downpour,medium,unknown,1
+2459,2010-09-19 00:00:00,29.5477,79.3211,landslide,downpour,medium,unknown,1
+3750,2011-07-09 00:00:00,30.7652,78.5925,landslide,downpour,medium,unknown,1
+background_0060,,30.763545639460347,80.03849856973953,background,background,background,background,0
+background_0365,,30.035483402931835,79.25420933528456,background,background,background,background,0
+background_0339,,29.997646115294383,79.37286424240655,background,background,background,background,0
+background_0302,,29.799266317510252,79.1289461922867,background,background,background,background,0
+5347,2013-08-17 00:00:00,30.7292,78.4396,landslide,rain,medium,unknown,1
+background_0425,,31.0953715906583,78.75331723336502,background,background,background,background,0
+2290,2010-08-20 00:00:00,30.6509,79.0264,landslide,downpour,medium,unknown,1
+background_0461,,31.199673219167828,78.33990737703394,background,background,background,background,0
+background_0168,,28.805932377526826,79.92693318132031,background,background,background,background,0
+background_0263,,29.83557653671681,78.76168243041981,background,background,background,background,0
+5358,2013-08-18 00:00:00,30.6639,78.0574,landslide,rain,medium,unknown,1
+background_0299,,30.787120203698425,79.30306770012301,background,background,background,background,0
+1072,2009-08-08 02:00:00,29.5885,80.2098,landslide,downpour,large,unknown,1
+background_0406,,29.97869559102975,78.2167445495105,background,background,background,background,0
+3759,2011-07-11 00:00:00,30.506,79.1127,landslide,downpour,medium,unknown,1
+background_0008,,30.580313760562195,78.09178530354319,background,background,background,background,0
+background_0298,,30.77872724685576,78.4447132393519,background,background,background,background,0
+6167,2014-07-20 00:00:00,30.6326,78.9953,landslide,continuous_rain,small,above_road,1
+background_0107,,30.8375900510948,78.04483136303674,background,background,background,background,0
+background_0082,,30.602866922128456,78.87309475601765,background,background,background,background,0
+5241,2013-07-31 08:00:00,29.5952,79.6625,landslide,downpour,medium,unknown,1
+background_0286,,30.237092353166926,79.03338250566705,background,background,background,background,0
+background_0410,,30.41426142985284,78.62184824966522,background,background,background,background,0
+background_0507,,30.85078059331273,77.89566774199714,background,background,background,background,0
+2443,2010-09-18 00:00:00,29.6042,79.5343,landslide,downpour,large,unknown,1
+5086,2013-07-12 00:00:00,29.3802,79.4633,landslide,rain,medium,unknown,1
+background_0523,,30.012094309331754,80.05047281283422,background,background,background,background,0
+3559,2011-05-31 18:00:00,30.4783,78.2741,landslide,rain,medium,unknown,1
+background_0043,,29.45317702657612,79.2203492698292,background,background,background,background,0
+background_0034,,31.060173781817554,78.15571814176532,background,background,background,background,0
+background_0162,,30.52408616921938,79.47747447673241,background,background,background,background,0
+background_0363,,30.1203591483965,79.36771762071004,background,background,background,background,0
+background_0281,,29.770189894441284,77.98264910467583,background,background,background,background,0
+2268,2010-08-18 08:30:00,30.0134,79.9261,complex,downpour,large,unknown,1
+background_0012,,30.54923715728428,78.34474186856976,background,background,background,background,0
+background_0026,,29.999456604380192,80.06995610147392,background,background,background,background,0
+background_0110,,31.044895159644724,78.37169274433677,background,background,background,background,0
+background_0139,,30.670194546530613,79.94297697512847,background,background,background,background,0
+background_0115,,30.388318668081638,77.75178773065437,background,background,background,background,0
+5129,2013-07-18 00:00:00,30.4043,79.3308,landslide,downpour,medium,unknown,1
+3913,2011-08-12 00:00:00,29.9121,78.1723,landslide,rain,medium,unknown,1
+2453,2010-09-19 18:00:00,29.6131,79.494,landslide,downpour,medium,unknown,1
+background_0225,,29.593077169527053,78.94675617090631,background,background,background,background,0
+background_0409,,29.308547969918642,80.28393151081232,background,background,background,background,0
+background_0330,,29.43625037521821,80.18906783437347,background,background,background,background,0
+background_0236,,30.748730448660513,79.58223536788948,background,background,background,background,0
+background_0261,,30.70553913320988,79.50493907483688,background,background,background,background,0
+background_0122,,29.31396580919271,79.00089860084368,background,background,background,background,0
+5365,2013-08-19 23:00:00,30.6293,78.3303,debris_flow,downpour,medium,unknown,1
+background_0433,,30.975812397089413,78.00404899313443,background,background,background,background,0
+background_0373,,30.122332338875054,80.37914851441442,background,background,background,background,0
+2202,2010-08-05 08:00:00,30.4068,79.3351,landslide,downpour,medium,unknown,1
+background_0354,,30.210285347723122,80.72577458245487,background,background,background,background,0
+5410,2013-08-28 18:00:00,29.9531,78.1514,landslide,downpour,medium,unknown,1
+background_0206,,29.843678804078873,78.32725335425232,background,background,background,background,0
+background_0534,,29.44712972179561,79.13368005665272,background,background,background,background,0
+4090,2011-12-10 00:00:00,29.913,79.3532,landslide,downpour,medium,unknown,1
+3669,2011-06-29 00:00:00,30.7666,78.7963,landslide,downpour,medium,unknown,1
+background_0143,,30.262294270377065,80.9911392853687,background,background,background,background,0
+background_0249,,29.820819127502876,79.18466407395572,background,background,background,background,0
+2292,2010-08-20 00:00:00,30.8183,78.6186,landslide,downpour,medium,unknown,1
+background_0227,,30.373041789165363,78.98092089068304,background,background,background,background,0
+background_0039,,30.313468669683594,77.92354175883509,background,background,background,background,0
+background_0112,,30.463729400250898,80.14477487318636,background,background,background,background,0
+background_0197,,29.959452181134925,77.74538119136353,background,background,background,background,0
+9258,2016-07-31 00:00:00,30.9753,78.4375,landslide,continuous_rain,medium,above_road,1
+background_0315,,30.573728097630276,78.2349900431383,background,background,background,background,0
+background_0396,,29.770067031081886,80.24258232126314,background,background,background,background,0
+background_0239,,29.296981204122606,80.24782659240648,background,background,background,background,0
+background_0176,,30.099133585713023,80.73593327286564,background,background,background,background,0
+background_0212,,29.476143378728278,79.72932285596518,background,background,background,background,0
+background_0467,,30.779315500179806,78.96964003684535,background,background,background,background,0
+background_0091,,29.194915780306165,79.71353304927717,background,background,background,background,0
+background_0025,,29.844843312419524,79.87127349669665,background,background,background,background,0
+background_0451,,30.085134944670898,80.77976657887874,background,background,background,background,0
+background_0233,,31.02394415381095,77.87852060358827,background,background,background,background,0
+8367,2016-06-30 22:00:00,29.8002,80.2565,mudslide,monsoon,large,unknown,1
+background_0198,,29.14017770682952,80.0408153449078,background,background,background,background,0
+background_0151,,30.571957079754224,79.81027784145392,background,background,background,background,0
+background_0418,,30.89197493167949,78.20165449172893,background,background,background,background,0
+background_0404,,30.71589322248993,78.40612402373719,background,background,background,background,0
+5359,2013-08-18 00:00:00,30.742,78.4543,landslide,rain,medium,unknown,1
+background_0426,,29.43665170935544,80.169032441194,background,background,background,background,0
+background_0508,,30.828547370315444,79.64076284326167,background,background,background,background,0
+background_0470,,30.795978290916004,78.34131488910104,background,background,background,background,0
+7270,2015-07-24 00:00:00,29.5863,80.2186,landslide,continuous_rain,small,unknown,1
+background_0145,,29.922708833438882,80.18443167700887,background,background,background,background,0
+background_0465,,30.266515797642224,79.46131334990675,background,background,background,background,0
+background_0316,,29.867016200014575,78.29433350582744,background,background,background,background,0
+background_0536,,30.094793354889912,78.70557389885539,background,background,background,background,0
+background_0215,,30.24895777477202,79.68134036527807,background,background,background,background,0
+background_0144,,29.932487620558362,78.06704900959598,background,background,background,background,0
+background_0171,,31.149772259238684,78.49548492337362,background,background,background,background,0
+background_0283,,30.875669726137033,78.02616758783576,background,background,background,background,0
+4975,2013-06-24 22:00:00,30.2524,78.9228,landslide,downpour,medium,unknown,1
+5177,2013-07-23 00:00:00,30.2902,79.151,landslide,downpour,medium,unknown,1
+background_0480,,30.380867414567447,79.2090826019793,background,background,background,background,0
+background_0066,,29.85992785007218,79.66006444636655,background,background,background,background,0
+background_0539,,30.27064281418827,78.78498811538834,background,background,background,background,0
+background_0116,,29.20267478433834,80.03345155479167,background,background,background,background,0
+4914,2013-06-12 22:00:00,30.7394,78.5306,landslide,downpour,medium,unknown,1
+1097,2009-08-17 18:00:00,29.4085,80.1327,landslide,continuous_rain,medium,unknown,1
+4481,2012-08-17 00:00:00,30.6594,79.5605,landslide,downpour,medium,unknown,1
+background_0489,,31.31532570340406,79.15278803395553,background,background,background,background,0
+background_0384,,30.7760710097714,78.387294581408,background,background,background,background,0
+background_0252,,30.900322566607688,78.73742961909005,background,background,background,background,0
+background_0501,,29.75316193893131,79.70033488536096,background,background,background,background,0
+background_0414,,30.111589857721746,79.31022782310944,background,background,background,background,0
+background_0533,,30.842048023466134,78.64193159602799,background,background,background,background,0
+background_0453,,30.046842774123807,79.35558420579677,background,background,background,background,0
+2040,2010-07-06 00:00:00,30.638,78.3297,landslide,downpour,medium,unknown,1
+2458,2010-09-19 00:00:00,30.9015,78.7756,landslide,downpour,medium,unknown,1
+2444,2010-09-18 00:00:00,29.2484,79.5371,landslide,downpour,medium,unknown,1
+7297,2015-07-28 00:00:00,30.7204,79.0758,landslide,continuous_rain,small,above_road,1
+background_0463,,31.015856423228453,79.38402094699191,background,background,background,background,0
+background_0385,,29.9056993099652,78.03092560527445,background,background,background,background,0
+9002,2016-07-16 15:00:00,30.4554,78.0973,debris_flow,downpour,medium,above_road,1
+background_0352,,29.95711613707572,80.26885191127386,background,background,background,background,0
+background_0296,,30.21402667847875,80.41664577544118,background,background,background,background,0
+9008,2016-07-16 00:00:00,30.3351,78.5113,rock_fall,rain,small,unknown,1
+background_0322,,30.32549047296648,78.94166872326034,background,background,background,background,0
+background_0331,,30.566728109823135,79.63061283468774,background,background,background,background,0
+background_0073,,30.099748221883853,78.67154012544776,background,background,background,background,0
+background_0118,,29.121238646322137,79.56468768233599,background,background,background,background,0
+2120,2010-07-22 00:00:00,29.6095,79.6628,landslide,downpour,medium,unknown,1
+background_0266,,30.84561296592044,78.2353061184419,background,background,background,background,0
+background_0072,,29.81013058401632,79.92818743425418,background,background,background,background,0
+background_0173,,29.832203142062493,78.60323965029707,background,background,background,background,0
+background_0147,,31.19957500345995,78.16606651922794,background,background,background,background,0
+background_0427,,30.86828826242296,79.3960851491129,background,background,background,background,0
+background_0421,,29.782686991363377,80.29742244595435,background,background,background,background,0
+background_0185,,31.107266004236525,78.0798558395608,background,background,background,background,0
+background_0183,,30.355362820987814,80.1357725679513,background,background,background,background,0
+background_0486,,29.14452180796921,79.562408646736,background,background,background,background,0
+1521,2010-02-23 00:00:00,30.383,78.5094,landslide,downpour,medium,unknown,1
+background_0065,,30.166507010277503,78.37488060009258,background,background,background,background,0
+2241,2010-08-13 00:00:00,30.80200029,78.61786282,landslide,downpour,medium,above_road,1
+background_0037,,30.51356354229801,79.58520970300717,background,background,background,background,0
+background_0309,,30.14468134479943,78.507001212022,background,background,background,background,0
+background_0540,,30.98560454029549,78.98301623311539,background,background,background,background,0
+background_0488,,29.743502169473025,80.10940472033057,background,background,background,background,0
+background_0434,,30.856908034610466,79.5667570535005,background,background,background,background,0
+background_0019,,30.830350176133184,79.51490672640884,background,background,background,background,0
+background_0272,,30.411334494749433,80.59573018215401,background,background,background,background,0
+4929,2013-06-16 00:00:00,30.4954,78.3881,landslide,rain,medium,unknown,1
+background_0310,,30.263730678851754,78.65645966435076,background,background,background,background,0
+background_0285,,29.032398263514093,79.87728356876012,background,background,background,background,0
+background_0247,,29.29317571413682,79.50058634811217,background,background,background,background,0
+background_0100,,30.048967361488124,80.26966942841942,background,background,background,background,0
+9448,2016-08-05 23:00:00,29.5866,80.2154,rock_fall,downpour,small,unknown,1
+background_0413,,29.520066631754077,80.16713898304894,background,background,background,background,0
+background_0152,,30.199099759473047,78.83736364488428,background,background,background,background,0
+7110,2015-04-30 00:00:00,30.5568,79.5541,landslide,continuous_rain,small,above_road,1
+3821,2011-07-21 00:00:00,29.7334,79.6367,landslide,rain,medium,unknown,1
+background_0209,,30.366256237679682,80.64760013329234,background,background,background,background,0
+background_0093,,30.157736815747256,79.18187981963476,background,background,background,background,0
+3752,2011-07-09 00:00:00,31.0188,78.4129,landslide,downpour,medium,unknown,1
+background_0554,,30.43354550829269,78.46917215985181,background,background,background,background,0
+background_0004,,28.896308754526306,79.50690115993102,background,background,background,background,0
+background_0087,,29.284033981964832,80.11948268423599,background,background,background,background,0
+background_0052,,30.55159822626812,80.2371510671751,background,background,background,background,0
+4487,2012-08-17 00:00:00,30.6179,78.3233,landslide,downpour,medium,unknown,1
+background_0443,,30.607706101492337,78.02426312139649,background,background,background,background,0
+5182,2013-07-24 00:00:00,30.301,79.3628,landslide,downpour,medium,unknown,1
+5196,2013-07-25 00:00:00,30.8928,78.48,landslide,continuous_rain,medium,unknown,1
+background_0423,,30.38157774800853,78.73025591628156,background,background,background,background,0
+background_0105,,31.013543744499767,78.53073660125065,background,background,background,background,0
+background_0054,,30.985643109530542,77.96963464432962,background,background,background,background,0
+149,2007-07-30 00:00:00,30.557,79.56,landslide,downpour,medium,unknown,1
+background_0547,,30.058643913310572,80.58827058268471,background,background,background,background,0
+background_0167,,30.69149130693293,79.89976755575893,background,background,background,background,0
+background_0460,,30.80838670705124,78.98272755208367,background,background,background,background,0
+background_0211,,30.207196913943207,80.61481274984156,background,background,background,background,0
+background_0094,,30.371156146875723,79.268624666269,background,background,background,background,0
+background_0392,,29.452710609704937,78.97373246952968,background,background,background,background,0
+5184,2013-07-24 00:00:00,30.9058,78.0906,landslide,downpour,medium,unknown,1
+background_0044,,30.145075086671845,78.71741304122405,background,background,background,background,0
+background_0172,,30.68857909572703,78.74072831774502,background,background,background,background,0
+background_0244,,30.15453024575711,80.25871532962371,background,background,background,background,0
+background_0090,,28.98374140825437,79.62696860643133,background,background,background,background,0
+background_0134,,29.03737512978507,79.2981595705383,background,background,background,background,0
+background_0512,,30.031952117219888,78.69353473976331,background,background,background,background,0
+6162,2014-07-19 05:00:00,30.4305,78.0803,landslide,rain,small,above_road,1
+background_0366,,29.350445432013746,79.63196202784847,background,background,background,background,0
+background_0246,,29.918043003384827,79.42973750938444,background,background,background,background,0
+background_0484,,30.420965215358827,80.50788841036822,background,background,background,background,0
+background_0355,,29.279569643470165,79.7461530643969,background,background,background,background,0
+background_0084,,30.18557075561524,78.70538583953794,background,background,background,background,0
+background_0338,,29.734853275112744,79.04836831459869,background,background,background,background,0
+background_0123,,29.595940931682485,79.6126694316341,background,background,background,background,0
+background_0126,,30.51212895360016,79.99445425250035,background,background,background,background,0
+2455,2010-09-19 00:00:00,30.1035,78.4265,landslide,downpour,medium,unknown,1
+background_0077,,30.13768372593751,79.42454240568678,background,background,background,background,0
+background_0011,,30.00723136660071,78.02456069153332,background,background,background,background,0
+background_0555,,29.665101626374632,78.92301303876624,background,background,background,background,0
+background_0435,,30.163248442476547,79.77827376160589,background,background,background,background,0
+5068,2013-07-10 04:30:00,30.3629,79.2143,landslide,rain,medium,unknown,1
+3673,2011-06-29 00:00:00,30.2416,78.8996,landslide,downpour,medium,unknown,1
+background_0437,,29.999791698160287,78.77078139746907,background,background,background,background,0
+background_0543,,30.248912545453766,77.96632017547499,background,background,background,background,0
+4949,2013-06-18 15:00:00,30.3797,78.5017,landslide,rain,medium,unknown,1
+background_0221,,29.99707373690045,78.30862614088593,background,background,background,background,0
+background_0537,,29.424002892748316,79.02950282961159,background,background,background,background,0
+background_0353,,30.26799679592566,78.24234994151472,background,background,background,background,0
+background_0383,,29.79779911339303,79.19359144631018,background,background,background,background,0
+9017,2016-07-17 00:00:00,30.1642,78.2936,landslide,downpour,medium,above_road,1
+background_0120,,30.020992770463362,78.97046562373389,background,background,background,background,0
+background_0422,,30.830875172212828,78.59604029829663,background,background,background,background,0
+background_0220,,30.595023031317268,78.92724780693811,background,background,background,background,0
+background_0527,,30.189433533147298,79.36525676489879,background,background,background,background,0
+6525,2014-08-18 00:00:00,30.9936,78.4594,landslide,downpour,medium,above_road,1
+5195,2013-07-25 00:00:00,30.4041,79.3276,landslide,continuous_rain,medium,unknown,1
+background_0401,,31.09348105151814,79.21119299461596,background,background,background,background,0
+background_0458,,30.42591779075272,78.14169908293937,background,background,background,background,0
+background_0001,,29.937156596033347,80.24858988826142,background,background,background,background,0
+background_0345,,29.557413092275695,80.0170939699901,background,background,background,background,0
+background_0267,,29.080845133292854,79.8918005133858,background,background,background,background,0
+background_0289,,30.881709444855158,78.77595249884536,background,background,background,background,0
+background_0545,,30.329134535383712,78.68439753886399,background,background,background,background,0
+background_0214,,29.359678825026492,79.64129815201694,background,background,background,background,0
+background_0137,,29.70123494051552,77.99836751943437,background,background,background,background,0
+background_0169,,29.379669168546684,79.90149365631224,background,background,background,background,0
+background_0520,,29.22450683008779,79.93201276730915,background,background,background,background,0
+5608,2013-10-16 18:00:00,30.5345,79.0853,landslide,unknown,medium,unknown,1
+background_0436,,29.959267411607453,80.03716191079197,background,background,background,background,0
+5567,2013-09-30 00:00:00,30.6004,78.3154,landslide,unknown,medium,unknown,1
+background_0265,,30.552043669860865,79.83263454138589,background,background,background,background,0
+background_0136,,30.35379407444939,78.09617008885262,background,background,background,background,0
+2229,2010-08-09 00:00:00,30.5151,78.3684,landslide,downpour,medium,unknown,1
+7311,2015-08-15 00:00:00,30.6494,79.5269,landslide,continuous_rain,medium,above_road,1
+background_0417,,30.167111980115635,79.91485955030288,background,background,background,background,0
+background_0128,,30.24156015113595,80.29293257882856,background,background,background,background,0
+background_0503,,29.802826115433152,79.15581636157943,background,background,background,background,0
+2103,2010-07-20 00:00:00,29.9862,78.6115,landslide,downpour,medium,unknown,1
+background_0121,,29.85888833612305,79.76876371936146,background,background,background,background,0
+background_0170,,29.816364320920794,79.61657690650866,background,background,background,background,0
+2291,2010-08-20 00:00:00,30.966,78.4151,landslide,downpour,medium,unknown,1
+background_0367,,30.040080747365682,80.67202999802142,background,background,background,background,0
+7309,2015-08-15 00:00:00,30.7864,78.616,landslide,continuous_rain,medium,above_road,1
+2416,2010-09-12 00:00:00,30.7333,78.4403,landslide,downpour,medium,unknown,1
+background_0278,,29.852174209080246,79.60105560303461,background,background,background,background,0
+background_0061,,30.05475285042832,78.6137353901211,background,background,background,background,0
+background_0114,,30.662727495128394,78.49401266293076,background,background,background,background,0
+background_0311,,28.90652419188168,79.92373051771604,background,background,background,background,0
+background_0088,,30.38941401231647,78.02059246900417,background,background,background,background,0
+background_0499,,29.912600791718123,78.0613975488715,background,background,background,background,0
+6947,2015-06-21 00:00:00,30.0261,78.6278,landslide,rain,small,above_road,1
+5209,2013-07-26 00:00:00,30.6539,78.3366,landslide,rain,medium,unknown,1
+background_0342,,30.15648188973748,79.16717969339767,background,background,background,background,0
+background_0157,,29.792729462196533,77.94504149151696,background,background,background,background,0
+background_0103,,30.613677601314155,79.59820925698028,background,background,background,background,0
+5176,2013-07-23 00:00:00,30.1944,79.1939,landslide,downpour,medium,unknown,1
+background_0238,,30.80900817826733,78.95694417485623,background,background,background,background,0
+9314,2016-05-22 15:00:00,30.306,78.0648,rock_fall,rain,small,mine,1
+background_0175,,29.80393376351911,79.6336077646738,background,background,background,background,0
+background_0412,,30.183042558518608,80.60209890188015,background,background,background,background,0
+3577,2011-06-07 00:00:00,30.5319,79.3541,landslide,downpour,medium,unknown,1
+background_0405,,29.269803115680173,79.2055134822254,background,background,background,background,0
+background_0038,,29.838604831223524,77.87289827950022,background,background,background,background,0
+background_0096,,31.186147388052923,78.70002549020792,background,background,background,background,0
+2162,2010-07-29 00:00:00,30.4054,79.3426,landslide,downpour,medium,unknown,1
+background_0280,,30.830517319783162,78.0287155132993,background,background,background,background,0
+background_0138,,29.584273009217526,80.2448524624784,background,background,background,background,0
+background_0071,,30.969770448105315,78.05174819900132,background,background,background,background,0
+background_0483,,28.93569387430867,79.49177722231987,background,background,background,background,0
+background_0525,,29.310698016829672,79.56045788939856,background,background,background,background,0
+background_0006,,29.70415939568343,80.19569748727922,background,background,background,background,0
+background_0317,,29.288777301586876,79.69288194133367,background,background,background,background,0
+background_0469,,29.958821408388793,80.51270640998449,background,background,background,background,0
+background_0242,,29.39218756793024,79.14032302878618,background,background,background,background,0
+4928,2013-06-16 00:00:00,30.4619,79.0765,landslide,rain,medium,unknown,1
+9020,2016-07-17 09:00:00,29.9551,78.1677,mudslide,downpour,medium,above_road,1
+background_0117,,30.48218657580504,80.27957059111347,background,background,background,background,0
+background_0303,,30.51094470679953,78.3245812580537,background,background,background,background,0
+background_0360,,29.345647034236173,79.08937774820014,background,background,background,background,0
+background_0332,,30.002334157137348,79.28978788646444,background,background,background,background,0
+background_0329,,30.25314533058004,78.30994242566706,background,background,background,background,0
+background_0468,,29.621485918495132,78.73612651148116,background,background,background,background,0
+background_0450,,30.426967426916885,79.29205365907151,background,background,background,background,0
+653,2008-07-18 00:00:00,29.33,80.1,landslide,rain,medium,unknown,1
+background_0541,,29.187989836736964,79.40636724668879,background,background,background,background,0
+2471,2010-09-19 00:00:00,29.7911,80.058,landslide,downpour,medium,unknown,1
+background_0456,,29.21471638910454,79.1459946141642,background,background,background,background,0
+background_0374,,29.99381499852914,80.11908596981245,background,background,background,background,0
+7308,2015-08-15 00:00:00,30.9111,78.6814,landslide,continuous_rain,medium,above_road,1
+2161,2010-07-29 00:00:00,30.7467,78.4517,landslide,downpour,medium,unknown,1
+2456,2010-09-19 00:00:00,30.7991,79.4356,landslide,downpour,medium,unknown,1
+background_0531,,30.78669364052018,78.25196999082846,background,background,background,background,0
+background_0492,,30.795427980373937,79.20242766449341,background,background,background,background,0
+173,2007-08-11 00:00:00,30.0702,78.3027,landslide,rain,medium,unknown,1
+background_0327,,30.53282128739162,79.16046646458436,background,background,background,background,0
+background_0388,,30.10202648016764,80.78675583751713,background,background,background,background,0
+background_0132,,30.924603220191134,79.35674572946355,background,background,background,background,0
+background_0496,,31.1337504055814,77.94098473545526,background,background,background,background,0
+background_0099,,30.724207157531122,78.88384332393264,background,background,background,background,0
+4924,2013-06-16 19:30:00,30.7351,79.0666,debris_flow,downpour,very_large,unknown,1
+background_0101,,31.03878174518674,77.95302566966951,background,background,background,background,0
+background_0306,,30.06290418966798,79.65198792013794,background,background,background,background,0
+background_0041,,30.070684265793943,79.25489655191008,background,background,background,background,0
+2293,2010-08-20 00:00:00,30.7221,78.6437,landslide,downpour,medium,unknown,1
+background_0397,,30.13210971958828,78.29062794703053,background,background,background,background,0
+background_0079,,30.47589176531034,78.89537443509221,background,background,background,background,0
+background_0253,,30.793442817074528,79.71552371761693,background,background,background,background,0
+2454,2010-09-19 18:00:00,30.9013,79.5322,landslide,downpour,medium,unknown,1
+background_0180,,30.21798111841568,80.1703544600268,background,background,background,background,0
+background_0045,,30.223822998704495,78.05377647534421,background,background,background,background,0
+2390,2010-09-04 00:00:00,30.796,78.623,landslide,downpour,medium,unknown,1
+7159,2015-07-10 00:00:00,29.3908,79.4552,landslide,continuous_rain,medium,unknown,1
+background_0053,,29.449961701947757,80.15890922489548,background,background,background,background,0
+background_0526,,30.681251547482155,79.66076848266816,background,background,background,background,0
+background_0190,,29.754555128352948,77.9689912880113,background,background,background,background,0
+background_0186,,30.254552931762262,78.54765942543563,background,background,background,background,0
+background_0258,,31.336422440572264,79.18339417437527,background,background,background,background,0
+background_0528,,30.389438355675072,78.1793069890344,background,background,background,background,0
+8032,2016-06-29 00:00:00,30.3299,79.3206,landslide,downpour,medium,above_road,1
+background_0444,,30.60689414158008,79.89879592506061,background,background,background,background,0
+5208,2013-07-26 00:00:00,30.2835,79.2498,landslide,rain,medium,unknown,1
+background_0438,,30.894230827146306,78.13605456748347,background,background,background,background,0
+background_0010,,29.239280162161798,79.21058441059164,background,background,background,background,0
+background_0446,,29.918323685350256,78.3459938432028,background,background,background,background,0
+background_0454,,30.08976962143273,80.75803107818587,background,background,background,background,0
+background_0301,,30.967763132161682,78.1534921356522,background,background,background,background,0
+background_0323,,30.353596211756564,80.56490609934262,background,background,background,background,0
+background_0348,,30.218796806119904,79.45649564112574,background,background,background,background,0
+background_0530,,29.614215718459576,78.75505650568428,background,background,background,background,0
+background_0432,,30.305837764271814,78.77600313690307,background,background,background,background,0
+background_0452,,30.379398235793122,79.3949950938752,background,background,background,background,0
+3746,2011-07-08 00:00:00,30.6509,79.5192,landslide,downpour,medium,unknown,1
+background_0319,,31.044160230174676,77.96502879974427,background,background,background,background,0
+7391,2015-08-01 00:00:00,31.0358,78.8578,rock_fall,continuous_rain,medium,above_road,1
+background_0260,,29.83782673695324,80.12713784584867,background,background,background,background,0
+background_0485,,29.873241301963073,79.69998993182409,background,background,background,background,0
+7296,2015-07-24 00:00:00,30.416,78.3415,landslide,continuous_rain,medium,above_road,1
+background_0125,,30.281283511868402,79.54825065988518,background,background,background,background,0
+background_0009,,29.730689744529865,78.70708513087145,background,background,background,background,0
+background_0344,,29.906354485607714,79.76681882834846,background,background,background,background,0
+background_0181,,31.17919290591743,78.52865508253159,background,background,background,background,0
+background_0199,,30.403587848008524,77.9457568062646,background,background,background,background,0
+background_0482,,29.20128958596377,79.0207188467775,background,background,background,background,0
+background_0351,,29.790785902408924,78.82894518568264,background,background,background,background,0
+7111,2015-04-28 00:00:00,30.5631,79.5765,landslide,continuous_rain,small,above_road,1
+background_0328,,29.754278582628913,78.77509078826317,background,background,background,background,0
+background_0343,,30.943955168687975,78.95456278389554,background,background,background,background,0
+5130,2013-07-18 00:00:00,30.7314,78.4347,debris_flow,downpour,small,unknown,1
+background_0042,,30.30563059992531,80.81341485989165,background,background,background,background,0
+background_0334,,30.26989629239684,78.85814657804674,background,background,background,background,0
+background_0407,,30.901381949712594,78.55285608570041,background,background,background,background,0
+4974,2013-06-24 15:00:00,30.4091,79.0579,landslide,rain,medium,unknown,1
+background_0237,,29.73105881209783,78.60451571462757,background,background,background,background,0
+background_0235,,31.04600014726187,78.0987191088613,background,background,background,background,0
+background_0394,,29.90750614891057,79.06217829814176,background,background,background,background,0
+background_0524,,31.061767326524507,78.79955497490967,background,background,background,background,0
+3819,2011-07-21 00:00:00,30.4043,79.3318,landslide,rain,medium,unknown,1
+5178,2013-07-24 00:00:00,30.4605,79.4774,landslide,continuous_rain,medium,unknown,1
+background_0223,,30.742547837931625,80.13024288075098,background,background,background,background,0
+background_0529,,29.77426054328485,78.88792931368415,background,background,background,background,0
+5183,2013-07-24 00:00:00,30.3056,79.3286,landslide,downpour,medium,unknown,1
+2478,2010-09-20 00:00:00,30.7332,78.4401,landslide,downpour,medium,unknown,1
+6928,2015-03-31 00:00:00,30.6145,79.8102,landslide,construction,medium,above_road,1
+background_0219,,29.844006164145604,79.37457761746458,background,background,background,background,0
+background_0511,,31.03932725113882,79.11831164502038,background,background,background,background,0
+background_0023,,30.53198698120837,78.57662243577587,background,background,background,background,0
+background_0335,,30.09636270322673,80.25067866715946,background,background,background,background,0
+background_0347,,30.888689995889894,77.98724138913532,background,background,background,background,0
+background_0439,,30.600802111102293,78.70204545771561,background,background,background,background,0
+background_0387,,30.807065204800658,78.36929985772245,background,background,background,background,0
+1130,2009-09-01 15:00:00,29.7036,78.5658,landslide,downpour,medium,unknown,1
+background_0415,,29.81101525722496,79.59019784784543,background,background,background,background,0
+2389,2010-09-04 00:00:00,30.5004,79.3888,landslide,downpour,medium,unknown,1
+background_0268,,30.566661033606998,78.54079105641632,background,background,background,background,0
+background_0069,,30.759882881507103,78.37289804007148,background,background,background,background,0
+background_0119,,30.098603818609906,78.08579158272619,background,background,background,background,0
+background_0375,,30.756137884056642,78.29937781574304,background,background,background,background,0
+background_0349,,30.057104578934148,80.00888309038989,background,background,background,background,0
+background_0357,,29.90996977413245,78.35849487391441,background,background,background,background,0
+background_0078,,30.00447083185939,80.53683384228985,background,background,background,background,0
+background_0113,,29.258199483904395,80.11877146731997,background,background,background,background,0
+background_0230,,29.432163610984507,79.20330118756708,background,background,background,background,0
+6341,2014-09-11 00:00:00,30.688,79.0478,landslide,downpour,medium,above_road,1
+background_0403,,31.25912320600181,78.9420601720554,background,background,background,background,0
+background_0472,,29.948620561207736,79.67081436410517,background,background,background,background,0
+background_0304,,30.732338582391844,78.55593683983255,background,background,background,background,0
+6184,2014-07-28 00:00:00,29.5829,80.2182,landslide,continuous_rain,medium,unknown,1
+6177,2014-07-23 23:30:00,29.1585,79.1464,landslide,continuous_rain,small,above_road,1
+background_0358,,30.21732899178142,80.23545478757197,background,background,background,background,0
+background_0500,,30.153059725343763,79.00344506137513,background,background,background,background,0
+background_0455,,31.369661929000728,79.16712612067643,background,background,background,background,0
+background_0164,,29.681828612923738,80.1679796292809,background,background,background,background,0
+background_0279,,30.951587968567836,78.30560704510447,background,background,background,background,0
+background_0141,,29.170760328944613,79.40193595651974,background,background,background,background,0
+background_0002,,29.937341042513413,78.02040962933988,background,background,background,background,0
+5198,2013-07-25 00:00:00,30.8928,78.48,landslide,continuous_rain,medium,unknown,1
+background_0445,,29.923225969931835,77.83448595799267,background,background,background,background,0
+5611,2013-10-18 09:00:00,30.5345,79.0853,landslide,rain,medium,unknown,1
+background_0521,,29.45097022317285,79.91171558084923,background,background,background,background,0
+background_0013,,31.01103442717215,79.06530256307695,background,background,background,background,0
+background_0095,,29.878358692726263,79.8486512897521,background,background,background,background,0
+background_0109,,30.932495578859612,79.65516327075674,background,background,background,background,0
+background_0216,,30.581412582899333,78.9315631230395,background,background,background,background,0
+5199,2013-07-25 00:00:00,30.7866,78.6171,landslide,continuous_rain,medium,unknown,1
+9449,2016-08-04 00:00:00,30.7386,79.4954,debris_flow,continuous_rain,medium,above_road,1
+background_0018,,30.02343476015206,79.88337944527477,background,background,background,background,0
+background_0254,,29.953687513478002,77.79210750327175,background,background,background,background,0
+background_0062,,29.015112960760483,79.77666739149022,background,background,background,background,0
+background_0231,,29.02319145045928,79.30305946654168,background,background,background,background,0
+background_0471,,29.482295489302036,79.84631866891772,background,background,background,background,0
+5224,2013-07-28 00:00:00,29.9964,80.201,mudslide,downpour,small,unknown,1
+background_0218,,30.133210677867527,79.02084760073694,background,background,background,background,0
+background_0399,,29.23261470562265,78.87489744900367,background,background,background,background,0
+background_0391,,31.0272725188862,79.46624448086672,background,background,background,background,0
+background_0035,,30.710732748580632,80.18897155345293,background,background,background,background,0
+background_0487,,30.122750352265253,79.20493250006953,background,background,background,background,0
+background_0518,,30.17613341826053,78.91837572732497,background,background,background,background,0
+background_0490,,30.61507386838776,78.45055941269189,background,background,background,background,0
+background_0386,,29.726031664534478,78.62849634952292,background,background,background,background,0
+background_0202,,31.237173873189192,78.42130088327951,background,background,background,background,0
+background_0532,,30.184847099795977,79.31362868498185,background,background,background,background,0
+background_0325,,29.620837321239062,78.9354018798916,background,background,background,background,0
+background_0083,,30.05498800570354,80.7396758091312,background,background,background,background,0
+background_0424,,30.27954635796373,80.03116927413907,background,background,background,background,0
+background_0257,,30.377848560779864,79.85007739753614,background,background,background,background,0
+background_0312,,31.152494709015492,78.13615639475938,background,background,background,background,0
+5139,2013-07-19 00:00:00,30.0718,80.2369,landslide,downpour,medium,unknown,1
+background_0048,,29.743279183074446,79.49543589870311,background,background,background,background,0
+background_0459,,30.477944692489086,78.69119189477948,background,background,background,background,0
+background_0189,,30.13916885959209,79.1446501152442,background,background,background,background,0
+background_0049,,30.127080417124283,78.577329060724,background,background,background,background,0
+background_0400,,29.831245075694888,78.25571276151932,background,background,background,background,0
+background_0133,,31.01687612230942,78.63717872127758,background,background,background,background,0
+background_0226,,30.324581339640023,79.67329967509554,background,background,background,background,0
+background_0476,,29.708933738079647,79.2287422440158,background,background,background,background,0
+background_0174,,30.280953312000413,78.04020683014559,background,background,background,background,0
+background_0074,,29.868945045735085,79.55003447106748,background,background,background,background,0
+background_0098,,29.57848106336028,78.84241861168795,background,background,background,background,0
+background_0192,,29.861782849916402,78.9395378768571,background,background,background,background,0
+background_0200,,30.273058453405664,78.40319014085104,background,background,background,background,0
+background_0040,,29.677942058092256,79.58660973591108,background,background,background,background,0
+background_0517,,31.064441817718812,78.51399433173249,background,background,background,background,0
+background_0420,,29.829909761880398,77.90542461339811,background,background,background,background,0
+background_0288,,29.887709033714298,79.17033069704824,background,background,background,background,0
+background_0163,,30.729604983738795,78.55303147833737,background,background,background,background,0
+background_0321,,30.0794028609999,79.29614105183825,background,background,background,background,0
+background_0544,,30.532445890513177,78.45502258063797,background,background,background,background,0
+background_0498,,30.59254444770519,78.08586705724994,background,background,background,background,0
+background_0481,,29.956799041165837,78.34918879777047,background,background,background,background,0
+background_0447,,29.379815574418338,80.14615958795403,background,background,background,background,0
+background_0440,,29.520192113129383,79.54679144314123,background,background,background,background,0
+background_0372,,29.883864419848706,78.85904264244208,background,background,background,background,0
+background_0393,,30.245989776140522,78.76031770411046,background,background,background,background,0
+4445,2012-07-05 00:00:00,30.1281,78.3221,landslide,downpour,large,unknown,1
+background_0058,,30.327601739039693,79.96953110518083,background,background,background,background,0
+7161,2015-07-11 00:00:00,30.241,78.9,landslide,continuous_rain,medium,unknown,1
+background_0340,,29.17532042242937,79.96708667383919,background,background,background,background,0
+2391,2010-09-04 00:00:00,30.8987,78.3399,landslide,downpour,medium,unknown,1
+background_0356,,30.431134772993705,80.33718069046354,background,background,background,background,0
+7310,2015-08-15 00:00:00,30.9085,78.3299,landslide,continuous_rain,medium,above_road,1
+background_0449,,30.02977440902276,80.20114309067924,background,background,background,background,0
+background_0441,,30.435235210643075,79.4829551634202,background,background,background,background,0
+background_0510,,30.223856900471226,79.10783775985365,background,background,background,background,0
+4930,2013-06-16 00:00:00,30.885,78.6695,landslide,rain,medium,unknown,1
+background_0379,,30.03010421765184,78.8102226465464,background,background,background,background,0
+background_0056,,30.5636997570987,78.01430199646147,background,background,background,background,0
+background_0390,,30.08019309380207,79.22205138920245,background,background,background,background,0
+background_0276,,31.219597230180515,78.38662293427251,background,background,background,background,0
+background_0369,,30.879551610048395,79.80313065205185,background,background,background,background,0
+background_0464,,29.92046157694636,78.62471825428649,background,background,background,background,0
+background_0022,,29.82840640553235,78.32155827231871,background,background,background,background,0
+background_0208,,29.6006463568212,80.12942738717682,background,background,background,background,0
+background_0213,,30.536759344731937,78.58053472490649,background,background,background,background,0
+background_0442,,30.441994557306796,79.6772416850101,background,background,background,background,0
+background_0033,,30.304866231317163,78.62503619816451,background,background,background,background,0
+237,2007-09-06 00:00:00,29.5833,80.2167,landslide,rain,large,unknown,1
+background_0475,,29.54591793076128,79.28943734434176,background,background,background,background,0
+background_0428,,30.478174933558478,80.02261232595886,background,background,background,background,0
+background_0362,,30.065887769855852,77.94473409218516,background,background,background,background,0
+4936,2013-06-17 00:00:00,30.6945,79.0544,landslide,downpour,large,unknown,1
+background_0389,,29.998316927637518,80.308541997003,background,background,background,background,0
+background_0222,,30.137757607938575,78.88172070112188,background,background,background,background,0
+background_0318,,30.402369814348937,77.9620692951289,background,background,background,background,0
+2470,2010-09-19 00:00:00,30.4326,78.0767,landslide,downpour,medium,unknown,1
+2380,2010-09-03 00:00:00,30.4008,79.0278,landslide,downpour,medium,unknown,1
+background_0016,,29.109909099258857,79.94162037721198,background,background,background,background,0
+5346,2013-08-17 00:00:00,31.0343,78.7248,landslide,rain,medium,unknown,1
+2294,2010-08-20 00:00:00,30.3846,78.8371,landslide,downpour,medium,unknown,1
+background_0466,,30.473988105771472,79.31311844845395,background,background,background,background,0
+background_0046,,30.546899697741058,77.93414959934506,background,background,background,background,0
+background_0305,,30.24006457407824,79.52796168571082,background,background,background,background,0
+background_0194,,29.89889881175348,78.72830721805073,background,background,background,background,0
+background_0104,,29.935934327814408,79.1602685649997,background,background,background,background,0
+background_0234,,30.218343000153308,79.70246300315483,background,background,background,background,0
+background_0207,,30.678594760170082,80.07333216227474,background,background,background,background,0
+background_0408,,31.036357996037108,78.32356785619689,background,background,background,background,0
+background_0314,,30.316837054288396,78.31041645796428,background,background,background,background,0
+5360,2013-08-18 00:00:00,30.3642,79.3158,landslide,rain,medium,unknown,1
+3668,2011-06-29 00:00:00,29.607,79.9298,landslide,downpour,medium,unknown,1
+background_0287,,30.610230450210828,79.29430617467406,background,background,background,background,0
+5215,2013-07-27 00:00:00,30.4521,78.754,landslide,rain,medium,unknown,1
+background_0535,,29.885121449100446,78.93426239489392,background,background,background,background,0
+background_0336,,30.338262096585055,78.2143565079194,background,background,background,background,0
+3670,2011-06-29 00:00:00,30.67629482,79.04191791,landslide,downpour,medium,above_road,1
+2105,2010-07-20 18:00:00,29.3576,79.5519,landslide,downpour,medium,unknown,1
+7084,2015-07-06 00:00:00,29.393,79.4525,landslide,downpour,medium,above_road,1
+2445,2010-09-18 00:00:00,30.1454,78.6007,landslide,downpour,medium,unknown,1
+background_0308,,29.78336813335074,79.51678452493307,background,background,background,background,0
+background_0195,,30.0269022316247,78.41254795096576,background,background,background,background,0
+background_0003,,29.342189577835565,79.1191257466027,background,background,background,background,0
+background_0032,,29.274188909660108,79.16274499203809,background,background,background,background,0
+2476,2010-09-20 00:00:00,29.3987,79.4841,landslide,downpour,medium,unknown,1
+background_0153,,30.83673495522206,79.22696145797923,background,background,background,background,0
+background_0111,,30.086248872021155,78.00493404146397,background,background,background,background,0
+background_0067,,29.886253209751114,78.87027278426316,background,background,background,background,0
+background_0277,,29.975956903961535,79.23567070935331,background,background,background,background,0
+background_0271,,30.603125705613582,78.94329191012669,background,background,background,background,0
+background_0553,,29.255784161912562,78.92368836643432,background,background,background,background,0
+background_0085,,30.196567050585436,80.3519337724506,background,background,background,background,0
+background_0017,,30.560688460232267,80.2888659345794,background,background,background,background,0
+7227,2015-07-19 15:00:00,30.0705,80.2364,rock_fall,monsoon,small,natural_slope,1
+background_0371,,30.537033242869846,78.76419122662502,background,background,background,background,0
+background_0217,,30.289310114181188,80.07904347014399,background,background,background,background,0
+background_0292,,31.11944300319183,78.03922212201927,background,background,background,background,0
+5022,2013-07-04 00:00:00,29.58,80.2214,landslide,downpour,medium,unknown,1
+background_0381,,30.017311442759432,77.81721491862098,background,background,background,background,0
+background_0205,,30.384069668979787,80.33274905767524,background,background,background,background,0
+146,2007-07-30 00:00:00,30.733,78.439,landslide,downpour,medium,unknown,1
+background_0505,,30.356088201323388,79.40155617574787,background,background,background,background,0
+background_0377,,30.16661198420063,78.5777855251642,background,background,background,background,0
+3905,2011-08-10 00:00:00,30.2828,78.3041,landslide,rain,medium,unknown,1
+background_0021,,29.55875559532545,79.5131477644263,background,background,background,background,0
+2378,2010-09-03 00:00:00,30.135,78.3896,landslide,downpour,medium,unknown,1
+background_0324,,29.837930547124536,78.81784100757767,background,background,background,background,0
+background_0243,,29.404455491934907,79.41807039607652,background,background,background,background,0
+background_0270,,30.429024687010617,78.44575282885431,background,background,background,background,0
+background_0182,,30.18908433377336,80.71412546203793,background,background,background,background,0
+4550,2012-09-14 08:00:00,30.2853,78.9829,landslide,downpour,very_large,unknown,1
+background_0155,,30.347921970914786,80.71535399940346,background,background,background,background,0
+background_0380,,30.664387628260794,79.46532322549506,background,background,background,background,0
+background_0161,,29.93959964267876,80.10520957822533,background,background,background,background,0
+background_0057,,30.090960625659612,77.99411493594037,background,background,background,background,0
+2104,2010-07-20 00:00:00,29.36,80.126,landslide,downpour,medium,unknown,1
+background_0131,,30.117698928577337,80.75579257588934,background,background,background,background,0
+background_0416,,30.73443542786067,78.40858114186139,background,background,background,background,0
+background_0203,,30.379922061527285,79.13782872477154,background,background,background,background,0
+background_0089,,30.364648478953058,80.33867120451,background,background,background,background,0
+7273,2015-07-26 00:00:00,30.2411,78.9014,landslide,continuous_rain,medium,above_road,1
+background_0549,,29.238289305536732,79.02765246025287,background,background,background,background,0
+background_0462,,30.803004026436465,79.2889731912166,background,background,background,background,0
+background_0300,,29.731063258684717,79.18513104989457,background,background,background,background,0
+background_0538,,29.136869155463234,79.32574895487755,background,background,background,background,0
+background_0320,,30.94438658012586,79.5536722081201,background,background,background,background,0
+background_0059,,30.917313943797826,78.24009332540986,background,background,background,background,0
+background_0382,,29.9637138679836,80.39032034018143,background,background,background,background,0
+background_0378,,29.20830193957893,80.02853117605886,background,background,background,background,0
+background_0502,,29.023279798433176,79.83593926116632,background,background,background,background,0
+background_0005,,30.469849071167296,80.43076278484288,background,background,background,background,0
+background_0515,,30.096019206101943,78.46724486061542,background,background,background,background,0
+background_0291,,31.18010529776692,79.25094271961815,background,background,background,background,0
+background_0497,,29.108262147949837,79.2803058132013,background,background,background,background,0
+background_0326,,30.281908981734134,79.12787375559893,background,background,background,background,0
+3578,2011-06-07 09:00:00,30.2414,78.908,landslide,downpour,medium,unknown,1
+background_0290,,29.600880893178637,79.0223682909004,background,background,background,background,0
+background_0376,,30.78374294247877,79.7299792183798,background,background,background,background,0
+background_0068,,29.399495776017567,79.15404627738353,background,background,background,background,0
+2228,2010-08-09 00:00:00,30.6785,78.3475,landslide,downpour,medium,unknown,1
+background_0129,,30.441030063156926,79.05677403399308,background,background,background,background,0
+background_0275,,29.644514002348796,79.7630320866214,background,background,background,background,0
+7224,2015-07-19 00:00:00,30.73,78.4378,landslide,continuous_rain,medium,above_road,1
+background_0092,,30.29935384273848,79.52198572293501,background,background,background,background,0
+background_0007,,29.263510318628626,80.26874460528805,background,background,background,background,0
+background_0201,,29.17143602119592,79.72394042474326,background,background,background,background,0
+background_0229,,30.139036407785664,78.21360323560882,background,background,background,background,0
+background_0307,,29.859409685892448,78.47789424736193,background,background,background,background,0
+background_0159,,30.47305280408346,79.9984341379524,background,background,background,background,0
+background_0124,,29.339094745916896,79.22454132707892,background,background,background,background,0
+background_0477,,30.672025692364446,78.77686246365583,background,background,background,background,0
+5225,2013-07-28 00:00:00,30.819,78.6149,mudslide,downpour,small,unknown,1
+background_0479,,29.008719187296684,80.04253738340928,background,background,background,background,0
+4943,2013-06-17 00:00:00,29.5987,79.6592,landslide,downpour,medium,unknown,1
+background_0188,,29.001612383662508,79.53132564674365,background,background,background,background,0
+4472,2012-08-14 00:00:00,30.7362,78.44,landslide,downpour,medium,unknown,1
+background_0274,,30.070753185042033,79.45490404308653,background,background,background,background,0
+background_0146,,29.132281683991078,79.2116576012196,background,background,background,background,0
+background_0030,,30.4453145914466,78.60622587116191,background,background,background,background,0
+background_0282,,29.863326293440636,78.11169778424653,background,background,background,background,0
+5197,2013-07-25 00:00:00,30.8203,78.6185,landslide,continuous_rain,medium,unknown,1
+background_0430,,29.956669258533918,79.2205728166219,background,background,background,background,0
+2227,2010-08-09 00:00:00,30.6463,79.5306,landslide,downpour,medium,unknown,1
+background_0516,,29.964366999205595,80.543781069366,background,background,background,background,0
+3751,2011-07-09 00:00:00,30.7331,79.0685,landslide,downpour,medium,unknown,1
+5023,2013-07-04 00:00:00,30.0712,80.2386,landslide,continuous_rain,medium,unknown,1
+background_0086,,29.517787487865995,79.76703393624172,background,background,background,background,0
+background_0251,,30.01889184605078,80.1362762943894,background,background,background,background,0
+4978,2013-06-24 00:00:00,30.4542,78.3911,debris_flow,downpour,medium,unknown,1

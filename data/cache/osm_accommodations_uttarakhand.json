@@ -1,0 +1,158 @@
+[
+  {
+    "osm_id": "node/101001",
+    "name": "Garhwal Mandal Vikas Nigam Guest House",
+    "latitude": 30.0869,
+    "longitude": 78.2676,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": "+91-135-2430066",
+    "osm_tags": {
+      "tourism": "guest_house",
+      "name": "Garhwal Mandal Vikas Nigam Guest House",
+      "operator": "GMVN"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101002",
+    "name": "Himalayan Homestay Rishikesh",
+    "latitude": 30.1200,
+    "longitude": 78.3000,
+    "facility_type": "homestay",
+    "is_emergency_shelter": false,
+    "contact_phone": "+91-9876543210",
+    "osm_tags": {
+      "tourism": "homestay",
+      "name": "Himalayan Homestay Rishikesh"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101003",
+    "name": "Rishikesh Disaster Emergency Shelter",
+    "latitude": 30.1000,
+    "longitude": 78.2800,
+    "facility_type": "emergency_shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": "+91-135-2430001",
+    "osm_tags": {
+      "amenity": "shelter",
+      "shelter_type": "emergency_shelter",
+      "name": "Rishikesh Disaster Emergency Shelter"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": 100,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101004",
+    "name": "Dehradun Tourist Hotel",
+    "latitude": 30.3165,
+    "longitude": 78.0322,
+    "facility_type": "hotel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "tourism": "hotel",
+      "name": "Dehradun Tourist Hotel"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101005",
+    "name": "Tehri Eco Homestay",
+    "latitude": 30.3753,
+    "longitude": 78.4802,
+    "facility_type": "homestay",
+    "is_emergency_shelter": false,
+    "contact_phone": "+91-9412000000",
+    "osm_tags": {
+      "tourism": "homestay",
+      "name": "Tehri Eco Homestay"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101006",
+    "name": "Chamoli Relief Center & Shelter",
+    "latitude": 30.4042,
+    "longitude": 79.3314,
+    "facility_type": "emergency_shelter",
+    "is_emergency_shelter": true,
+    "contact_phone": "+91-1372-252200",
+    "osm_tags": {
+      "amenity": "shelter",
+      "shelter_type": "weather_shelter",
+      "name": "Chamoli Relief Center & Shelter"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": 150,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101007",
+    "name": "Joshimath GMVN Tourist Lodge",
+    "latitude": 30.5570,
+    "longitude": 79.5600,
+    "facility_type": "guest_house",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "tourism": "guest_house",
+      "name": "Joshimath GMVN Tourist Lodge"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101008",
+    "name": "Almora Heritage Homestay",
+    "latitude": 29.5971,
+    "longitude": 79.6591,
+    "facility_type": "homestay",
+    "is_emergency_shelter": false,
+    "contact_phone": "+91-9411100000",
+    "osm_tags": {
+      "tourism": "homestay",
+      "name": "Almora Heritage Homestay"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  },
+  {
+    "osm_id": "node/101009",
+    "name": "Nainital Lake View Hostel",
+    "latitude": 29.3919,
+    "longitude": 79.4542,
+    "facility_type": "hostel",
+    "is_emergency_shelter": false,
+    "contact_phone": null,
+    "osm_tags": {
+      "tourism": "hostel",
+      "name": "Nainital Lake View Hostel"
+    },
+    "price_per_night_inr": null,
+    "rating": null,
+    "capacity_beds": null,
+    "realtime_availability": null
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "dataset_name": "India National Wildfire Historical Inventory",
+  "total_clustered_fire_events": 23680,
+  "data_sources": "NASA FIRMS MODIS/VIIRS Active Fire Detections",
+  "clustering_method": "Grid aggregation ~1.1km (rounded 0.02 deg) to eliminate satellite repeat detections",
+  "state_wise_distribution": {
+    "Uttaranchal": 23508,
+    "Uttar Pradesh": 139,
+    "Unknown": 22,
+    "Himachal Pradesh": 11
+  },
+  "instructions_for_custom_firms_key": "To ingest real-time FIRMS global feeds, register for a free MAP_KEY at https://firms.modaps.eosdis.nasa.gov/api/map_key/ and place country archive CSV files in data/india/wildfire/raw/"
+}

@@ -1,0 +1,83 @@
+{
+  "dataset_name": "India National Wildfire ML-Ready Dataset",
+  "total_samples": 20000,
+  "positive_count": 10000,
+  "negative_count": 10000,
+  "class_balance_ratio": "1:1 Balanced Stratification",
+  "features": [
+    "latitude",
+    "longitude",
+    "rainfall",
+    "elevation",
+    "slope",
+    "aspect",
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "wind_direction"
+  ],
+  "target": "fire",
+  "states_covered": 33,
+  "feature_statistics": {
+    "latitude": {
+      "min": 8.51192,
+      "mean": 26.387151037955725,
+      "max": 35.40737,
+      "nulls": 0
+    },
+    "longitude": {
+      "min": 69.02673,
+      "mean": 79.32767529067392,
+      "max": 95.98924,
+      "nulls": 0
+    },
+    "rainfall": {
+      "min": 0.0,
+      "mean": 8.219297000000001,
+      "max": 140.65,
+      "nulls": 0
+    },
+    "elevation": {
+      "min": 80.7,
+      "mean": 1086.063294339,
+      "max": 6942.801,
+      "nulls": 0
+    },
+    "slope": {
+      "min": 0.0,
+      "mean": 18.453869052366706,
+      "max": 70.12042999267578,
+      "nulls": 0
+    },
+    "aspect": {
+      "min": 0.0,
+      "mean": 179.99693284027103,
+      "max": 359.9718017578125,
+      "nulls": 0
+    },
+    "temperature": {
+      "min": 8.43,
+      "mean": 26.737268,
+      "max": 44.8,
+      "nulls": 0
+    },
+    "humidity": {
+      "min": 6.68,
+      "mean": 47.2262395,
+      "max": 90.24,
+      "nulls": 0
+    },
+    "wind_speed": {
+      "min": 0.2,
+      "mean": 3.2192395,
+      "max": 8.76,
+      "nulls": 0
+    },
+    "wind_direction": {
+      "min": 0.0,
+      "mean": 226.281265,
+      "max": 360.0,
+      "nulls": 0
+    }
+  }
+}

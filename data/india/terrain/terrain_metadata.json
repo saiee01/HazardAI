@@ -1,0 +1,15 @@
+{
+  "dataset_name": "National Elevation, Slope, and Aspect Index",
+  "primary_source": "Copernicus DEM GLO-30 (ESA) / SRTM 30m / Physiographic Baseline",
+  "spatial_coverage": "All India (6N - 38N, 68E - 98E)",
+  "total_points": 81406,
+  "elevation_unit": "meters",
+  "slope_unit": "degrees (0 - 90)",
+  "aspect_unit": "degrees (0 - 360)",
+  "resolution": "30m local ground truth with 0.4-deg national interpolation grid",
+  "elevation_summary": {
+    "min": 80.7,
+    "mean": 1340.3586727511486,
+    "max": 6942.801
+  }
+}

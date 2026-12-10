@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-11-23T20:45:24.580253",
+  "checks": {
+    "boundaries": {
+      "files_exist": true,
+      "states_count": 35,
+      "districts_count": 594,
+      "crs_valid": true
+    },
+    "landslide_inventory": {
+      "file_exists": true,
+      "total_events": 1261,
+      "states_represented": 28,
+      "null_coordinates": 0,
+      "bounds_valid": true
+    },
+    "wildfire_inventory": {
+      "file_exists": true,
+      "total_events": 23680,
+      "states_represented": 4,
+      "null_coordinates": 0,
+      "bounds_valid": true
+    },
+    "terrain": {
+      "file_exists": true,
+      "total_points": 81406,
+      "elevation_range": [
+        80.7,
+        6942.801
+      ],
+      "slope_range": [
+        0.0,
+        70.86482238769531
+      ],
+      "aspect_range": [
+        0.0,
+        359.9982604980469
+      ]
+    }
+  }
+}

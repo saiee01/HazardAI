@@ -1,0 +1,56 @@
+WILDFIRE RANDOM FOREST MODEL
+============================
+
+Model:
+Random Forest Classifier
+
+Model file:
+wildfire_random_forest.pkl
+
+Target:
+fire
+
+Target meaning:
+0 = No Fire / Background
+1 = Fire
+
+Input features:
+latitude
+longitude
+rainfall
+elevation
+slope
+aspect
+temperature
+humidity
+wind_speed
+wind_direction
+
+Dataset:
+wildfire_ml_ready.csv
+
+Number of rows:
+76,193
+
+Training configuration:
+n_estimators = 200
+max_depth = 15
+min_samples_split = 5
+min_samples_leaf = 2
+class_weight = balanced
+random_state = 42
+n_jobs = -1
+
+Evaluation:
+Accuracy = 0.9625
+Precision = 0.9768
+Recall = 0.9838
+F1 = 0.9802
+ROC-AUC = 0.9367
+
+Important:
+FIRMS fire-detection variables were not used as
+predictor features in the final model.
+
+The final model uses environmental and geographic
+features.

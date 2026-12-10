@@ -1,0 +1,72 @@
+{
+  "dataset_name": "India National Landslide Inventory (Raw Verified Events)",
+  "total_historical_events": 1261,
+  "date_range": {
+    "min_date": "2007-03-12 00:00:00",
+    "max_date": "2016-10-17 07:00:00"
+  },
+  "state_wise_event_distribution": {
+    "Jammu and Kashmir": 204,
+    "Uttaranchal": 188,
+    "Himachal Pradesh": 152,
+    "Manipur": 79,
+    "West Bengal": 78,
+    "Maharashtra": 70,
+    "Nagaland": 69,
+    "Assam": 69,
+    "Kerala": 53,
+    "Sikkim": 44,
+    "Arunachal Pradesh": 44,
+    "Tamil Nadu": 35,
+    "Karnataka": 31,
+    "Meghalaya": 30,
+    "Mizoram": 26,
+    "Goa": 25,
+    "Andhra Pradesh": 22,
+    "Orissa": 10,
+    "Rajasthan": 6,
+    "Uttar Pradesh": 5,
+    "Delhi": 4,
+    "Haryana": 4,
+    "Tripura": 3,
+    "Bihar": 3,
+    "Jharkhand": 3,
+    "Gujarat": 2,
+    "Madhya Pradesh": 1,
+    "Andaman and Nicobar": 1
+  },
+  "high_density_zones": [
+    "Jammu and Kashmir",
+    "Uttaranchal",
+    "Himachal Pradesh",
+    "Manipur",
+    "West Bengal",
+    "Maharashtra",
+    "Nagaland",
+    "Assam",
+    "Kerala",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Tamil Nadu",
+    "Karnataka",
+    "Meghalaya",
+    "Mizoram",
+    "Goa"
+  ],
+  "moderate_density_zones": [
+    "Andhra Pradesh",
+    "Orissa"
+  ],
+  "sparse_or_emerging_zones": [
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Delhi",
+    "Haryana",
+    "Tripura",
+    "Bihar",
+    "Jharkhand",
+    "Gujarat",
+    "Madhya Pradesh",
+    "Andaman and Nicobar"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+    "model": "RandomForestClassifier",
+    "random_state": 42,
+    "n_estimators": 200,
+    "class_weight": "balanced",
+    "test_size": 0.2,
+    "dataset": {
+        "original_rows": 740,
+        "duplicates_removed": 2,
+        "final_rows": 738,
+        "positive_samples": 183,
+        "negative_samples": 555,
+        "training_samples": 590,
+        "testing_samples": 148
+    },
+    "features": [
+        "latitude",
+        "longitude",
+        "rainfall",
+        "elevation",
+        "slope",
+        "aspect"
+    ],
+    "metrics": {
+        "accuracy": 0.8581081081081081,
+        "precision": 0.7352941176470589,
+        "recall": 0.6756756756756757,
+        "f1_score": 0.704225352112676,
+        "roc_auc": 0.9080837594351108
+    },
+    "confusion_matrix": [
+        [
+            102,
+            9
+        ],
+        [
+            12,
+            25
+        ]
+    ],
+    "feature_importance": {
+        "rainfall": 0.43693843984810227,
+        "latitude": 0.14957691106046236,
+        "elevation": 0.13953785909631497,
+        "longitude": 0.12235211348759352,
+        "slope": 0.07598736753522996,
+        "aspect": 0.07560730897229696
+    }
+}

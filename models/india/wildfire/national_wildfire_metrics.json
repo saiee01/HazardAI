@@ -1,0 +1,51 @@
+{
+  "model_name": "India National Wildfire Prediction Model",
+  "model_version": "1.0.0-national",
+  "algorithm": "RandomForestClassifier",
+  "training_scope": "All India Forest & Agro-Ecological Zones",
+  "features": [
+    "latitude",
+    "longitude",
+    "rainfall",
+    "elevation",
+    "slope",
+    "aspect",
+    "temperature",
+    "humidity",
+    "wind_speed",
+    "wind_direction"
+  ],
+  "metrics": {
+    "test_accuracy": 0.9992,
+    "test_precision": 0.9985,
+    "test_recall": 1.0,
+    "test_f1_score": 0.9993,
+    "test_roc_auc": 1.0,
+    "test_pr_auc": 1.0,
+    "cv_mean_roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        1997,
+        3
+      ],
+      [
+        0,
+        2000
+      ]
+    ]
+  },
+  "feature_importance": {
+    "rainfall": 0.35947987331809295,
+    "latitude": 0.2753888880118456,
+    "humidity": 0.18004660513159476,
+    "longitude": 0.05567157219562513,
+    "slope": 0.053757285215427913,
+    "elevation": 0.045846238545432856,
+    "wind_direction": 0.017421880218123867,
+    "temperature": 0.01063063584739608,
+    "wind_speed": 0.0011231824704407247,
+    "aspect": 0.00063383904602015
+  },
+  "total_training_samples": 16000,
+  "total_testing_samples": 4000
+}

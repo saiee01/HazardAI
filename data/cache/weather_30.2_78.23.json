@@ -1,0 +1,12 @@
+{
+  "latitude": 30.202153,
+  "longitude": 78.230173,
+  "rainfall": 0.35,
+  "temperature": 12.8,
+  "humidity": 96.0,
+  "wind_speed": 1.556,
+  "wind_direction": 42.0,
+  "timestamp": "2026-12-10T08:00",
+  "source": "Open-Meteo API",
+  "fetched_at": 1796869858.4402301
+}
